@@ -51,3 +51,25 @@ No numerical simulation or empirical benchmark was performed in this case. The c
 6. Gasteratos, I., & Selk, Z. (2026). On the Onsager-Machlup functional of the Phi4 measure. *Journal of Statistical Physics*, 193, 45. https://doi.org/10.1007/s10955-026-03602-5
 7. Huang, Y.-F., Zhou, X., & Duan, J. (2024). Probability flow approach to the Onsager–Machlup functional for jump-diffusion processes. arXiv:2409.01340. https://doi.org/10.48550/arXiv.2409.01340
 8. Zlotchevski, A., & Chen, L. (2025). Schrödinger bridge problem for jump diffusions. arXiv:2411.13765. https://doi.org/10.48550/arXiv.2411.13765
+
+## 6. Relative OM / path-KL bridge
+
+A further literature comparison was completed after the initial case draft.
+
+- **Selk (2025), *Reweighting Metric Measure Spaces and Onsager–Machlup*, arXiv:2510.10591:** full text inspected. Theorem 1.2 states that if a measure is reweighted as \(\mu=e^{-V}\mu_0\) with locally uniformly continuous \(V\), then its OM functional shifts by \(+V\). Theorem 1.3 extends this to joint metric and measure reweighting under small-ball assumptions. DOI metadata verified through DataCite.
+- **Grong & Sommer (2024), *Most Probable Paths for Anisotropic Brownian Motions on Manifolds*, Foundations of Computational Mathematics:** full text inspected. Their framework measures path probability on the driving Euclidean process and studies curvature/covariance effects; their later developed-process work explicitly distinguishes anti-development path probability from volume distortion of the development map. DOI metadata verified through Crossref.
+- **Yasuda et al. (2026), *Covariant Onsager and Onsager–Machlup Principles for Active and Inertial Dynamics*:** full text inspected. The preprint develops coordinate-covariant OP/OMP for active and inertial dynamics and imposes the detailed fluctuation theorem. The text does not formulate the path-space KL identity or Girsanov relative-entropy bridge developed here. DOI metadata verified through Crossref.
+- **Kappler & Adhikari (2020), *Stochastic Action for Tubes: Connecting Path Probabilities to Measurement*, Physical Review Research:** bibliographic metadata verified. This work connects small-tube path probabilities to experimentally measurable exit rates.
+- **Kappler, Cates & Adhikari (2020), *Sojourn Probabilities in Tubes and Pathwise Irreversibility for Itô Processes*:** bibliographic metadata verified. This work derives small finite-tube sojourn probabilities for state-dependent full-rank diffusion tensors.
+
+### Derived corollary status
+
+The general OM measure-reweighting formula is an established result (Selk, 2025). Applying it to a pair of equivalent path measures gives the relative OM contrast as the negative log Radon–Nikodym derivative, up to the additive OM normalization. When that contrast has an integrable extension to the full path space, its negative expectation under the changed law equals path-space KL.
+
+The constant-drift Brownian example satisfies the required continuity condition because the Girsanov density depends only on endpoint displacement. The Monte Carlo run in `numerical_validation.md` therefore also checks the expectation of the relative OM contrast.
+
+This is a derived application of established results, not a claim of a new general OM transformation theorem.
+
+## 7. Scope of the next theorem problem
+
+The next open mathematical problem is to identify useful, verifiable conditions for state-dependent Girsanov densities under which the relative OM contrast admits an integrable extension in the path topology used for small-tube probabilities. The answer must account for stochastic-integral regularity, diffusion geometry, and possible singularity of path measures.
