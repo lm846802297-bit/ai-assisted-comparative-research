@@ -73,3 +73,12 @@ This is a derived application of established results, not a claim of a new gener
 ## 7. Scope of the next theorem problem
 
 The next open mathematical problem is to identify useful, verifiable conditions for state-dependent Girsanov densities under which the relative OM contrast admits an integrable extension in the path topology used for small-tube probabilities. The answer must account for stochastic-integral regularity, diffusion geometry, and possible singularity of path measures.
+
+## 8. Candidate exactness criterion and rough-path extension
+
+- **Salkeld (2022), *Small Ball Probabilities, Metric Entropy and Gaussian Rough Paths*, Journal of Mathematical Analysis and Applications:** full text inspected. It develops small-ball probability bounds for Gaussian rough paths in rough-path metrics. DOI metadata verified through Crossref.
+- **Nilssen (2018), *Weak Solutions of Rough Path SDE's via Girsanov*, arXiv:1805.01243:** full text inspected. It proves a Girsanov-type result for SDEs with Brownian and rough-path drivers. DOI metadata verified through DataCite.
+
+The candidate criterion in `regularity_criterion.md` combines the Girsanov log-density, Itô–Stratonovich conversion, exactness of a differential one-form, and Stokes' theorem. The gradient-drift sufficient condition and the nonzero-curl obstruction are derived in the note. This is a mathematical derivation from established ingredients; originality remains unassessed.
+
+The rough-path extension is motivated by the fact that the Stratonovich line integral depends on iterated-integral/area information. Salkeld supplies small-ball foundations for Gaussian rough paths, and Nilssen supplies a Girsanov framework for rough SDEs. Neither source, as inspected here, establishes the proposed OM/KL identity on enhanced rough-path space.
