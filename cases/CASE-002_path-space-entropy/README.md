@@ -1,7 +1,7 @@
 # CASE-002 — Path-Space Entropy, Stochastic Action, and Euclidean Path Integrals
 
 **Date:** 2026-12-07  
-**Status:** Source-grounded mathematical case study; core identities derived; benchmark not run.  
+**Status:** Source-grounded mathematical case study; core identities derived; constant-drift Monte Carlo check completed; comparative AI benchmark not run.  
 **Question:** Under what assumptions can action-like functionals on stochastic paths be identified with relative entropy or Gibbs variational objectives?
 
 ## Executive result
@@ -18,6 +18,10 @@ This comparison reveals three related but mathematically distinct objects:
 - **Theorem B (path-space Gibbs variational identity):** tilting a reference path measure by a nonnegative-integrable exponential weight gives an exact free-energy/KL decomposition.
 - **Theorem C (Feynman–Kac interpretation):** Euclidean Schrödinger semigroups admit a Wiener-measure representation; the corresponding normalized path ensemble is a Gibbs measure relative to Brownian motion.
 - **OM distinction:** small-tube asymptotics involve a divergence/Jacobian term and a chosen path-space geometry. This functional and a Girsanov RN derivative answer different questions.
+
+## Numerical validation
+
+The constant-drift path-KL identity was checked with 1,000,000 simulated paths per grid at 10, 100, and 1000 time steps. All estimates were within 1.5 standard errors of the exact value. See `numerical_validation.md`, `numerical_results.json`, and `numerical_check.py`.
 
 ## Relation classification
 
@@ -51,5 +55,9 @@ These relations are established in stochastic control, Schrödinger bridge theor
 - `formal_results.md`: assumptions and derivations.
 - `mapping_matrix.md`: theory mapping and mismatch ledger.
 - `worked_examples.md`: constant-drift and Euclidean Feynman–Kac examples.
+- `relation_graph.md`: case-specific relation graph.
 - `validation_record.md`: source and derivation validation.
+- `numerical_validation.md`: Monte Carlo validation and environment.
+- `numerical_results.json`: native machine-readable output.
+- `numerical_check.py`: reproducible numerical check.
 - `research_questions.md`: next propositions and benchmark tasks.
