@@ -173,9 +173,10 @@ Established in this case:
 - Feynman–Kac interpretation of Euclidean Schrödinger semigroups.
 
 Open extensions:
-- regularity and integrability conditions for state-dependent Girsanov densities in the path topology used for OM small-tube limits (the constant-drift case is established in Section 8);
-- multiplicative/noisy and degenerate diffusions;
-- jump processes and infinite-dimensional SPDEs;
+- state-dependent diffusion tensors and manifold-valued diffusions, including their geometric volume terms;
+- fractional Brownian and other Gaussian rough drivers;
+- degenerate diffusions, jump processes, and infinite-dimensional SPDEs;
+- enlargement of the smooth Cameron–Martin OM-center domain;
 - path-space limits connecting Schrödinger bridges to deterministic optimal transport.
 
 ## 8. Relative Onsager–Machlup contrast and path-space KL
@@ -265,7 +266,7 @@ The relative contrast extends continuously to all continuous paths because it de
 
 This is the exact connection sought between the OM and path-space entropy constructions in the constant-drift case: the OM contrast measures the negative log likelihood ratio locally along candidate paths, and its expectation under the changed path law gives the global path-space KL divergence.
 
-For general state-dependent drift, the Girsanov stochastic integral need not define a locally uniformly continuous functional in the chosen path topology. The extension therefore requires a separate regularity argument; the constant-drift corollary does not establish it automatically.
+For non-gradient drift, the Girsanov stochastic integral need not define a continuous functional in the ordinary uniform path topology. Section 9 establishes that the step-2 rough-path topology restores continuity for bounded C^3 drift fields by retaining the second-level area.
 
 
 ## 9. Rough-path OM/KL theorem
@@ -296,3 +297,4 @@ D_{\rm KL}(\widetilde P\Vert\widetilde R)
 \]
 
 The full assumptions and proof are in rough_path_om_kl_theorem.md. The earlier statement that the enhanced-path OM/KL theorem remained open is superseded for this finite-dimensional Brownian setting. The remaining work concerns extensions beyond these assumptions.
+
