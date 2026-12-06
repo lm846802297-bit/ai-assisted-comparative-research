@@ -1,7 +1,7 @@
 # CASE-002 — Validation Record
 
 **Date:** 2026-12-07  
-**Status:** Core derivations checked; selected source metadata verified against Crossref/DataCite; empirical simulation not run.
+**Status:** Core derivations checked; selected source metadata verified against Crossref/DataCite; constant-drift Monte Carlo check completed; rough-path theorem verified analytically.
 
 ## Mathematical validation
 
@@ -105,3 +105,20 @@ The new file rough_path_om_kl_theorem.md establishes the following under bounded
 - Maayan (2018) computes OM functionals for additive fractional noise in supremum and first-level Hölder norms. The present construction uses the enhanced rough-path metric and retains second-level area information.
 
 The result is a derived combination of established ingredients. Novelty/priority remains subject to systematic review. No numerical simulation is required for this analytic theorem.
+
+
+## 10. Close predecessor: Heisenberg-group OM functional
+
+Carfagnini & Gordina (2026), *On the Onsager-Machlup Functional for the Brownian Motion on the Heisenberg Group*, DOI 10.3934/cpaa.2026080, was added to the prior-art audit and its full text inspected.
+
+Their Theorem 5.1 proves an exact OM small-ball ratio for horizontal Brownian motion on the Heisenberg group, using a horizontal semimetric d_H and a horizontalization map K. The OM functional is the Cameron–Martin energy of the horizontal projection. The paper explicitly connects the construction to Lévy area and rough-path theory and identifies extension to broader Carnot groups as future work.
+
+This is a close predecessor for the two-dimensional step-2 lift. The present theorem uses the homogeneous rough-path Hölder metric, treats arbitrary finite-dimensional step-2 geometric lifts, and adds a bounded smooth drift through a continuous Girsanov density and the OM reweighting theorem. The two metric constructions are distinct, so the exact scope of overlap remains part of the novelty review.
+
+## 11. Final analytic validation status
+
+- **Small-ball ratio:** proved for smooth Cameron–Martin centers by combining Salkeld's translation isometry, the Cameron–Martin formula, and a uniform integration-by-parts bound.
+- **Girsanov continuity:** proved locally Lipschitz for bounded C^3 drift in step-2 rough-path Hölder topology.
+- **OM reweighting:** follows from Selk's theorem because the negative log-density is locally uniformly continuous.
+- **KL identity:** follows from Girsanov and invariance of relative entropy under the injective rough-path lift.
+- **Numerical validation:** the independent million-path check remains restricted to the constant-drift example. No numerical test is claimed for the analytic rough-path theorem.
