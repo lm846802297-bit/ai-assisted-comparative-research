@@ -60,7 +60,7 @@ The new note `regularity_criterion.md` derives the following candidate criterion
 - If \(d\alpha\neq0\) somewhere, small loops with vanishing uniform amplitude but non-vanishing total circulation show that the line-integral functional is not continuous in the uniform topology.
 - The natural next step is to lift paths with their iterated integrals and investigate whether the Girsanov density and OM contrast become continuous in a rough-path metric.
 
-This candidate links differential-form exactness, stochastic change of measure, and the topology used in small-tube OM theory. Salkeld (2022) provides small-ball results for Gaussian rough paths; Nilssen (2018) provides a Girsanov-type result for rough SDEs. The combined OM/KL theorem on enhanced path space remains open.
+This candidate links differential-form exactness, stochastic change of measure, and the topology used in small-tube OM theory. Salkeld (2022) provides small-ball results for Gaussian rough paths; Nilssen (2018) provides a Girsanov-type result for rough SDEs. The enhanced-path OM/KL theorem is now established for bounded C^3 drift and additive isotropic Brownian diffusion; see rough_path_om_kl_theorem.md.
 
 
 ## 5. Completed theorem: enhanced rough-path OM/KL bridge
@@ -81,3 +81,10 @@ The exactness condition \(d\alpha=0\) remains the criterion for continuity in th
 2. Treat state-dependent diffusion tensors and manifold-valued diffusions.
 3. Extend to fractional Brownian and other Gaussian rough drivers, using their enhanced Cameron–Martin structures.
 4. Study degenerate diffusion and jump-process analogues.
+
+
+## 7. Close predecessor and novelty boundary
+
+Carfagnini & Gordina (2026), DOI 10.3934/cpaa.2026080, prove an exact OM ratio for horizontal Brownian motion on the Heisenberg group under a horizontal sup-semimetric. This is a close predecessor in the two-dimensional step-2 setting. Their paper anticipates extension to broader Carnot groups.
+
+The current theorem uses the homogeneous rough-path Hölder metric, treats arbitrary finite-dimensional step-2 geometric lifts, and adds bounded smooth drift reweighting. The novelty boundary must be evaluated against this Heisenberg-group result, Maayan's first-level fractional-noise OM theory, Salkeld's Gaussian rough-path small-ball estimates, and the lifted Cameron–Martin theorem of Chiusole & Friz.
