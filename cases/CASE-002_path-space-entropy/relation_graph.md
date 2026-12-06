@@ -26,3 +26,23 @@ graph TD
 - The Euclidean Feynman–Kac path measure is a normalized Gibbs tilt of a Wiener reference measure.
 - Real-time path-integral amplitudes are not probability measures.
 \n## Relative OM / path-KL bridge\n\nFor equivalent path measures with a sufficiently regular Radon–Nikodym density, the OM reweighting theorem identifies the relative OM contrast with the negative log density. In the constant-drift example this contrast depends only on endpoint displacement and extends continuously to all continuous paths. Its negative expectation under the changed path law equals the path-space KL divergence. See Section 8 of `formal_results.md`.\n
+
+## Enhanced rough-path OM/KL bridge
+
+```mermaid
+graph TD
+  W[Brownian motion] --> L[Stratonovich step-2 lift]
+  L --> R[Reference rough-path measure]
+  R --> OM[Exact smooth-center OM ratio]
+  B[Bounded C3 drift] --> G[Girsanov log-density]
+  L --> I[Continuous rough integral]
+  B --> I
+  I --> G
+  G --> P[Drifted rough-path measure]
+  OM --> S[OM measure reweighting]
+  G --> S
+  S --> D[Relative OM contrast = -log RN density]
+  D --> K[Path-space KL identity]
+```
+
+The first-level uniform topology loses signed-area information. The step-2 lift retains it, making the Girsanov density continuous for non-gradient drift fields under the theorem assumptions. Carfagnini & Gordina's Heisenberg-group OM theorem is a close two-dimensional predecessor under a different horizontal semimetric.
