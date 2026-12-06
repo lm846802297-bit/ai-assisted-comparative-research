@@ -16,11 +16,21 @@
 | Known results | To be filled | To be filled | Which theorems, propositions, or empirical findings are established? | Result inventory |
 | Limitations of mapping | To be filled | To be filled | Where does the proposed correspondence fail? | Counterexample / mismatch list |
 
+### Additional fields required for variational theories
+
+| Dimension | Theory A | Theory B | Comparison question | Required artifact |
+|---|---|---|---|---|
+| Variational object | To be filled | To be filled | Is the varied object a path, field, density, measure, control, or parameter? | Declared variable and function/measure space |
+| Objective type | To be filled | To be filled | Is the criterion stationarity, minimum, maximum, or a constrained saddle? | First-variation statement and optimization direction |
+| Admissible domain | To be filled | To be filled | Which support, regularity, boundary conditions, and variations are allowed? | Admissible-set definition |
+| Reference measure | To be filled | To be filled | Relative to which measure is a probability density or action-weighted measure defined? | Base measure and Radon–Nikodym representation |
+| Objective semantics | To be filled | To be filled | Does the functional encode physical action, negative log probability, KL divergence, or a computational loss? | Semantic interpretation and derivation |
+
 ## Standard workflow
 
 1. **Source-grounded extraction:** extract definitions, assumptions, equations, theorems, and interpretations from primary sources. Record exact page, section, equation, theorem, DOI/URL, and access date. AI summaries are discovery aids, not source evidence.
 2. **Independent representations:** represent each theory separately before comparing them.
-3. **Candidate alignment:** generate lexical/conceptual, relational/inferential, mathematical/formal, and mechanistic/empirical alignments. Record evidence for each.
+3. **Candidate alignment:** generate lexical/conceptual, relational/inferential, mathematical/formal, mechanistic/empirical, and (where relevant) variational-objective alignments. Record evidence for each.
 4. **Contrastive analysis:** search for mismatches in domains, quantifiers, boundary conditions, causal direction, parameter regimes, topology, regularity assumptions, and interpretation rules.
 5. **Type the relation:** use the taxonomy in `03_relations/relation_taxonomy.md`. Do not call a relation an isomorphism unless bijectivity and structure preservation are established.
 6. **Formulate a transfer claim:** state what may transfer (definition, lemma, theorem, model, mechanism, method, or prediction) and list required hypotheses.
