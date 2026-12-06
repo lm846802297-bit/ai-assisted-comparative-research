@@ -29,7 +29,7 @@
 | Objective type | The variational criterion: stationarity, local/global minimum, maximum, or constrained saddle condition. | First- or higher-variation conditions and optimization statement. | Hamiltonian stationarity is not automatically global minimization. |
 | Admissible domain | The function space or measure family, support, regularity, boundary conditions, and allowed variations. | Explicit admissible set and boundary/endpoint conditions. | A formal equation without its admissible domain is incomplete. |
 | Reference measure | The base measure with respect to which a probability density or path-space Radon–Nikodym derivative is defined. | Explicit measure and absolute-continuity statement. | A negative-log density is not defined independently of its reference measure. |
-| Gibbs/action representation | A probability measure represented as \\(\\Pi(dx)=Z^{-1}e^{-S(x)}\\mu(dx)\\). | Specified \\(S\\), \\(\\mu\\), normalization, and integrability. | The action alone does not determine a probability measure. |
+| Gibbs/action representation | A probability measure represented as \(\Pi(dx)=Z^{-1}e^{-S(x)}\mu(dx)\). | Specified \(S\), \(\mu\), normalization, and integrability. | The action alone does not determine a probability measure. |
 
 ## Minimal representation of a theory
 
@@ -39,7 +39,7 @@ Represent a theory as
 \mathcal{T}=(\mathcal{L},\mathcal{O},\mathcal{A},\mathcal{R},\mathcal{V},\mathcal{D},\mathcal{M},\mathcal{P},\mathcal{I}),
 \]
 
-where \\(\\mathcal{L}\\) is language and definitions; \\(\\mathcal{O}\\) objects; \\(\\mathcal{A}\\) axioms and constraints; \\(\\mathcal{R}\\) relations, operations and inference rules; \\(\\mathcal{V}\\) variational object and objective type; \\(\\mathcal{D}\\) admissible domain and boundary conditions; \\(\\mathcal{M}\\) mathematical or computational models; \\(\\mathcal{P}\\) probability structure and reference measure, when relevant; and \\(\\mathcal{I}\\) interpretation linking formal objects to empirical referents.
+where \(\mathcal{L}\) is language and definitions; \(\mathcal{O}\) objects; \(\mathcal{A}\) axioms and constraints; \(\mathcal{R}\) relations, operations and inference rules; \(\mathcal{V}\) variational object and objective type; \(\mathcal{D}\) admissible domain and boundary conditions; \(\mathcal{M}\) mathematical or computational models; \(\mathcal{P}\) probability structure and reference measure, when relevant; and \(\mathcal{I}\) interpretation linking formal objects to empirical referents.
 
 This is a project schema, not a claim that every discipline has one canonical formalization. Fields that do not apply should be marked not applicable with a reason rather than silently omitted.
 
