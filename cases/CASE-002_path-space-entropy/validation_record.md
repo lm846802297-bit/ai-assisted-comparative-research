@@ -82,3 +82,26 @@ The next open mathematical problem is to identify useful, verifiable conditions 
 The candidate criterion in `regularity_criterion.md` combines the Girsanov log-density, Itô–Stratonovich conversion, exactness of a differential one-form, and Stokes' theorem. The gradient-drift sufficient condition and the nonzero-curl obstruction are derived in the note. This is a mathematical derivation from established ingredients; originality remains unassessed.
 
 The rough-path extension is motivated by the fact that the Stratonovich line integral depends on iterated-integral/area information. Salkeld supplies small-ball foundations for Gaussian rough paths, and Nilssen supplies a Girsanov framework for rough SDEs. Neither source, as inspected here, establishes the proposed OM/KL identity on enhanced rough-path space.
+
+
+## 9. Enhanced rough-path OM/KL theorem
+
+The new file rough_path_om_kl_theorem.md establishes the following under bounded \(C^3\) drift, constant isotropic nondegenerate diffusion, and step-2 Stratonovich rough-path topology:
+
+1. **Exact reference OM ratio:** for every smooth Cameron–Martin center \(h\in C^2\), the shifted rough-path small-ball ratio is exactly \(\exp[-(4D)^{-1}\int|\dot h|^2]\). The proof uses Salkeld's translation-isometry lemma and the Cameron–Martin formula; integration by parts makes the Cameron–Martin linear functional uniformly small on shrinking rough-path balls.
+2. **Continuous Girsanov density:** the logarithmic Radon–Nikodym density is a locally Lipschitz rough-path functional because the Stratonovich integral is a continuous rough integral for \(b\in C_b^3\).
+3. **OM reweighting:** Selk's metric-measure reweighting theorem gives the drifted OM functional on smooth Cameron–Martin lifts:
+   \[
+   OM_P(S_2(h))=\frac1{4D}\int|\dot h-b(h)|^2dt
+   +\frac12\int\nabla\cdot b(h)dt+C.
+   \]
+4. **Relative OM/KL identity:** the relative OM contrast extends continuously to all enhanced paths as the negative Girsanov log-density, and its negative expectation under the drifted law equals path-space KL.
+
+### Prior-art audit
+
+- Salkeld (2022) already proves rough-path translation isometry and Gaussian rough-path small-ball bounds, including a shifted-ball lower bound. The exact smooth-center ratio above is derived by adding a uniform estimate on the Cameron–Martin linear functional.
+- Chiusole & Friz (2026) prove a lifted Cameron–Martin theorem for abstract Wiener model spaces, including Gaussian rough-path lifts. This establishes enhanced quasi-invariance; the OM ratio is a separate step.
+- Selk (2025) supplies the OM measure-reweighting theorem.
+- Maayan (2018) computes OM functionals for additive fractional noise in supremum and first-level Hölder norms. The present construction uses the enhanced rough-path metric and retains second-level area information.
+
+The result is a derived combination of established ingredients. Novelty/priority remains subject to systematic review. No numerical simulation is required for this analytic theorem.
