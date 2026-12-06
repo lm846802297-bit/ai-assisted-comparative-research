@@ -102,3 +102,29 @@ This suggests a precise next question: can one construct a metric-measure OM the
 ## 5. Novelty status
 
 The proposition combines standard ingredients: Girsanov's theorem, Itô–Stratonovich conversion, exactness of differential one-forms, Stokes' theorem, and the OM measure-reweighting theorem. The project treats it as a candidate structural criterion and will not claim priority until a focused review of stochastic path-space topology, OM functionals, and rough-path measure transformations is complete.
+
+## 2.1 Explicit non-gradient example: planar rotational drift
+
+Take \(U=\mathbb R^2\) and
+\[
+b(x,y)=\kappa(-y,x),\qquad \kappa\neq0.
+\]
+Then
+\[
+\alpha=\frac{\kappa}{2D}(-y\,dx+x\,dy),
+\qquad
+d\alpha=\frac{\kappa}{D}\,dx\wedge dy\neq0.
+\]
+For a circle of radius \(r\) centered at the origin,
+\[
+\oint\alpha
+=\frac{\kappa}{D}\pi r^2.
+\]
+Traverse this circle \(n\) times with \(r_n=n^{-1/2}\). The path remains within distance \(n^{-1/2}\) of the constant zero path, while its total line integral remains \(\kappa\pi/D\). The remaining time-integral term in the Girsanov log-density is
+\[
+\frac{1}{4D}\int_0^T\|b(\psi_t)\|^2dt
+=\frac{\kappa^2T}{4Dn}\longrightarrow0,
+\]
+and \(\nabla\cdot b=0\). Hence the full log-density functional does not converge to its value at the constant path, proving the uniform-topology obstruction explicitly.
+
+The missing information is the signed area accumulated by the rapidly repeated small loops. An enhanced path retaining its second-level iterated integral records this area.
