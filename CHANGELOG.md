@@ -1,5 +1,21 @@
 # Changelog
 
+## 2026-12-07 — CASE-002 numerical validation added
+
+- Added a one-million-path Monte Carlo check of the constant-drift Girsanov path-space KL identity.
+- Tested three time grids (10, 100, and 1000 steps); all estimates were within 1.5 estimated standard errors of the exact value.
+- Archived the executable script, native JSON output, environment, and SHA-256 hashes.
+- Confirmed no visible timestep bias in this constant-drift test; grid-to-grid variation is consistent with sampling noise.
+- No nonlinear-drift, OM small-tube, Feynman–Kac operator, or AI benchmark is claimed as numerically tested.
+
+## 2026-12-07 — CASE-002 added
+
+- Added a source-grounded comparison of Girsanov path measures, path-space KL, stochastic control energy, Schrödinger bridges, Feynman–Kac path measures, and Onsager–Machlup functionals.
+- Derived the Girsanov path-KL identity and path-space Gibbs variational identity under explicit assumptions.
+- Matched the Euclidean Schrödinger semigroup to Wiener measure through Feynman–Kac.
+- Added a relation graph, mapping matrix, mismatch ledger, worked examples, and source-validation record.
+- Distinguished path-law KL from OM small-tube functionals and real-time oscillatory path-integral amplitudes.
+
 ## 2026-12-07 — CASE-001 added to v0.1 research branch
 
 - Added a source-grounded comparison of Hamilton's principle, variational Bayesian inference, the FEP inference objective, Onsager–Machlup path MAP, and path-space variational inference.
