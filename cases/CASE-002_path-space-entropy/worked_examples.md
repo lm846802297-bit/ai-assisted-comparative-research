@@ -102,3 +102,19 @@ Therefore \(\Delta OM_{P^a|R}=-\log(dP^a/dR)\). Its continuous endpoint-dependen
 \]
 
 This example gives an exact link between the OM small-tube contrast and the global path-law KL divergence. The equality is a relative statement: the separate OM functionals need not be finite on typical Brownian paths.
+
+
+## Example 5. Rotational drift in enhanced rough-path topology
+
+Let \(b(x,y)=\kappa(-y,x)\) in a region containing the path. Define the signed Lévy area
+\[
+\mathcal A(\mathbf x)=\frac12\int_0^T(x_t^1\,dx_t^2-x_t^2\,dx_t^1).
+\]
+Then the Stratonovich Girsanov log-density contains
+\[
+\frac1{2D}\int b(x_t)\cdot d\mathbf x_t
+=\frac{\kappa}{D}\mathcal A(\mathbf x).
+\]
+The uniform path does not determine this area continuously, as the shrinking-loop counterexample shows. The step-2 rough path does retain it, and the rough integral is continuous in the enhanced topology. With a smooth radial cutoff on the rotational drift, the coefficients are bounded and satisfy the assumptions of Theorem 3 in rough_path_om_kl_theorem.md.
+
+This is the concrete non-gradient case covered by the rough-path OM/KL theorem.
