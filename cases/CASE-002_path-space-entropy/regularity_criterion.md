@@ -1,4 +1,4 @@
-# CASE-002 — Candidate Regularity Criterion for the OM/KL Bridge
+# CASE-002 — Uniform-Topology Exactness Criterion for the OM/KL Bridge
 
 **Status:** Uniform-topology exactness criterion derived; enhanced rough-path OM/KL theorem established under the assumptions in rough_path_om_kl_theorem.md; priority/originality review remains open.  
 **Purpose:** Identify when a Girsanov path-density functional is continuous in the uniform path topology, so that the metric-measure OM reweighting theorem can be applied directly.
