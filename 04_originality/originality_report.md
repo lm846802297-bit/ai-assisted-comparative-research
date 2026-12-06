@@ -54,3 +54,18 @@ For each source record bibliographic metadata, exact contribution, task, represe
 ## Preliminary conclusion
 
 The project has a plausible methods contribution if formal relation typing, transfer conditions, and independent validation are central. Originality depends on a benchmark and case studies demonstrating an advantage over existing retrieval, analogy, and agentic discovery systems.
+
+## CASE-001-specific prior art
+
+The first calibration case adds a more precise prior-art boundary:
+
+| Existing work | Established result | Consequence for this project |
+|---|---|---|
+| Blei, Kucukelbir & McAuliffe (2017), variational inference review | KL/ELBO objective identity for Bayesian posterior approximation. | Do not claim the VI/free-energy identity as new. |
+| Bröcker (2018), stochastic variational data assimilation | The continuous-time SDE MAP path uses the Onsager–Machlup functional; a residual-square energy functional is not generally sufficient. | Use the OM correction as a hard-negative benchmark for superficially similar cost functionals. |
+| Radomski & Dołęga (2024), FEP versus Hamilton's principle | Directly distinguishes logical equivalence from formal analogy and argues for the weaker analogy reading. | The FEP–Hamilton comparison is an existing debate, not a new discovery of this project. |
+| Vargas et al. (ICLR 2024), controlled Monte Carlo diffusions | Connects variational inference and optimal transport through divergences on path space. | Path-space VI and diffusion connections are established prior art. |
+| Huang, Zhou & Duan (2025), jump-diffusion OM functional | Derives OM functionals for jump-diffusion processes. | OM path-action theory already extends beyond Gaussian diffusion settings. |
+
+The case's methodological refinement is to require the variational object, objective type, admissible domain, and reference measure in every comparison record. This is a proposed evaluation criterion for the method, not a priority claim about the underlying mathematics.
+
