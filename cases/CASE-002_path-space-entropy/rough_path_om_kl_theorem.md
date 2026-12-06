@@ -124,7 +124,7 @@ where \(X_0=0\). Thus
 \left|\int_0^T\dot h_t\cdot dw_t\right|
 \le C_h\varepsilon\longrightarrow0.
 \]
-The exponential factor inside the conditional expectation consequently converges uniformly to one on \(A_\varepsilon\). Dividing by \(R(A_\varepsilon)>0\) proves the claimed ratio. \(\square\)
+The exponential factor inside the conditional expectation consequently converges uniformly to one on \(A_\varepsilon\). By the Gaussian rough-path small-ball result, \(R(A_\varepsilon)>0\) for every \(\varepsilon>0\). Dividing by this positive probability proves the claimed ratio. \(\square\)
 
 **Source basis.** The translation isometry is Salkeld (2022), Lemma 2.8. The Cameron–Martin change of measure is classical. The additional estimate above upgrades the shifted-ball lower bound in Salkeld, Lemma 3.2, to an exact small-radius ratio for smooth Cameron–Martin centers.
 
