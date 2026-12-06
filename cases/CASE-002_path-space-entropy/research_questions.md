@@ -47,3 +47,17 @@ Relevant subproblems:
 5. Distinguish the pathwise log-likelihood ratio from its expectation and from small-tube asymptotics in every theorem statement.
 
 The known constant-drift result is a calibration case. General state-dependent drift is the next theorem target, pending a full literature review.
+
+## Candidate exactness criterion: uniform paths versus enhanced paths
+
+For additive isotropic diffusion, the Girsanov log-density contains the Stratonovich line integral of the drift one-form
+\[
+\alpha=\frac{1}{2D}b\cdot dx.
+\]
+The new note `regularity_criterion.md` derives the following candidate criterion on a convex domain:
+
+- If \(d\alpha=0\), then \(\alpha=d\Phi\), the line integral reduces to \(\Phi(X_T)-\Phi(X_0)\), and the Girsanov density admits a continuous extension in the uniform path topology (subject to coefficient and integrability assumptions).
+- If \(d\alpha\neq0\) somewhere, small loops with vanishing uniform amplitude but non-vanishing total circulation show that the line-integral functional is not continuous in the uniform topology.
+- The natural next step is to lift paths with their iterated integrals and investigate whether the Girsanov density and OM contrast become continuous in a rough-path metric.
+
+This candidate links differential-form exactness, stochastic change of measure, and the topology used in small-tube OM theory. Salkeld (2022) provides small-ball results for Gaussian rough paths; Nilssen (2018) provides a Girsanov-type result for rough SDEs. The combined OM/KL theorem on enhanced path space remains open.
