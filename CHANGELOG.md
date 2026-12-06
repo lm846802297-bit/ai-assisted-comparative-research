@@ -59,3 +59,10 @@
 - Established the relative OM/KL identity for non-gradient drifts under the stated assumptions.
 - Added the rotational-drift Lévy-area example and audited prior work by Maayan (2018), Salkeld (2022), Chiusole & Friz (2026), and Selk (2025).
 - Marked extension to fractional Gaussian drivers, variable diffusion tensors, manifolds, degenerate diffusion, and jumps as subsequent theorem work.
+
+
+## 2026-12-07 — Heisenberg-group OM predecessor added to CASE-002 prior-art review
+
+- Inspected Carfagnini & Gordina (2026), DOI 10.3934/cpaa.2026080.
+- Recorded its exact OM ratio for horizontal Brownian motion on the Heisenberg group under a horizontal sup-semimetric.
+- Refined the novelty boundary: the Heisenberg result is a close predecessor for the two-dimensional step-2 setting; CASE-002 uses a homogeneous rough-path Hölder metric, arbitrary finite-dimensional step-2 lifts, and adds bounded smooth drift reweighting.
