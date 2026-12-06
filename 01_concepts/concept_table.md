@@ -21,18 +21,28 @@
 | Independent verification | Evaluation not relying solely on the model output that generated the claim. | Proof assistant, independent derivation, separate implementation, data, or expert audit. | Re-prompting the same model is not independent verification. |
 | Provenance | Traceable record of sources, versions, prompts, model settings, transformations, and validation artifacts. | Persistent identifiers, hashes, dated logs. | A bibliography alone does not provide computational provenance. |
 
+## Additional concepts introduced by CASE-001
+
+| Term | Operational definition | Evidence required | Common confusion to avoid |
+|---|---|---|---|
+| Variational object | The mathematical entity over which an objective is varied: a trajectory, field, density, probability measure, control, or parameter vector. | Explicit domain and variable declaration. | Two functionals do not define the same problem merely because both are minimized. |
+| Objective type | The variational criterion: stationarity, local/global minimum, maximum, or constrained saddle condition. | First- or higher-variation conditions and optimization statement. | Hamiltonian stationarity is not automatically global minimization. |
+| Admissible domain | The function space or measure family, support, regularity, boundary conditions, and allowed variations. | Explicit admissible set and boundary/endpoint conditions. | A formal equation without its admissible domain is incomplete. |
+| Reference measure | The base measure with respect to which a probability density or path-space Radon–Nikodym derivative is defined. | Explicit measure and absolute-continuity statement. | A negative-log density is not defined independently of its reference measure. |
+| Gibbs/action representation | A probability measure represented as \\(\\Pi(dx)=Z^{-1}e^{-S(x)}\\mu(dx)\\). | Specified \\(S\\), \\(\\mu\\), normalization, and integrability. | The action alone does not determine a probability measure. |
+
 ## Minimal representation of a theory
 
 Represent a theory as
 
 \[
-\mathcal{T}=(\mathcal{L},\mathcal{O},\mathcal{A},\mathcal{R},\mathcal{M},\mathcal{I}),
+\mathcal{T}=(\mathcal{L},\mathcal{O},\mathcal{A},\mathcal{R},\mathcal{V},\mathcal{D},\mathcal{M},\mathcal{P},\mathcal{I}),
 \]
 
-where \(\mathcal{L}\) is language and definitions; \(\mathcal{O}\) objects; \(\mathcal{A}\) axioms and constraints; \(\mathcal{R}\) relations, operations and inference rules; \(\mathcal{M}\) mathematical or computational models; and \(\mathcal{I}\) interpretation linking formal objects to empirical referents.
+where \\(\\mathcal{L}\\) is language and definitions; \\(\\mathcal{O}\\) objects; \\(\\mathcal{A}\\) axioms and constraints; \\(\\mathcal{R}\\) relations, operations and inference rules; \\(\\mathcal{V}\\) variational object and objective type; \\(\\mathcal{D}\\) admissible domain and boundary conditions; \\(\\mathcal{M}\\) mathematical or computational models; \\(\\mathcal{P}\\) probability structure and reference measure, when relevant; and \\(\\mathcal{I}\\) interpretation linking formal objects to empirical referents.
 
-This is a project schema, not a claim that every discipline has one canonical formalization.
+This is a project schema, not a claim that every discipline has one canonical formalization. Fields that do not apply should be marked not applicable with a reason rather than silently omitted.
 
 ## Candidate mapping record
 
-Every proposed relation specifies: source and target theories; source and target objects; mapping \(\Phi\) and its domain/codomain; preserved relations or operations; assumptions required; unmapped or unpreserved structures; and evidence status (conjectured, supported, formally proved, empirically supported, or refuted).
+Every proposed relation specifies: source and target theories; source and target objects; variational object; objective type; admissible domain and boundary conditions; reference measure when probabilities are involved; mapping \(\Phi\) and its domain/codomain; preserved relations or operations; assumptions required; unmapped or unpreserved structures; and evidence status (conjectured, supported, formally proved, empirically supported, or refuted).
