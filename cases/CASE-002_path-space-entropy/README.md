@@ -1,7 +1,7 @@
 # CASE-002 — Path-Space Entropy, Stochastic Action, and Euclidean Path Integrals
 
 **Date:** 2026-12-07  
-**Status:** Source-grounded mathematical case study; core identities derived; constant-drift Monte Carlo check completed; comparative AI benchmark not run.  
+**Status:** Source-grounded mathematical case study; core identities derived; relative OM/KL bridge established for constant drift; Monte Carlo check completed; comparative AI benchmark not run.  
 **Question:** Under what assumptions can action-like functionals on stochastic paths be identified with relative entropy or Gibbs variational objectives?
 
 ## Executive result
@@ -9,19 +9,24 @@
 This comparison reveals three related but mathematically distinct objects:
 
 1. **Path-space relative entropy:** a rigorous KL divergence between probability measures on trajectory space. Under Girsanov assumptions, changing a diffusion drift has a KL cost equal to expected quadratic control energy.
-2. **Onsager–Machlup (OM) functional:** a local small-tube / small-ball asymptotic functional used to compare probabilities of neighborhoods of paths. For constant nondegenerate diffusion, its expression contains both a squared drift-mismatch term and a divergence correction. It is not simply the Girsanov log-likelihood ratio.
-3. **Euclidean Feynman–Kac path measure:** a Gibbs tilt of a Wiener reference measure by a potential-energy functional. The kinetic part is encoded in the Brownian reference measure; the potential is the Radon–Nikodym weight. This gives an exact path-space Gibbs/KL identity.
+2. **Onsager–Machlup (OM) functional:** a local small-tube / small-ball asymptotic functional used to compare probabilities of neighborhoods of paths. For constant nondegenerate diffusion, its expression contains both a squared drift-mismatch term and a divergence correction.
+3. **Euclidean Feynman–Kac path measure:** a Gibbs tilt of a Wiener reference measure by a potential-energy functional. The kinetic part is encoded in the Brownian reference measure; the potential is the Radon–Nikodym weight.
 
-## Main mathematical results in this case file
+## Main mathematical results
 
-- **Theorem A (Girsanov path-KL identity):** for two diffusion laws with the same nondegenerate diffusion coefficient and initial law, under absolute-continuity and integrability conditions, path-space KL equals one-half the expected squared normalized drift difference.
-- **Theorem B (path-space Gibbs variational identity):** tilting a reference path measure by a nonnegative-integrable exponential weight gives an exact free-energy/KL decomposition.
-- **Theorem C (Feynman–Kac interpretation):** Euclidean Schrödinger semigroups admit a Wiener-measure representation; the corresponding normalized path ensemble is a Gibbs measure relative to Brownian motion.
-- **OM distinction:** small-tube asymptotics involve a divergence/Jacobian term and a chosen path-space geometry. This functional and a Girsanov RN derivative answer different questions.
+- **Girsanov path-KL identity:** path-space KL equals one-half the expected squared normalized drift difference under explicit absolute-continuity and integrability conditions.
+- **Path-space Gibbs variational identity:** exponential tilting of a reference path measure gives an exact free-energy/KL decomposition.
+- **Feynman–Kac interpretation:** Euclidean Schrödinger semigroups admit a Wiener-measure representation.
+- **Relative OM/KL bridge:** the established OM measure-reweighting theorem implies that, under a common path-space metric and suitable continuity assumptions, the relative OM contrast equals the negative log Radon–Nikodym derivative up to normalization. In the constant-drift Brownian case this is explicit and extends continuously to all continuous paths:
+  [
+  OM_{P^a}(psi)-OM_R(psi)
+  =-lograc{dP^a}{dR}(psi).
+  ]
+  Its negative expectation under (P^a) is the path-space KL divergence.
 
 ## Numerical validation
 
-The constant-drift path-KL identity was checked with 1,000,000 simulated paths per grid at 10, 100, and 1000 time steps. All estimates were within 1.5 standard errors of the exact value. See `numerical_validation.md`, `numerical_results.json`, and `numerical_check.py`.
+The constant-drift path-KL / relative OM identity was checked with 1,000,000 simulated paths per grid at 10, 100, and 1000 time steps. All estimates were within 1.5 standard errors of the exact value. See `numerical_validation.md`, `numerical_results.json`, and `numerical_check.py`.
 
 ## Relation classification
 
@@ -31,12 +36,13 @@ The constant-drift path-KL identity was checked with 1,000,000 simulated paths p
 | Path-space KL ↔ stochastic control energy | Exact expected control-cost identity | Derived under stated assumptions |
 | Path-space Gibbs tilt ↔ relative entropy minimization | Exact Gibbs variational identity | Proved |
 | Euclidean quantum semigroup ↔ Wiener path measure | Feynman–Kac representation | Established theorem; source-grounded |
-| OM functional ↔ Girsanov log RN derivative | Related but distinct | Must not be identified term-by-term |
+| Relative OM contrast ↔ path-space KL | Negative log RN density and its expectation | Established under OM reweighting assumptions; explicitly checked for constant drift |
+| OM functional ↔ Girsanov log RN derivative | Related but distinct as absolute functionals | Their relative contrast is the appropriate bridge |
 | Real-time Feynman path integral ↔ probability measure | Not a direct probability identity | Oscillatory complex weight; requires separate construction |
 
 ## Main discovery from the comparison
 
-The common mathematical structure is not "all paths minimize an action." It is a more precise architecture:
+The common mathematical structure is a reference-measure architecture:
 
 - choose a reference probability measure on path space;
 - define an absolutely continuous change of measure;
@@ -44,11 +50,15 @@ The common mathematical structure is not "all paths minimize an action." It is a
 - express the optimization as relative-entropy minimization;
 - derive the induced dynamics or semigroup.
 
-This architecture links stochastic control, Schrödinger bridges, large deviations, and Euclidean quantum mechanics while keeping OM small-ball functionals conceptually separate.
+The relative OM contrast gives a second representation of the path-space log-likelihood ratio when the measure-reweighting theorem applies. This is the precise connection between small-tube path geometry and global path-law information.
 
 ## Literature overlap and novelty boundary
 
-These relations are established in stochastic control, Schrödinger bridge theory, Feynman–Kac theory, and rigorous OM analysis. This case does not claim a new general path-space entropy theorem. Its contribution to the project is a structured cross-domain reconstruction, an explicit relation taxonomy, and a validation protocol that prevents conflating different notions of action and probability.
+These relations are established across stochastic control, Schrödinger bridge theory, Feynman–Kac theory, and metric-measure OM analysis. The general OM reweighting formula is established by Selk (2025), and covariant OM principles for active/inertial systems are developed by Yasuda et al. (2026). This case does not claim a new general OM transformation theorem. Its contribution is the explicit cross-domain reconstruction and the constant-drift OM/KL corollary with an independent Monte Carlo check.
+
+## Open theorem problem
+
+Determine sufficient conditions for state-dependent diffusion drifts under which the Girsanov log-density has the regularity required by the OM measure-reweighting theorem, and the relative OM contrast admits an integrable extension to the full path space. The constant-drift result is the calibration case.
 
 ## Files
 
