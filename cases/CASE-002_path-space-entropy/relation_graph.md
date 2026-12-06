@@ -25,3 +25,4 @@ graph TD
 - The OM functional is a small-neighborhood asymptotic object.
 - The Euclidean Feynman–Kac path measure is a normalized Gibbs tilt of a Wiener reference measure.
 - Real-time path-integral amplitudes are not probability measures.
+\n## Relative OM / path-KL bridge\n\nFor equivalent path measures with a sufficiently regular Radon–Nikodym density, the OM reweighting theorem identifies the relative OM contrast with the negative log density. In the constant-drift example this contrast depends only on endpoint displacement and extends continuously to all continuous paths. Its negative expectation under the changed path law equals the path-space KL divergence. See Section 8 of `formal_results.md`.\n
