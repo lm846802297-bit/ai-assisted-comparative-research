@@ -61,3 +61,23 @@ The new note `regularity_criterion.md` derives the following candidate criterion
 - The natural next step is to lift paths with their iterated integrals and investigate whether the Girsanov density and OM contrast become continuous in a rough-path metric.
 
 This candidate links differential-form exactness, stochastic change of measure, and the topology used in small-tube OM theory. Salkeld (2022) provides small-ball results for Gaussian rough paths; Nilssen (2018) provides a Girsanov-type result for rough SDEs. The combined OM/KL theorem on enhanced path space remains open.
+
+
+## 5. Completed theorem: enhanced rough-path OM/KL bridge
+
+The open problem from the initial case study has been resolved for bounded \(C^3\) drift fields and additive isotropic Brownian diffusion. See rough_path_om_kl_theorem.md.
+
+The theorem establishes:
+- exact small-ball ratios for smooth Cameron–Martin centers in the homogeneous rough-path Hölder metric;
+- local Lipschitz continuity of the Girsanov log-density on step-2 rough-path space;
+- the explicit drifted OM functional;
+- the identity between path-space KL and the negative expected continuous extension of the relative OM contrast.
+
+The exactness condition \(d\alpha=0\) remains the criterion for continuity in the ordinary uniform path topology. In enhanced rough-path topology, the second-level area restores continuity for general smooth bounded drifts.
+
+## 6. Remaining theorem extensions
+
+1. Extend the smooth-center OM ratio from \(C^2\) paths to the maximal Cameron–Martin class for which the linear functional is uniformly small on shrinking rough-path balls.
+2. Treat state-dependent diffusion tensors and manifold-valued diffusions.
+3. Extend to fractional Brownian and other Gaussian rough drivers, using their enhanced Cameron–Martin structures.
+4. Study degenerate diffusion and jump-process analogues.
