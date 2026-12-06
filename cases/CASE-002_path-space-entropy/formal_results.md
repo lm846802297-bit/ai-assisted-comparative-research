@@ -177,3 +177,92 @@ Open extensions:
 - multiplicative/noisy and degenerate diffusions;
 - jump processes and infinite-dimensional SPDEs;
 - path-space limits connecting Schrödinger bridges to deterministic optimal transport.
+
+## 8. Relative Onsager–Machlup contrast and path-space KL
+
+The measure-reweighting theorem for Onsager–Machlup functionals gives a precise bridge between local small-ball geometry and a global Radon–Nikodym derivative.
+
+Let \((\Omega,d,R)\) be a metric-measure path space with an Onsager–Machlup functional \(\mathrm{OM}_R\) on a set \(Z\subseteq\Omega\). Suppose
+\[
+P=fR,\qquad f=e^{-V}>0,
+\]
+where \(V\) is locally uniformly continuous on the region in which the OM functional is defined. The general metric-measure reweighting theorem (Selk, 2025) yields
+\[
+\mathrm{OM}_P(\omega)
+=\mathrm{OM}_R(\omega)-\log f(\omega)+C,
+\qquad \omega\in Z,
+\]
+where \(C\) reflects the additive normalization freedom of OM functionals.
+
+Define the **relative OM contrast**
+\[
+\Delta\mathrm{OM}_{P|R}(\omega)
+:=\mathrm{OM}_P(\omega)-\mathrm{OM}_R(\omega).
+\]
+Choose the additive normalization so that \(C=0\). Then
+\[
+\boxed{
+\Delta\mathrm{OM}_{P|R}(\omega)
+=-\log\frac{dP}{dR}(\omega).
+}
+\]
+If the right-hand side has a measurable, \(P\)-integrable extension from \(Z\) to the path space, then
+\[
+\boxed{
+D_{\rm KL}(P\Vert R)
+=-\mathbb E_P[\Delta\mathrm{OM}_{P|R}].
+}
+\]
+
+This formula is a relation between the **relative OM contrast**, not the separate expectations of \(\mathrm{OM}_P\) and \(\mathrm{OM}_R\). In Wiener spaces, individual OM functionals may be finite only on a Cameron–Martin subset of zero Wiener measure. The relative contrast can nevertheless extend to the whole path space when the RN density has the required regularity.
+
+### Corollary: constant-drift Brownian motion
+
+Let
+\[
+R:\quad dX_t=\sqrt{2D}\,dW_t,
+\qquad
+P^a:\quad dX_t=a\,dt+\sqrt{2D}\,dW_t^a,
+\]
+with fixed initial point and constant \(a\in\mathbb R\). For absolutely continuous candidate paths \(\psi\) with the same initial point, the OM functionals (with compatible normalization) are
+\[
+\mathrm{OM}_R(\psi)
+=\frac{1}{4D}\int_0^T\dot\psi_t^2dt,
+\]
+\[
+\mathrm{OM}_{P^a}(\psi)
+=\frac{1}{4D}\int_0^T(\dot\psi_t-a)^2dt.
+\]
+Their relative contrast is
+\[
+\begin{aligned}
+\Delta\mathrm{OM}_{P^a|R}(\psi)
+&=\frac{1}{4D}\int_0^T
+\left[(\dot\psi_t-a)^2-\dot\psi_t^2\right]dt\\
+&=-\frac{a}{2D}(\psi_T-\psi_0)+\frac{a^2T}{4D}.
+\end{aligned}
+\]
+The Girsanov log-density is
+\[
+\log\frac{dP^a}{dR}(\omega)
+=\frac{a}{2D}(\omega_T-\omega_0)-\frac{a^2T}{4D}.
+\]
+Hence, pathwise on the common OM domain,
+\[
+\boxed{
+\Delta\mathrm{OM}_{P^a|R}
+=-\log\frac{dP^a}{dR}.
+}
+\]
+The relative contrast extends continuously to all continuous paths because it depends only on the endpoints. Taking expectation under \(P^a\),
+\[
+-\mathbb E_{P^a}[\Delta\mathrm{OM}_{P^a|R}]
+=\frac{a^2T}{4D}
+=D_{\rm KL}(P^a\Vert R).
+\]
+
+### Interpretation and scope
+
+This is the exact connection sought between the OM and path-space entropy constructions in the constant-drift case: the OM contrast measures the negative log likelihood ratio locally along candidate paths, and its expectation under the changed path law gives the global path-space KL divergence.
+
+For general state-dependent drift, the Girsanov stochastic integral need not define a locally uniformly continuous functional in the chosen path topology. The extension therefore requires a separate regularity argument; the constant-drift corollary does not establish it automatically.
