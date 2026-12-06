@@ -71,3 +71,13 @@ Determine sufficient conditions for state-dependent diffusion drifts under which
 - `numerical_results.json`: native machine-readable output.
 - `numerical_check.py`: reproducible numerical check.
 - `research_questions.md`: next propositions and benchmark tasks.
+
+## Candidate regularity criterion
+
+A further mathematical note, `regularity_criterion.md`, derives a criterion for continuity of the Girsanov path-density functional in the uniform path topology:
+
+- if the drift one-form \(\alpha=b\cdot dx/(2D)\) is exact, its Stratonovich line integral reduces to an endpoint potential and the log-density has a continuous path-functional extension;
+- if \(d\alpha\neq0\), small loops with shrinking uniform amplitude but non-vanishing total circulation obstruct continuity in the uniform topology;
+- an enhanced rough-path topology is a natural candidate for retaining the missing area information.
+
+This is a candidate regularity result assembled from Girsanov, Itô–Stratonovich conversion, exact differential forms, and Stokes' theorem. Its originality and the full rough-path OM construction remain open.
