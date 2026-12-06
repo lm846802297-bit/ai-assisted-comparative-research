@@ -64,3 +64,13 @@ This check validates the implemented constant-drift likelihood-ratio formula. It
 
 The run used ChatGPT Linux, not GitHub Actions.
 \n## Relative OM contrast check\n\nFor the constant-drift pair, the OM contrast is exactly the negative Girsanov log-density:\n\\[\\Delta OM_{P^a|R}=-\\log(dP^a/dR).\\]\nTherefore the same Monte Carlo estimate of the mean log RN derivative also estimates the negative mean relative OM contrast. The three grid estimates in the table are consequently a numerical check of both representations. This is a single shared sample calculation, not an independent second simulation.\n
+## Exact-source reproduction check
+
+On 2026-12-07, the numerical script was fetched from the current PR branch and re-executed in ChatGPT Linux.
+
+- Re-executed script SHA-256: `931d104f6a7785db0c18caf0a11693809dd25951a63df8201aa5818e7bbe41be`
+- Re-executed native JSON SHA-256: `fea5f3c3b3617dad6a76469f0e502577e516e4954e10353f6dfa1d7fd1f3e595`
+- Both hashes match the archived source and output exactly.
+- Runtime check: Python 3.13.5, NumPy 2.3.5, Linux 6.18.64, x86_64, 5 available CPUs.
+
+This verifies exact reproduction of the archived Monte Carlo record from the PR branch. It is a provenance/re-execution check using the same algorithm and fixed seed; the mathematical Girsanov identity remains the independent analytic validation.
