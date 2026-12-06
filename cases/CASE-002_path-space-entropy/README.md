@@ -81,3 +81,7 @@ A further mathematical note, `regularity_criterion.md`, derives a criterion for 
 - an enhanced rough-path topology is a natural candidate for retaining the missing area information.
 
 This is a candidate regularity result assembled from Girsanov, Itô–Stratonovich conversion, exact differential forms, and Stokes' theorem. Its originality and the full rough-path OM construction remain open.
+
+## Uniform-topology regularity result
+
+The candidate note `regularity_criterion.md` now includes an explicit rotational-drift counterexample. For \(b(x,y)=\kappa(-y,x)\), shrinking loops converge uniformly to a constant path while the Girsanov line integral retains a nonzero circulation. This shows why a rough-path lift is required for non-gradient drifts.
