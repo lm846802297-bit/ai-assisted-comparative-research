@@ -93,7 +93,7 @@ Relevant established work includes:
 - **Maayan (2018):** OM functionals for additive fractional noise in supremum and first-level Hölder norms.
 - **Carfagnini & Gordina (2026):** OM functional for horizontal Brownian motion on the Heisenberg group under a horizontal sup-semimetric. This is a close predecessor in the two-dimensional step-2 setting; the present construction uses the homogeneous rough-path Hölder metric and adds bounded smooth drift reweighting.
 
-The current result combines established ingredients and derives the stated rough-path OM/KL theorem. Priority and novelty remain provisional pending a systematic review of Carnot-group OM theory, rough-path small-ball ratios, fractional-noise OM theory, and lifted measure reweighting.
+The current result combines established ingredients and derives the stated rough-path OM/KL theorem. The two-dimensional energy normalization agrees with Carfagnini & Gordina's Heisenberg-group OM theorem under a different horizontal semimetric. Priority and novelty remain provisional pending a systematic review of Carnot-group OM theory, rough-path small-ball ratios, fractional-noise OM theory, and lifted measure reweighting.
 
 ## Remaining theorem extensions
 
