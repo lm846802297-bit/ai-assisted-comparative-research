@@ -67,3 +67,15 @@ Then
 - Euclidean Schrödinger semigroup ↔ Wiener measure: **Feynman–Kac theorem**.
 - OM ↔ Girsanov: **related constructions, not interchangeable expressions**.
 - Real-time Feynman path integral ↔ probability: **no direct identification**.
+
+## Relative OM contrast ↔ path-space KL
+
+| Object | Expression in the constant-drift case |
+|---|---|
+| Reference path law | \(R: dX=\sqrt{2D}\,dW\) |
+| Changed path law | \(P^a: dX=a\,dt+\sqrt{2D}\,dW^a\) |
+| Girsanov log-density | \(\log(dP^a/dR)=\frac{a}{2D}(X_T-X_0)-\frac{a^2T}{4D}\) |
+| Relative OM contrast | \(\Delta OM_{P^a|R}=OM_{P^a}-OM_R=-\log(dP^a/dR)\) |
+| Path-space KL | \(D_{KL}(P^a\Vert R)=-E_{P^a}[\Delta OM_{P^a|R}]=\frac{a^2T}{4D}\) |
+
+This is an exact cross-representation identity when the two OM functionals use the same path-space metric and compatible normalization. It is an application of the general OM measure-reweighting theorem. For general drift changes, continuity/integrability of the Girsanov density in the topology used to define OM must be proved separately.
