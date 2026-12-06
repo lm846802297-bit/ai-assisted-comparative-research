@@ -79,3 +79,15 @@ Then
 | Path-space KL | \(D_{KL}(P^a\Vert R)=-E_{P^a}[\Delta OM_{P^a|R}]=\frac{a^2T}{4D}\) |
 
 This is an exact cross-representation identity when the two OM functionals use the same path-space metric and compatible normalization. It is an application of the general OM measure-reweighting theorem. For general drift changes, continuity/integrability of the Girsanov density in the topology used to define OM must be proved separately.
+
+
+## Enhanced rough-path relation
+
+| Pair | Relation | Status |
+|---|---|---|
+| Gaussian rough-path lift ↔ smooth Cameron–Martin center | Exact shifted small-ball ratio | Derived for \(C^2\) centers using translation isometry and Cameron–Martin formula |
+| Drifted diffusion lift ↔ Brownian rough-path lift | Continuous Girsanov reweighting | Proved for bounded \(C^3\) drift and constant isotropic diffusion |
+| Rough-path OM ↔ path-space KL | Negative expected relative OM contrast | Established under the stated assumptions |
+| Non-gradient drift ↔ second-level area | Area-sensitive Girsanov density becomes continuous | Explicit rotational-drift example |
+
+The detailed theorem is in rough_path_om_kl_theorem.md.
