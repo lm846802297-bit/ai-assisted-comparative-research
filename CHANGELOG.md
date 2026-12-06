@@ -49,3 +49,13 @@
 - Nonzero exterior derivative creates area sensitivity; a planar rotational drift with shrinking repeated loops gives an explicit counterexample to uniform-topology continuity.
 - Identified enhanced rough-path topology as the natural next setting for retaining the missing iterated-integral information.
 - Added the candidate proposition, explicit counterexample, and source review of Gaussian rough-path small-ball estimates and Girsanov results for rough SDEs.
+
+
+## 2026-12-07 — CASE-002 rough-path OM/KL theorem
+
+- Derived an exact small-ball ratio for smooth Cameron–Martin centers of the Stratonovich Brownian rough-path lift, using Salkeld's Young-translation isometry and the Cameron–Martin formula.
+- Proved that the Girsanov log-density is locally Lipschitz in the step-2 rough-path topology for bounded C^3 drift and constant isotropic diffusion.
+- Applied the OM measure-reweighting theorem to obtain the explicit drifted OM action and the continuous relative OM contrast.
+- Established the relative OM/KL identity for non-gradient drifts under the stated assumptions.
+- Added the rotational-drift Lévy-area example and audited prior work by Maayan (2018), Salkeld (2022), Chiusole & Friz (2026), and Selk (2025).
+- Marked extension to fractional Gaussian drivers, variable diffusion tensors, manifolds, degenerate diffusion, and jumps as subsequent theorem work.
