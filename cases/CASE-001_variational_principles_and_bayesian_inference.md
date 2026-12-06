@@ -240,7 +240,7 @@ The Euler–Lagrange equations above were checked with an independent SymPy scri
 - Environment: Python 3.13.5, SymPy 1.14.0
 - Platform: Linux x86_64, AMD EPYC 9V74 CPU
 - Command: python code/case001/check_om_euler_lagrange.py
-- Source SHA-256: d5c2cc2df52787a9b0b078e7675b9b76582a21f0a25320cde916703f66071701
+- Source SHA-256: 3a27a633e9491583a11e3497686b2f86ca0292307ba0cd0c2386be146dfe24c5
 - Native output: data/CASE-001_symbolic_check_output.txt
 - Execution record: provenance/CASE-001_validation.md
 
