@@ -85,3 +85,14 @@ This is a candidate regularity result assembled from Girsanov, Itô–Stratonovi
 ## Uniform-topology regularity result
 
 The candidate note `regularity_criterion.md` now includes an explicit rotational-drift counterexample. For \(b(x,y)=\kappa(-y,x)\), shrinking loops converge uniformly to a constant path while the Girsanov line integral retains a nonzero circulation. This shows why a rough-path lift is required for non-gradient drifts.
+
+
+## Rough-path theorem result
+
+The new file rough_path_om_kl_theorem.md establishes the enhanced-path result:
+- exact smooth-center OM small-ball ratio;
+- continuous Girsanov density for bounded \(C^3\) drift fields;
+- explicit drifted OM action;
+- relative OM/KL identity, including non-gradient drifts.
+
+The rotational-drift example is now covered because its signed area is part of the second-level rough path.
