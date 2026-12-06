@@ -70,3 +70,35 @@ When the admissible path laws are drift-controlled diffusions with the same cova
 - Example 1 verifies the drift-change entropy formula.
 - Example 2 verifies the path-space Gibbs/KL identity and the Feynman–Kac structure.
 - Example 3 shows how endpoint constraints convert a trivial reference-measure minimization into a nontrivial bridge problem.
+
+## Example 4. Relative Onsager–Machlup contrast equals negative log RN derivative
+
+For the same constant-drift pair as Example 1,
+\[
+R: dX_t=\sqrt{2D}\,dW_t,\qquad
+P^a: dX_t=a\,dt+\sqrt{2D}\,dW_t^a,
+\]
+the OM functionals on absolutely continuous paths are
+\[
+OM_R(\psi)=\frac{1}{4D}\int_0^T\dot\psi_t^2dt,
+\qquad
+OM_{P^a}(\psi)=\frac{1}{4D}\int_0^T(\dot\psi_t-a)^2dt.
+\]
+Subtracting,
+\[
+\Delta OM_{P^a|R}(\psi)
+=-\frac{a}{2D}(\psi_T-\psi_0)+\frac{a^2T}{4D}.
+\]
+The Girsanov density depends only on the endpoint displacement:
+\[
+\log\frac{dP^a}{dR}(\psi)
+=\frac{a}{2D}(\psi_T-\psi_0)-\frac{a^2T}{4D}.
+\]
+Therefore \(\Delta OM_{P^a|R}=-\log(dP^a/dR)\). Its continuous endpoint-dependent expression extends beyond the Cameron–Martin path set, so its expectation under \(P^a\) is well-defined:
+\[
+-\mathbb E_{P^a}[\Delta OM_{P^a|R}]
+=\frac{a^2T}{4D}
+=D_{KL}(P^a\Vert R).
+\]
+
+This example gives an exact link between the OM small-tube contrast and the global path-law KL divergence. The equality is a relative statement: the separate OM functionals need not be finite on typical Brownian paths.
