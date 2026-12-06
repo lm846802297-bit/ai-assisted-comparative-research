@@ -63,3 +63,4 @@ This check validates the implemented constant-drift likelihood-ratio formula. It
 - Source code and output are archived alongside this record.
 
 The run used ChatGPT Linux, not GitHub Actions.
+\n## Relative OM contrast check\n\nFor the constant-drift pair, the OM contrast is exactly the negative Girsanov log-density:\n\\[\\Delta OM_{P^a|R}=-\\log(dP^a/dR).\\]\nTherefore the same Monte Carlo estimate of the mean log RN derivative also estimates the negative mean relative OM contrast. The three grid estimates in the table are consequently a numerical check of both representations. This is a single shared sample calculation, not an independent second simulation.\n
