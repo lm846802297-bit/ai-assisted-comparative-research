@@ -266,3 +266,33 @@ The relative contrast extends continuously to all continuous paths because it de
 This is the exact connection sought between the OM and path-space entropy constructions in the constant-drift case: the OM contrast measures the negative log likelihood ratio locally along candidate paths, and its expectation under the changed path law gives the global path-space KL divergence.
 
 For general state-dependent drift, the Girsanov stochastic integral need not define a locally uniformly continuous functional in the chosen path topology. The extension therefore requires a separate regularity argument; the constant-drift corollary does not establish it automatically.
+
+
+## 9. Rough-path OM/KL theorem
+
+Under \(b\in C_b^3\), constant isotropic diffusion \(\sqrt{2D}\,I\), and the step-2 Stratonovich rough-path topology, the Girsanov log-density is the continuous functional
+\[
+F_b(\mathbf x)
+=\frac1{2D}\int b(x)\cdot d\mathbf x
+-\frac12\int\nabla\cdot b(x)dt
+-\frac1{4D}\int|b(x)|^2dt.
+\]
+The exact small-ball ratio for smooth Cameron–Martin centers gives
+\[
+OM_{\widetilde R}(S_2(h))
+=\frac1{4D}\int|\dot h|^2dt+C.
+\]
+Applying the OM measure-reweighting theorem yields
+\[
+OM_{\widetilde P}(S_2(h))
+=\frac1{4D}\int|\dot h-b(h)|^2dt
++\frac12\int\nabla\cdot b(h)dt+C.
+\]
+The relative OM contrast extends continuously to all enhanced paths as \(-F_b\), and
+\[
+D_{\rm KL}(\widetilde P\Vert\widetilde R)
+=-\mathbb E_{\widetilde P}[\overline{\Delta OM}]
+=\frac1{4D}\mathbb E_P\int|b(X_t)|^2dt.
+\]
+
+The full assumptions and proof are in rough_path_om_kl_theorem.md. The earlier statement that the enhanced-path OM/KL theorem remained open is superseded for this finite-dimensional Brownian setting. The remaining work concerns extensions beyond these assumptions.
