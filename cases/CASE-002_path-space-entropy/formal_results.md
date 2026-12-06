@@ -173,7 +173,7 @@ Established in this case:
 - Feynman–Kac interpretation of Euclidean Schrödinger semigroups.
 
 Open extensions:
-- precise conditions linking a chosen OM small-ball functional to a given Girsanov path-measure representation;
+- regularity and integrability conditions for state-dependent Girsanov densities in the path topology used for OM small-tube limits (the constant-drift case is established in Section 8);
 - multiplicative/noisy and degenerate diffusions;
 - jump processes and infinite-dimensional SPDEs;
 - path-space limits connecting Schrödinger bridges to deterministic optimal transport.
