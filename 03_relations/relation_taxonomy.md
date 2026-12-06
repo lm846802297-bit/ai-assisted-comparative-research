@@ -29,21 +29,27 @@ graph TD
   A[Theory A] --> C[Candidate mapping]
   B[Theory B] --> C
   C --> D{What is preserved?}
-  D --> E[Conceptual / analogical]
-  D --> F[Homomorphism / embedding]
-  D --> G[Isomorphism]
-  D --> H[Interpretation / reduction]
-  D --> I[Competition / complementarity]
-  E --> J[Generate candidate hypothesis]
-  F --> K[Conditional property transfer]
-  G --> L[Transfer structure-dependent results]
-  H --> M[Derive target-theory consequence]
-  I --> N[Design discriminating test]
-  J --> O[Independent validation]
-  K --> O
-  L --> O
-  M --> O
-  N --> O
+  D --> E[Conceptual / shared variational syntax]
+  D --> F[Objective identity]
+  D --> G[Homomorphism / embedding]
+  D --> H[Isomorphism]
+  D --> I[Interpretation / reduction]
+  D --> J[Probabilistic action representation]
+  D --> K[Competition / complementarity]
+  E --> L[Generate candidate hypothesis]
+  F --> M[Transfer objective-level result]
+  G --> N[Conditional property transfer]
+  H --> O[Transfer structure-dependent results]
+  I --> P[Derive target-theory consequence]
+  J --> Q[Construct path measure]
+  K --> R[Design discriminating test]
+  L --> S[Independent validation]
+  M --> S
+  N --> S
+  O --> S
+  P --> S
+  Q --> S
+  R --> S
   O --> P[Validated / revised / rejected claim]
 ```
 
