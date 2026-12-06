@@ -1,0 +1,51 @@
+{
+  "seed": 20261207,
+  "D": 0.7,
+  "a": 0.8,
+  "T": 2.0,
+  "n_paths_per_grid": 1000000,
+  "batch_size": 50000,
+  "theoretical_KL": 0.45714285714285724,
+  "theoretical_log_RN_variance": 0.9142857142857145,
+  "environment": {
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "machine": "x86_64",
+    "numpy": "2.3.5"
+  },
+  "results": [
+    {
+      "n_steps": 10,
+      "dt": 0.2,
+      "estimate": 0.45696122126217203,
+      "theory": 0.45714285714285724,
+      "absolute_error": 0.00018163588068520475,
+      "sample_sd": 0.9556056967085345,
+      "standard_error": 0.0009556056967085345,
+      "z_score": -0.19007408736765286,
+      "predicted_variance": 0.9142857142857145
+    },
+    {
+      "n_steps": 100,
+      "dt": 0.02,
+      "estimate": 0.4566858726180321,
+      "theory": 0.45714285714285724,
+      "absolute_error": 0.0004569845248251214,
+      "sample_sd": 0.9564471152097748,
+      "standard_error": 0.0009564471152097748,
+      "z_score": -0.4777938242041666,
+      "predicted_variance": 0.9142857142857145
+    },
+    {
+      "n_steps": 1000,
+      "dt": 0.002,
+      "estimate": 0.4557469282159033,
+      "theory": 0.45714285714285724,
+      "absolute_error": 0.0013959289269539488,
+      "sample_sd": 0.956298150255567,
+      "standard_error": 0.000956298150255567,
+      "z_score": -1.4597214546330475,
+      "predicted_variance": 0.9142857142857145
+    }
+  ]
+}
