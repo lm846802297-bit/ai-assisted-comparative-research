@@ -1,0 +1,27 @@
+# CASE-002 — Relation Graph
+
+```mermaid
+graph TD
+  R[Reference path measure R] --> G[Girsanov drift change]
+  G --> K[Path-space KL]
+  K --> C[Quadratic stochastic-control energy]
+  R --> T[Exponential potential tilt]
+  T --> PG[Path-space Gibbs measure]
+  PG --> FV[Free-energy / KL variational identity]
+  R --> FK[Wiener reference measure]
+  FK --> EU[Euclidean Feynman-Kac semigroup]
+  EU --> PG
+  OM[Small-tube / small-ball probabilities] --> OF[Onsager-Machlup functional]
+  G -. related derivation .-> OF
+  K -. distinct object .-> OF
+  RT[Real-time oscillatory path integral] -->|analytic continuation / separate construction| EU
+```
+
+## Reading the graph
+
+- Solid arrows indicate a construction or exact relationship under the assumptions stated in `formal_results.md`.
+- Dashed arrows indicate a conceptual or derivational relationship where the objects remain distinct.
+- The path-space KL is a divergence between probability laws.
+- The OM functional is a small-neighborhood asymptotic object.
+- The Euclidean Feynman–Kac path measure is a normalized Gibbs tilt of a Wiener reference measure.
+- Real-time path-integral amplitudes are not probability measures.
