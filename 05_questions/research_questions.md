@@ -13,6 +13,10 @@ Under what conditions can AI-assisted comparison of theories from different disc
 - **RQ5 — Discovery:** Can structured comparison generate useful propositions not directly stated in the source literature?
 - **RQ6 — Evaluation:** Which metrics best predict whether a proposed relation leads to a valid proof, computation, or empirical test?
 
+## Additional question from CASE-001
+
+- **RQ7 — Variational semantics:** Does explicitly recording the variational object, objective type, admissible domain, and reference measure reduce false equivalence claims between action principles, Bayesian objectives, and path-space inference?
+
 ## Candidate propositions (to be tested, not assumed)
 
 - **P1:** A theory representation that separately records definitions, assumptions, relations, models, and interpretations will produce fewer category errors than a representation based mainly on text embeddings or topic labels.
@@ -20,6 +24,7 @@ Under what conditions can AI-assisted comparison of theories from different disc
 - **P3:** A validation stage requiring a proof obligation, counterexample search, or empirical discriminant will reduce unsupported discovery claims.
 - **P4:** Retrieval diversity and structural validity should be evaluated separately; maximizing semantic distance alone will not reliably maximize useful discovery.
 - **P5:** The most useful AI contribution may occur in candidate generation and mapping construction, while reliability gains may come from independent formal or empirical validation.
+- **P6:** Requiring an explicit variational object, objective type, admissible domain, and reference measure will improve relation-typing accuracy on pairs of theories that share variational notation but differ in mathematical semantics.
 
 ## Candidate case-study families
 
