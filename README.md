@@ -60,7 +60,9 @@ The initial empirical scope is mathematics and physics. The method may later be 
 The conceptual framework and six core deliverables are drafted. Two source-grounded case studies have been developed:
 
 - **CASE-001 — Variational principles and Bayesian inference:** compares Hamilton's principle, variational Bayesian inference, the free-energy principle, Onsager–Machlup path MAP, and path-space variational inference. It includes exact identities, a nonlinear-drift hard-negative example, and an independently checked symbolic derivation.
-- **CASE-002 — Path-space entropy and Euclidean path integrals:** derives the Girsanov path-KL identity, path-space Gibbs variational identity, and Feynman–Kac mapping; distinguishes Onsager–Machlup small-tube functionals from Girsanov likelihood ratios; and includes a one-million-path Monte Carlo check of the constant-drift KL formula.
+- **CASE-002 — Path-space entropy and Euclidean path integrals:** derives the Girsanov path-KL identity, path-space Gibbs variational identity, and Feynman–Kac mapping; distinguishes Onsager–Machlup small-tube functionals from Girsanov likelihood ratios; and establishes the relative OM contrast / path-KL identity in the constant-drift Brownian case. A one-million-path Monte Carlo check validates the constant-drift result.
+
+The second case also identifies a focused next theorem problem: regularity conditions under which state-dependent Girsanov densities induce an integrable relative OM contrast on path space.
 
 These cases reconstruct established results and test the comparison protocol. They do not establish general AI performance superiority or claim a new general physical theorem. The next stage is to select a genuine transfer problem from an existing mathematical-physics research project and evaluate the method against appropriate baselines.
 
