@@ -122,3 +122,28 @@ This is a close predecessor for the two-dimensional step-2 lift. The present the
 - **OM reweighting:** follows from Selk's theorem because the negative log-density is locally uniformly continuous.
 - **KL identity:** follows from Girsanov and invariance of relative entropy under the injective rough-path lift.
 - **Numerical validation:** the independent million-path check remains restricted to the constant-drift example. No numerical test is claimed for the analytic rough-path theorem.
+
+
+## 12. Independent Heisenberg-group consistency check
+
+Carfagnini & Gordina (2026), Theorem 5.1, proves that the OM ratio for horizontal Brownian motion on the Heisenberg group is
+\[
+\frac{P(d_H(g,\phi)<\varepsilon)}{P(d_H(g,e)<\varepsilon)}
+\longrightarrow
+\exp\left[-\frac12\|\pi_H(\phi)\|_{H_0(\mathbb R^2)}^2\right].
+\]
+For the standard Brownian normalization \(D=1/2\), the smooth-center rough-path OM ratio derived in Lemma 1 is
+\[
+\exp\left[-\frac12\int_0^T|\dot h_t|^2dt\right].
+\]
+The energy functionals agree on the horizontal Cameron–Martin projection. The underlying path metrics differ: Carfagnini & Gordina use their horizontal semimetric \(d_H\), whereas CASE-002 uses the homogeneous rough-path Hölder metric \(d_\alpha\). This is an independent consistency check of the Cameron–Martin energy normalization in the two-dimensional step-2 setting.
+
+## Additional references for the rough-path theorem
+
+9. Salkeld, W. (2022). Small ball probabilities, metric entropy and Gaussian rough paths. *Journal of Mathematical Analysis and Applications*. https://doi.org/10.1016/j.jmaa.2021.125697
+10. Chiusole, G., & Friz, P. K. (2026). Towards abstract Wiener model spaces. *Probability Theory and Related Fields*. https://doi.org/10.1007/s00440-026-01464-2
+11. Selk, Z. (2025). Reweighting metric measure spaces and Onsager–Machlup. arXiv:2510.10591. https://doi.org/10.48550/arXiv.2510.10591
+12. Maayan, Y. (2018). The Onsager-Machlup functional associated with additive fractional noise. arXiv:1705.08976. https://doi.org/10.48550/arXiv.1705.08976
+13. Carfagnini, M., & Gordina, M. (2026). On the Onsager-Machlup functional for the Brownian motion on the Heisenberg group. *Communications on Pure and Applied Analysis*. https://doi.org/10.3934/cpaa.2026080
+14. Nilssen, T. (2018). Weak solutions of rough path SDEs via Girsanov. arXiv:1805.01243. https://doi.org/10.48550/arXiv.1805.01243
+15. Friz, P. K., & Hairer, M. (2020). A course on rough paths: With an introduction to regularity structures. Springer. https://doi.org/10.1007/978-3-030-41556-3
