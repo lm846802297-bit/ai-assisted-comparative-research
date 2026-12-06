@@ -300,9 +300,11 @@ Thus the same rotational drift that obstructs uniform-topology continuity is cov
 | Chiusole & Friz (2026), DOI 10.1007/s00440-026-01464-2 | Lifted Cameron–Martin theorem for abstract Wiener model spaces; includes Gaussian rough-path lifts | Supplies enhanced quasi-invariance |
 | Selk (2025), arXiv:2510.10591 | OM measure-reweighting theorem | Converts the continuous Girsanov density into the relative OM contrast |
 | Maayan (2018), arXiv:1705.08976 | OM functionals for additive fractional noise in supremum and first-level Hölder norms | Important prior art for first-level path-space OM theory |
+| Carfagnini & Gordina (2026), DOI 10.3934/cpaa.2026080 | Exact OM ratio for horizontal Brownian motion on the Heisenberg group under a horizontal sup-semimetric | Close predecessor for the two-dimensional step-2 group case; the metric and diffusion setting differ |
+
 | Friz & Hairer (2020), DOI 10.1007/978-3-030-41556-3 | Rough integration and continuity of the Itô–Lyons map | Supplies rough-integral regularity |
 
-The theorem combines these established ingredients and derives an exact smooth-center rough-path OM ratio and a relative OM/KL identity for smooth bounded drifts. The novelty claim remains provisional pending a systematic review of rough-path small-ball ratios, fractional-noise OM theory, and lifted measure-reweighting.
+The theorem combines these established ingredients and derives an exact smooth-center OM ratio in the homogeneous rough-path Hölder metric, together with a relative OM/KL identity for smooth bounded drifts. Carfagnini & Gordina already establish a closely related OM ratio for the Heisenberg-group Brownian lift under a different horizontal semimetric; their result is a direct predecessor in the two-dimensional step-2 setting. The present construction uses the homogeneous rough-path Hölder metric, works for arbitrary finite-dimensional step-2 geometric lifts, and adds bounded smooth drift reweighting. The novelty claim remains provisional pending a systematic review of Carnot-group OM theory, rough-path small-ball ratios, fractional-noise OM theory, and lifted measure-reweighting.
 
 ## 8. Assumptions and extension map
 
