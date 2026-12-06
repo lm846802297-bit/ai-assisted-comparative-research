@@ -1,6 +1,6 @@
 # CASE-002 — Candidate Regularity Criterion for the OM/KL Bridge
 
-**Status:** Derived proposition under stated smoothness and Girsanov assumptions; priority/originality review incomplete.  
+**Status:** Uniform-topology exactness criterion derived; enhanced rough-path OM/KL theorem established under the assumptions in rough_path_om_kl_theorem.md; priority/originality review remains open.  
 **Purpose:** Identify when a Girsanov path-density functional is continuous in the uniform path topology, so that the metric-measure OM reweighting theorem can be applied directly.
 
 ## 1. Setup
@@ -95,9 +95,9 @@ The gradient-drift case is therefore a sufficient family for the relative OM/KL 
 
 ## 4. Non-gradient drifts and rough-path topology
 
-When \(d\alpha\neq0\), the Girsanov density contains a line integral sensitive to signed area. The uniform path alone does not retain enough information to make that integral continuous. A natural extension is to equip paths with a suitable enhanced rough-path topology, where the second-level iterated integrals record the missing area information.
+When \(d\alpha\neq0\), the Girsanov density contains a line integral sensitive to signed area. The uniform path alone does not retain enough information to make that integral continuous. On enhanced rough-path space, the second-level iterated integrals record the missing area information.
 
-This suggests a precise next question: can one construct a metric-measure OM theory on enhanced path space for which the Girsanov density is continuous and the relative OM contrast reproduces path-space KL? Small-ball estimates for Gaussian rough paths and Girsanov results for rough SDEs provide relevant foundations, but the required OM ratio theorem on the enhanced path space must be established.
+The file rough_path_om_kl_theorem.md now establishes the corresponding result for bounded \(C^3\) drifts and additive isotropic Brownian diffusion: the Girsanov density is locally Lipschitz in the step-2 rough-path topology, the reference OM functional exists on smooth Cameron–Martin lifts, and Selk's measure-reweighting theorem gives the relative OM/KL identity. Thus exactness is needed for continuity in the ordinary uniform topology, while the enhanced rough-path topology handles non-gradient drift fields under the theorem's smoothness assumptions.
 
 ## 5. Novelty status
 
@@ -128,3 +128,25 @@ Traverse this circle \(n\) times with \(r_n=n^{-1/2}\). The path remains within 
 and \(\nabla\cdot b=0\). Hence the full log-density functional does not converge to its value at the constant path, proving the uniform-topology obstruction explicitly.
 
 The missing information is the signed area accumulated by the rapidly repeated small loops. An enhanced path retaining its second-level iterated integral records this area.
+
+
+## 6. Enhanced rough-path resolution
+
+For \(p\in(2,3)\), let \(\mathbf X\) be the canonical step-2 Stratonovich lift. If \(b\in C_b^3\), then
+\[
+\mathbf x\longmapsto\int_0^T b(x_t)\cdot d\mathbf x_t
+\]
+is locally Lipschitz in the rough-path topology. The complete Girsanov log-density
+\[
+F_b(\mathbf x)
+=\frac1{2D}\int b(x)\cdot d\mathbf x
+-\frac12\int\nabla\cdot b(x)dt
+-\frac1{4D}\int|b(x)|^2dt
+\]
+therefore has a continuous extension to enhanced path space for every such drift, including non-gradient drifts.
+
+The exact shifted-ball ratio for smooth Cameron–Martin centers, followed by OM measure reweighting, proves the relative OM/KL theorem. The detailed statement and proof are in rough_path_om_kl_theorem.md.
+
+The uniform-topology criterion and the enhanced-topology theorem are complementary:
+- \(d\alpha=0\) removes area dependence and is sufficient for uniform-topology continuity.
+- The step-2 rough-path lift retains area and restores continuity for general smooth bounded drift fields.
