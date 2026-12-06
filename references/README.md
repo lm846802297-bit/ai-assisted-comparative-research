@@ -28,3 +28,17 @@ Retrieve and read the full MCDF paper and supplement; compare its formal represe
 - MCDF ScienceDirect record: https://www.sciencedirect.com/science/article/abs/pii/S0950705126013936
 - Swanson University of Chicago Press record: https://www.journals.uchicago.edu/doi/10.1086/601720
 - Accessed: 2026-12-07.
+
+## CASE-001 source records
+
+The following eight DOI records were checked against the scholarly citation registry on 2026-12-07. Full texts were retrieved through CoChat where available; Radomski and Dołęga (2024) was additionally read through the publisher page.
+
+1. Blei, D. M., Kucukelbir, A., & McAuliffe, J. D. (2017). Variational Inference: A Review for Statisticians. *Journal of the American Statistical Association*. DOI: https://doi.org/10.1080/01621459.2017.1285773. Supports the KL/ELBO formulation of variational inference.
+2. Bröcker, J. (2018). What is the correct cost functional for variational data assimilation? *Climate Dynamics*. DOI: https://doi.org/10.1007/s00382-018-4146-y. Distinguishes the Onsager–Machlup functional from a residual-square energy functional for SDE MAP paths.
+3. Millidge, B., Seth, A. K., & Buckley, C. L. (2021). A Mathematical Walkthrough and Discussion of the Free Energy Principle. DOI: https://doi.org/10.48550/arXiv.2108.13343. Derives the FEP's variational-inference formulation and discusses assumptions.
+4. Aguilera, M., Millidge, B., Tschantz, A., & Buckley, C. (2021). How particular is the physics of the free energy principle? *Physics of Life Reviews*. DOI: https://doi.org/10.1016/j.plrev.2021.11.001. Examines the dynamical assumptions needed for FEP interpretations.
+5. Friston, K., Da Costa, L., Sajid, N., Heins, C., Ueltzhöffer, K., Pavliotis, G. A., & Parr, T. (2023). The free energy principle made simpler but not too simple. *Physics Reports*. DOI: https://doi.org/10.1016/j.physrep.2023.07.001. Derives the FEP from random dynamical systems and relates it to Bayesian inference and action functionals.
+6. Radomski, B. M., & Dołęga, K. (2024). Forced Friends: Why the Free Energy Principle Is Not the New Hamilton's Principle. *Entropy*, 26(9), 797. DOI: https://doi.org/10.3390/e26090797. Directly compares strong equivalence and weaker analogy readings of FEP–Hamilton relations.
+7. Vargas, F., Padhy, S., Blessing, D., & Nüsken, N. (2024). Transport meets Variational Inference: Controlled Monte Carlo Diffusions. *ICLR 2024*. DOI: https://doi.org/10.48550/arXiv.2307.01050. Connects optimal transport and variational inference through divergences on path space.
+8. Huang, Y., Zhou, X., & Duan, J. (2025). Probability Flow Approach to the Onsager–Machlup Functional for Jump-Diffusion Processes. *SIAM Journal on Applied Mathematics*, 85(2), 524–547. DOI: https://doi.org/10.1137/24M1689259. Extends Onsager–Machlup functional analysis to jump-diffusion processes.
+
