@@ -57,7 +57,11 @@ The initial empirical scope is mathematics and physics. The method may later be 
 
 ## Current status
 
-The conceptual framework, comparison protocol, relation taxonomy, preliminary prior-art assessment, candidate research questions, and validation protocol are drafted. The next research stage is to complete source-grounded case studies and a systematic prior-art review. The benchmark and empirical evaluation remain open; the current documents do not establish that the method outperforms existing approaches.
+The conceptual framework and six core deliverables are drafted. CASE-001 has now been completed as a source-grounded calibration case covering Hamilton's principle, variational Bayesian inference, the FEP inference objective, Onsager–Machlup path MAP, and path-space variational inference. It includes an independently checked symbolic hard-negative example and a refinement of the comparison schema.
+
+The case reconstructs known results and makes no new physical theorem or empirical-superiority claim. The next stage is to select a transfer problem from an existing mathematical-physics research project and evaluate the method against appropriate baselines.
+
+See `cases/CASE-001_variational_principles_and_bayesian_inference.md`.
 
 ## Contribution and review policy
 
