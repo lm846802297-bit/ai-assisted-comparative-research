@@ -26,39 +26,39 @@ The subband spectrum and transverse envelopes may later be supplied by a two-dim
 
 ## 2. Gate-screened Coulomb matrix
 
-The existing gate-stack DtN response \(Y(\kappa)\) is defined for a planar Fourier mode with in-plane wave-number magnitude \(\kappa\). For each \(\kappa\), the semiconductor half-space Green function is
+The existing gate-stack DtN response \(Y(\kappa_{\rm nm})\) is defined for a planar Fourier mode with in-plane wave-number magnitude \(\kappa_{\rm nm}\) in \({\rm nm}^{-1}\). Let \(\kappa_{\rm SI}\) be the same wave number in \({\rm m}^{-1}\), so \(\kappa_{\rm SI}=10^9\kappa_{\rm nm}\). The semiconductor half-space Green function is
 
 \[
-\mathcal G_\kappa(z,z')
+\mathcal G_{\kappa_{\rm SI}}(z,z')
 =
 \frac{1}{2\epsilon_0\epsilon_{r,s}\kappa_{\rm SI}}
 \left[
 e^{-\kappa_{\rm SI}|z-z'|}
-+r(\kappa)e^{\kappa_{\rm SI}(z+z')}
++r(\kappa_{\rm nm})e^{\kappa_{\rm SI}(z+z')}
 \right],
 \]
 
 where
 
 \[
-r(\kappa)=
-\frac{\epsilon_{r,s}\kappa-y(\kappa)}
-{\epsilon_{r,s}\kappa+y(\kappa)},
-\qquad
-\kappa_{\rm SI}=10^9\kappa.
+r(\kappa_{\rm nm})=
+\frac{\epsilon_{r,s}\kappa_{\rm nm}-y(\kappa_{\rm nm})}
+{\epsilon_{r,s}\kappa_{\rm nm}+y(\kappa_{\rm nm})}.
 \]
 
-The channel is one-dimensional along \(x\), so the transverse in-plane wave number \(k_y\) must also be integrated. For a longitudinal Fourier wave number \(q\), define
+For a channel that is one-dimensional along \(x\) and has a finite transverse cross-section \(\Omega_s\) in \((y,z)\), the longitudinal Fourier wave number \(q_{\rm SI}\) is accompanied by an integrated transverse wave number \(k_{y,\rm SI}\). Define
 
 \[
 \boxed{
-\mathcal G_q^{(1D)}(y,z;y',z')
+\mathcal G_{q_{\rm SI}}^{(1D)}(y,z;y',z')
 =
-\int_{-\infty}^{\infty}\frac{dk_y}{2\pi}\,
-e^{ik_y(y-y')}
-\mathcal G_{\sqrt{q^2+k_y^2}}(z,z').
+\int_{-\infty}^{\infty}\frac{dk_{y,\rm SI}}{2\pi}\,
+e^{ik_{y,\rm SI}(y-y')}
+\mathcal G_{\sqrt{q_{\rm SI}^2+k_{y,\rm SI}^2}}(z,z').
 }
 \]
+
+In the integrand, the argument of \(r\) is \(\sqrt{q_{\rm SI}^2+k_{y,\rm SI}^2}/10^9\), expressed in \({\rm nm}^{-1}\). The transverse coordinates \(y,z\) are in SI length units.
 
 The pair densities are
 
@@ -70,13 +70,13 @@ and the projected interaction matrix is
 
 \[
 \boxed{
-V_{nm,n'm'}(q)
+V_{nm,n'm'}(q_{\rm SI})
 =
 e^2
 \int_{\Omega_s}dy\,dz
 \int_{\Omega_s}dy'\,dz'\,
 \rho_{nm}^*(y,z)
-\mathcal G_q^{(1D)}(y,z;y',z')
+\mathcal G_{q_{\rm SI}}^{(1D)}(y,z;y',z')
 \rho_{n'm'}(y',z').
 }
 \]
