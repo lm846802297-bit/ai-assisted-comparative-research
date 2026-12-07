@@ -2,13 +2,15 @@
 
 ## 1. Channel Hamiltonian
 
-Take a channel translationally invariant along the transport coordinate \(x\), with transverse confinement described by subband eigenfunctions \(\varphi_n(z)\). A minimal effective-mass Hamiltonian is
+Take a channel translationally invariant along the transport coordinate \(x\), with finite transverse cross-section \(\Omega_s\) in \((y,z)\), lying on the semiconductor side \(z<0\). The transverse subband functions satisfy
 
 \[
-h^\perp\varphi_n(z)=E_n\varphi_n(z),
+h^\perp\varphi_n(y,z)=E_n\varphi_n(y,z),
+\qquad
+\int_{\Omega_s}dy\,dz\,|\varphi_n(y,z)|^2=1.
 \]
 
-and
+For a parabolic longitudinal dispersion, the channel Hamiltonian is
 
 \[
 H_{\rm ch}
@@ -20,54 +22,66 @@ E_n+\frac{\hbar^2k^2}{2m_x}
 c^\dagger_{nk\sigma}c_{nk\sigma}.
 \]
 
-The subband spectrum may later be supplied by a self-consistent Schrödinger–Poisson calculation. The first analytical stage keeps the subband energies and envelopes as specified inputs. The chemical potential is carried by the reservoir distributions below, rather than subtracted again in the channel Hamiltonian.
+The subband spectrum and transverse envelopes may later be supplied by a two-dimensional cross-sectional Schrödinger–Poisson calculation. The first analytical stage keeps them as specified inputs. The chemical potential is carried by the reservoir distributions below, rather than subtracted again in the channel Hamiltonian.
 
 ## 2. Gate-screened Coulomb matrix
 
-The multilayer gate stack supplies a wave-number-dependent DtN response \(Y(q)\). For a semiconductor half-space \(z<0\), the boundary condition is
+The existing gate-stack DtN response \(Y(\kappa)\) is defined for a planar Fourier mode with in-plane wave-number magnitude \(\kappa\). For each \(\kappa\), the semiconductor half-space Green function is
 
 \[
-\epsilon_{r,s}\partial_z\mathcal G_q(0,z')
-+10^9 y(q)\mathcal G_q(0,z')=0,
-\]
-
-where \(y(q)=Y_{\rm SI}(q)/(\epsilon_0 10^9)\) and \(q\) is in \({\rm nm}^{-1}\).
-
-The channel-side Green function is
-
-\[
-\mathcal G_q(z,z')
+\mathcal G_\kappa(z,z')
 =
-\frac{1}{2\epsilon_0\epsilon_{r,s}q_{\rm SI}}
+\frac{1}{2\epsilon_0\epsilon_{r,s}\kappa_{\rm SI}}
 \left[
-e^{-q_{\rm SI}|z-z'|}
-+r(q)e^{q_{\rm SI}(z+z')}
+e^{-\kappa_{\rm SI}|z-z'|}
++r(\kappa)e^{\kappa_{\rm SI}(z+z')}
 \right],
 \]
 
-with
+where
 
 \[
-r(q)=\frac{\epsilon_{r,s}q-y(q)}
-{\epsilon_{r,s}q+y(q)}.
+r(\kappa)=
+\frac{\epsilon_{r,s}\kappa-y(\kappa)}
+{\epsilon_{r,s}\kappa+y(\kappa)},
+\qquad
+\kappa_{\rm SI}=10^9\kappa.
 \]
 
-For the one-confined-coordinate planar model, define
+The channel is one-dimensional along \(x\), so the transverse in-plane wave number \(k_y\) must also be integrated. For a longitudinal Fourier wave number \(q\), define
 
 \[
-\rho_{nm}(z)=\varphi_n^*(z)\varphi_m(z)
+\boxed{
+\mathcal G_q^{(1D)}(y,z;y',z')
+=
+\int_{-\infty}^{\infty}\frac{dk_y}{2\pi}\,
+e^{ik_y(y-y')}
+\mathcal G_{\sqrt{q^2+k_y^2}}(z,z').
+}
 \]
 
-and
+The pair densities are
 
 \[
+\rho_{nm}(y,z)=\varphi_n^*(y,z)\varphi_m(y,z),
+\]
+
+and the projected interaction matrix is
+
+\[
+\boxed{
 V_{nm,n'm'}(q)
 =
-e^2\int_{-\infty}^{0}dz\int_{-\infty}^{0}dz'\,
-\rho_{nm}^*(z)\mathcal G_q(z,z')\rho_{n'm'}(z').
+e^2
+\int_{\Omega_s}dy\,dz
+\int_{\Omega_s}dy'\,dz'\,
+\rho_{nm}^*(y,z)
+\mathcal G_q^{(1D)}(y,z;y',z')
+\rho_{n'm'}(y',z').
+}
 \]
 
-The matrix \(V(q)\) is the bare gate-screened Coulomb interaction in the subband-pair basis. A finite-width GAA cross-section requires a two-dimensional transverse Poisson Green function.
+This construction uses the planar multilayer gate stack as the electrostatic environment and retains the finite transverse channel profile. It is a planar-gated quasi-one-dimensional channel model, not a full all-around GAA electrostatic solution. A true GAA extension requires the DtN operator on the complete gate perimeter.
 
 ## 3. Closed-time-path action
 
