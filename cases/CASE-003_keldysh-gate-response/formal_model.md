@@ -191,7 +191,62 @@ g_s\sum_{n,m}\int\frac{dk}{2\pi}
 
 The exact vertex normalization follows the chosen subband and Fourier conventions and must be kept identical in the Keldysh and Lindhard implementations.
 
-## 7. RPA screening and collective modes
+## 7. Exact single-subband ballistic bias check
+
+A useful analytic calibration is available for one parabolic subband at zero temperature, with both reservoir chemical potentials above the subband bottom \(E_0\). Define
+
+\[
+k_{F,\alpha}=\frac{\sqrt{2m_x(\mu_\alpha-E_0)}}{\hbar},
+\qquad \alpha=L,R.
+\]
+
+In the ideal ballistic limit, right-moving states are injected from the left reservoir and left-moving states from the right reservoir. The steady occupation is
+
+\[
+f_{V_b}(k)=
+\Theta(k+k_{F,R})\Theta(k_{F,L}-k).
+\]
+
+Introduce
+
+\[
+k_d=\frac{k_{F,L}-k_{F,R}}{2},
+\qquad
+k_F=\frac{k_{F,L}+k_{F,R}}{2},
+\qquad
+v_d=\frac{\hbar k_d}{m_x}.
+\]
+
+Then \(f_{V_b}(k)=\Theta(k_F-|k-k_d|)\), a shifted Fermi sea. Substituting this distribution into the one-dimensional Lindhard integral and changing variables \(p=k-k_d\) gives the exact Doppler-shift identity
+
+\[
+\boxed{
+\Pi^R(q,\omega;V_b)
+=
+\Pi^R_{\rm eq}(q,\omega-v_dq;k_F).
+}
+\]
+
+For a parabolic band, the equilibrium response can be written
+
+\[
+\Pi^R_{\rm eq}(q,\omega;k_F)
+=
+\frac{g_s m_x}{2\pi\hbar^2q}
+\log
+\left[
+\frac{(\hbar\omega+i0^+)^2-
+\left(\frac{\hbar^2q^2}{2m_x}-\hbar v_Fq\right)^2}
+{(\hbar\omega+i0^+)^2-
+\left(\frac{\hbar^2q^2}{2m_x}+\hbar v_Fq\right)^2}
+\right],
+\qquad
+v_F=\frac{\hbar k_F}{m_x}.
+\]
+
+The retarded branch is fixed by the \(+i0^+\) prescription. This single-subband identity is a calibration theorem for the finite-bias Keldysh bubble; it is not itself claimed as a new result. It also predicts a drift-induced frequency shift of the RPA collective modes in this idealized ballistic limit.
+
+## 8. RPA screening and collective modes
 
 The retarded screened interaction is
 
@@ -213,7 +268,7 @@ Collective charge modes satisfy
 
 The complex roots determine both the mode frequency and its damping or growth rate. The first study should establish the equilibrium and weak-bias limits before interpreting any finite-bias pole.
 
-## 8. Dynamic quantum capacitance
+## 9. Dynamic quantum capacitance
 
 With the convention that an external one-electron potential energy \(U\) couples as \(H_U=\int U\hat n\), the channel density response is \(\delta n=\Pi^R\delta U\). The dynamic quantum capacitance density is therefore
 
@@ -229,7 +284,7 @@ C_Q=e^2\frac{\partial n}{\partial\mu}.
 
 This is the channel quantum capacitance. A terminal gate admittance requires the full two-boundary DtN matrix, including the gate-drive transfer coefficient; the grounded-gate one-port \(Y(q)\) alone is not the complete gate-to-channel transfer function.
 
-## 9. Fixed assumptions for the first pilot
+## 10. Fixed assumptions for the first pilot
 
 1. Linear, static dielectric response in the gate stack.
 2. Planar gate-stack geometry for the first analytical benchmark.
