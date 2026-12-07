@@ -36,11 +36,11 @@ def f_bias(k):
     return 1.0 if (-kfr <= k <= kfl) else 0.0
 
 
-def pi_integral(qv, wv, kmin, kmax, occ, broadening):
+def pi_integral(qv, wv, kmin, kmax, occ, broadening, breaks=()):
     def integrand(k):
         den = hbar * wv + energy(k) - energy(k + qv) + 1j * broadening
         return (occ(k) - occ(k + qv)) / den
-    points = sorted(set([x for x in (kmin, kmax, -kfr, kfl, -kfr - qv, kfl - qv) if kmin < x < kmax]))
+    points = sorted(set([x for x in breaks if kmin < x < kmax]))
     re = quad(lambda x: integrand(x).real, kmin, kmax, points=points, epsabs=1e-10, epsrel=1e-10, limit=1000)[0]
     im = quad(lambda x: integrand(x).imag, kmin, kmax, points=points, epsabs=1e-10, epsrel=1e-10, limit=1000)[0]
     return gs * (re + 1j * im) / (2.0 * math.pi)
@@ -49,14 +49,14 @@ def pi_integral(qv, wv, kmin, kmax, occ, broadening):
 # Finite-bias direct integral and the exact Doppler-shifted equilibrium integral.
 lo = -kfr - q - 1.0
 hi = kfl + 1.0
-pi_bias = pi_integral(q, omega, lo, hi, f_bias, eta)
+pi_bias = pi_integral(q, omega, lo, hi, f_bias, eta, breaks=(-kfr, kfl, -kfr - q, kfl - q))
 
 
 def f_eq(k):
     return 1.0 if abs(k) <= kf else 0.0
 
 
-pi_shift = pi_integral(q, omega - vd * q, -kf - q - 1.0, kf + 1.0, f_eq, eta)
+pi_shift = pi_integral(q, omega - vd * q, -kf - q - 1.0, kf + 1.0, f_eq, eta, breaks=(-kf, kf, -kf - q, kf - q))
 
 # Equilibrium closed form versus direct quadrature for an independent benchmark.
 eq = p["equilibrium_check"]
@@ -69,7 +69,7 @@ B = hbar * hbar * q0 / m
 Omega = hbar * w0 + 1j * e0b
 ratio = (Omega * Omega - (C - B * kf0) ** 2) / (Omega * Omega - (C + B * kf0) ** 2)
 pi_closed = gs * m / (2.0 * math.pi * hbar * hbar * q0) * np.log(ratio)
-pi_quad = pi_integral(q0, w0, -kf0 - q0 - 1.0, kf0 + 1.0, lambda k: 1.0 if abs(k) <= kf0 else 0.0, e0b)
+pi_quad = pi_integral(q0, w0, -kf0 - q0 - 1.0, kf0 + 1.0, lambda k: 1.0 if abs(k) <= kf0 else 0.0, e0b, breaks=(-kf0, kf0, -kf0 - q0, kf0 - q0))
 
 static = []
 for qs in p["static_small_q"]:
