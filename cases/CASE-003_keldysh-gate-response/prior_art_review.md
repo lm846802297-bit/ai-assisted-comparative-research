@@ -17,6 +17,9 @@ The paper develops:
 
 The paper states that its modal projectors and bare Coulomb kernel are frequency independent and that dynamic screening enters through \(\chi^0(q,\omega)\). Its demonstrated transport application uses static perturbations.
 
+The paper's main-text Lindhard expression already contains finite frequency \(\omega\), and Appendix A develops a \(k\)-resolved transition basis for \(k\)-dependent transverse states. Both constructions use equilibrium Fermi occupations \(f(E)\). Thus a frequency-dependent equilibrium Lindhard calculation, or merely retaining \(k\)-resolved transition densities, is also outside the novelty claim.
+
+
 **Consequence:** this project will not claim novelty for a structure-aware Coulomb kernel, subband-pair RPA, equilibrium Lindhard screening, or a straightforward frequency-dependent equilibrium Lindhard extension.
 
 ## 2. Established Keldysh/NEGF transport in GAA devices
