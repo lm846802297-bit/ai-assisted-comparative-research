@@ -9,7 +9,7 @@
 |---|---|
 | Input data: data/CASE-003_lindhard_input.json | 50b0ea7da44027261b85740fda293cc65c019e69122fdc386b5d276df66b9ece |
 | Executed source: code/case003/validate_ballistic_lindhard.py | e93b8aef26595b3757c5f79169f9f62d9d688a44ec48e133cbe8b17931f24bdc |
-| Native output: data/CASE-003_lindhard_output.json | 087816421b3467c53cdd24979a1b24519c974460d39b31a076eaefe1e04c74d6 |
+| Native output: data/CASE-003_lindhard_output.json | 5f12304ed05c41b218316a930a1e55411da137303348b41ac6a7b4d28daacc53 |
 
 The analytic formulas tested are recorded in cases/CASE-003_keldysh-gate-response/formal_model.md. The exact model-file Git blob SHA at the time of the run is 02a9cf4b72aa55068ea0cc20a54bb96224261d35; the single-subband calibration section was added in a later documentation commit and does not change the executed input, source, or output artifacts.
 
@@ -49,11 +49,11 @@ The code evaluates the finite-bias Lindhard integral directly by numerical quadr
 Results:
 
 \[
-|\Pi_{\rm direct}(V_b)-\Pi_{\rm eq}(\omega-v_dq)|=3.3298\times10^{-12}.
+|\Pi_{\rm direct}(V_b)-\Pi_{\rm eq}(\omega-v_dq)|=1.6653\times10^{-16}.
 \]
 
 \[
-|\Pi_{\rm eq,direct}-\Pi_{\rm eq,closed}|=9.4657\times10^{-13}.
+|\Pi_{\rm eq,direct}-\Pi_{\rm eq,closed}|=1.1102\times10^{-16}.
 \]
 
 The static long-wavelength response approaches the one-dimensional compressibility limit. Its absolute error decreases from \(5.3052\times10^{-6}\) at \(q=10^{-2}\) to \(5.3016\times10^{-10}\) at \(q=10^{-4}\).
