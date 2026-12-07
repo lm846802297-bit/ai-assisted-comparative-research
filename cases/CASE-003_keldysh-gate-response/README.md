@@ -65,8 +65,8 @@ r_B=0.115857243042.
 The difference is an electrostatic image-kernel result. It is not yet a transport or quantum-capacitance prediction.
 
 A separate single-subband ballistic calibration has also been checked by direct numerical quadrature:
-- finite-bias direct Lindhard integral versus the exact Doppler-shifted equilibrium integral: absolute difference \(3.33\times10^{-12}\);
-- equilibrium direct integral versus the closed-form 1D Lindhard expression: absolute difference \(9.47\times10^{-13}\);
+- finite-bias direct Lindhard integral versus the exact Doppler-shifted equilibrium integral: absolute difference \(1.67\times10^{-16}\);
+- equilibrium direct integral versus the closed-form 1D Lindhard expression: absolute difference \(1.11\times10^{-16}\);
 - static compressibility error decreases from \(5.31\times10^{-6}\) at \(q=10^{-2}\) to \(5.30\times10^{-10}\) at \(q=10^{-4}\), in the dimensionless test units.
 
 The native input, script, output, and environment record are archived under data, code, and provenance. This validates the ballistic Lindhard calibration, not the full Keldysh Green-function implementation.
