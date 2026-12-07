@@ -8,7 +8,7 @@
 | Artifact | SHA-256 |
 |---|---|
 | Input data: data/CASE-003_lindhard_input.json | 50b0ea7da44027261b85740fda293cc65c019e69122fdc386b5d276df66b9ece |
-| Executed source: code/case003/validate_ballistic_lindhard.py | 6ac00a9a9131b891723b04b4d9cfa82c7188481590d70da232191faa1fa5be0b |
+| Executed source: code/case003/validate_ballistic_lindhard.py | e93b8aef26595b3757c5f79169f9f62d9d688a44ec48e133cbe8b17931f24bdc |
 | Native output: data/CASE-003_lindhard_output.json | 087816421b3467c53cdd24979a1b24519c974460d39b31a076eaefe1e04c74d6 |
 
 The analytic formulas tested are recorded in cases/CASE-003_keldysh-gate-response/formal_model.md. The exact model-file Git blob SHA at the time of the run is 02a9cf4b72aa55068ea0cc20a54bb96224261d35; the single-subband calibration section was added in a later documentation commit and does not change the executed input, source, or output artifacts.
