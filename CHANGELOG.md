@@ -41,7 +41,15 @@
 - Conducted an initial prior-art scoping review.
 - Drafted research questions, candidate propositions, and a validation protocol.
 - Marked empirical superiority and originality as unestablished pending benchmark work and systematic prior-art review.
-\n## 2026-12-07 — CASE-002 relative OM/KL bridge\n\n- Read Selk (2025) on metric-measure reweighting of OM functionals, Grong & Sommer (2024) on anisotropic Brownian motion on manifolds, and Yasuda et al. (2026) on covariant Onsager–Machlup principles.\n- Refined the novelty boundary: coordinate-covariant OM principles and general OM measure-reweighting are already established.\n- Derived the constant-drift corollary `OM_P - OM_R = -log(dP/dR)` and hence `D_KL(P||R) = -E_P[OM_P - OM_R]`, with compatible normalization and continuous extension of the relative contrast.\n- Clarified that this is a relative OM contrast; the individual OM functionals need not be finite on typical Wiener paths.\n- Identified the next open problem: regularity and integrability conditions for state-dependent Girsanov densities in the path topology used for OM small-tube limits.\n
+
+## 2026-12-07 — CASE-002 relative OM/KL bridge
+
+- Read Selk (2025) on metric-measure reweighting of OM functionals, Grong & Sommer (2024) on anisotropic Brownian motion on manifolds, and Yasuda et al. (2026) on covariant Onsager–Machlup principles.
+- Refined the novelty boundary: coordinate-covariant OM principles and general OM measure-reweighting are already established.
+- Derived the constant-drift corollary `OM_P - OM_R = -log(dP/dR)` and hence `D_KL(P||R) = -E_P[OM_P - OM_R]`, with compatible normalization and continuous extension of the relative contrast.
+- Clarified that this is a relative OM contrast; the individual OM functionals need not be finite on typical Wiener paths.
+- Identified the next open problem: regularity and integrability conditions for state-dependent Girsanov densities in the path topology used for OM small-tube limits.
+
 ## 2026-12-07 — CASE-002 candidate exactness criterion
 
 - Derived a criterion for uniform-path-topology continuity of the Girsanov log-density for additive isotropic diffusions.
@@ -65,4 +73,4 @@
 
 - Inspected Carfagnini & Gordina (2026), DOI 10.3934/cpaa.2026080.
 - Recorded its exact OM ratio for horizontal Brownian motion on the Heisenberg group under a horizontal sup-semimetric.
-- Refined the novelty boundary: the Heisenberg result is a close predecessor for the two-dimensional step-2 setting; CASE-002 uses a homogeneous rough-path Hölder metric, arbitrary finite-dimensional step-2 lifts, and adds bounded smooth drift reweighting.
+- Refined the novelty boundary: the Heisenberg result is a close predecessor for the two-dimensional step-2 setting; CASE-002 uses a homogeneous rough-path Hölder metric for canonical step-2 Stratonovich Brownian lifts in arbitrary finite dimension, and adds bounded smooth drift reweighting.
