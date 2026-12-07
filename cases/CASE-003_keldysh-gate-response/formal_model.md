@@ -130,12 +130,7 @@ For ideal reservoirs,
 \Gamma_\alpha=i(\Sigma_\alpha^R-\Sigma_\alpha^A),
 \]
 
-where (E) is an energy variable and (omega) below is an angular frequency, so the shifted energy is (E+\hbar\omega). The reservoir occupation is
-
-\[
-f_\alpha(E)=
-\frac{1}{e^{(E-\mu_\alpha)/(k_BT)}+1}.
-\]
+Here E is an energy variable and omega is an angular frequency; therefore the shifted energy is E plus hbar times omega. The reservoir occupation is
 
 The first pilot includes lead self-energies only. Phonon, defect, and other inelastic self-energies are excluded.
 
@@ -178,7 +173,7 @@ At \(V_b=0\), the reservoir distributions coincide and
 G^<(E)=f(E)\left[G^A(E)-G^R(E)\right].
 \]
 
-The Keldysh bubble must then reduce to the equilibrium Lindhard response, where (f_0(E)=[e^{(E-\mu_0)/(k_BT)}+1]^{-1}). In a subband eigenbasis with density vertices, this takes the form
+The Keldysh bubble must then reduce to the equilibrium Lindhard response, where \(f_0(E)=[e^{(E-\mu_0)/(k_BT)}+1]^{-1}\). In a subband eigenbasis with density vertices, this takes the form
 
 \[
 \Pi^R_{pp'}(q,\omega;0)
