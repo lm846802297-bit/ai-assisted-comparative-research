@@ -17,30 +17,37 @@ Ratings are qualitative: high / medium / low. They are a screening device, not a
 
 ## 2. Ranked candidate projects
 
-### P1 — Keldysh Green functions and boundary EFT for semiconductor heterostructures
+### P1 — Finite-bias Keldysh response with multilayer gate electrostatics
 
-**Scope:** intra-physics transfer, from QFT/many-body methods to semiconductor condensed matter and transport.
+**Scope:** intra-physics transfer, from non-equilibrium QFT to semiconductor quantum transport.
 
-**Methods:** M02, M03, M04, M07, M10; symmetry/Ward constraints from M05.
+**Methods:** M02, M03, M05, M10; RPA density screening and the existing planar DtN electrostatic boundary kernel.
 
-**Core construction:** use a real-time Keldysh generating functional and Dyson equations to describe carriers coupled to phonons, defects, and interface degrees of freedom. Integrate out selected modes to obtain an effective interface/bulk action or nonlocal self-energy.
+**Core construction:** use the closed-time-path Keldysh formalism for a ballistic multi-subband channel coupled to left and right reservoirs. Derive the finite-bias retarded polarization \(\Pi^R_{pp'}(q,\omega;V_b)\) from the reservoir-resolved lesser Green function \(G^<\). Combine it with the gate-screened subband interaction matrix to obtain \(W^R\) and the collective-mode condition.
 
-**Focused research question:** how do interface-localized defect states, dielectric mismatch, and phonon-induced memory jointly modify the low-energy carrier response and transport kernel in a quantum-confined heterostructure?
+**Focused research question:** how does a finite-bias non-equilibrium distribution modify the mode-resolved dynamic charge response and collective charge-mode spectrum of a quantum-confined channel when the Coulomb matrix is generated from a multilayer-gate DtN boundary kernel?
 
-**Possible deliverables:**
-1. A clearly defined microscopic or mesoscopic Hamiltonian and boundary/interface degrees of freedom.
-2. Retarded, advanced, and Keldysh Green functions with a consistent self-energy approximation.
-3. A charge-conservation/Ward-identity check and equilibrium fluctuation-dissipation limit.
-4. A controlled reduction to a simpler known transport model in an appropriate limit.
-5. Convergence and sensitivity analysis for the chosen self-energy and basis truncation.
+**Completed calibration:**
+- Existing equal-EOT planar gate-stack DtN data reused.
+- Planar Robin Green function and image/reflection coefficient derived and boundary checked.
+- Single-subband ballistic Lindhard/Doppler identity independently checked by direct quadrature.
+- Equilibrium closed-form Lindhard check and static compressibility limit passed.
 
-**Independent validation:** compare the equilibrium limit with spectral sum rules and known band/Green-function results; compare the non-interacting or weak-coupling limit with an independently implemented transport calculation; check charge conservation and numerical convergence.
+**Next deliverables:**
+1. A consistent multi-subband Keldysh Green-function implementation with lead self-energies.
+2. The finite-bias polarization matrix and its equilibrium Lindhard limit.
+3. RPA screened interaction and collective-mode poles.
+4. Charge-conservation/Ward-identity checks and convergence analysis.
 
-**Project fit:** high. The existing theoretical semiconductor/heterostructure project already studies interfaces, defects, confinement, transport, and phonon scattering. This candidate is a field-theoretic method-integration layer for that project, not a second copy of its existing calculations.
+**Independent validation:** compare the zero-bias result with equilibrium Lindhard screening; compare the single-subband finite-bias result with the exact Doppler-shift identity; verify static compressibility, bias reversal, charge continuity, and RPA pole stability.
 
-**Originality boundary:** Keldysh/NEGF transport and electron–phonon self-energies are established. A contribution must be a new controlled boundary action, a nonlocal memory result, a new conservation identity, or a quantitatively testable prediction in a specified heterostructure regime.
+**Project fit:** high. The existing HKMG project supplies the equal-EOT and finite-wave-number gate-stack response. The new analytic gate-screened Coulomb kernel is already archived in the HKMG repository. This pilot does not repeat the EOT calculation.
 
-**Disposition:** first internal-physics pilot.
+**Originality boundary:** Keldysh/NEGF transport in GAA devices, structure-aware Coulomb kernels, equilibrium Lindhard screening, and RPA are established. A recent GAA preprint also develops a \(k\)-resolved transition basis and discusses frequency-dependent equilibrium Lindhard response. The candidate contribution is the finite-bias, reservoir-resolved \(G^<\)-based polarization coupled to the multilayer-gate subband interaction matrix. This remains provisional pending a full-text review of finite-bias Keldysh-RPA and gated-wire collective-mode literature.
+
+**Fixed first-stage scope:** ballistic channel, linear static dielectric stack, and RPA. Phonon/defect scattering self-energies, noise, reliability, and aging are excluded from this pilot.
+
+**Disposition:** first internal-physics pilot; model design and single-subband calibration completed, full matrix Keldysh calculation pending.
 
 ### P2 — Boundary and interface field theory for fluctuating diffusion/hydrodynamics
 
