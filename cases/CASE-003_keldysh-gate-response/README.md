@@ -1,7 +1,7 @@
 # CASE-003 — Finite-Bias Keldysh Response with Multilayer Gate Electrostatics
 
 **Version:** 0.1  
-**Status:** Model-design case; electrostatic boundary kernel derived and checked; finite-bias Keldysh polarization not yet computed.  
+**Status:** Model-design case; electrostatic boundary kernel derived and checked; single-subband ballistic Lindhard/Doppler calibration independently verified; full finite-bias Keldysh polarization not yet computed.  
 **Domain:** Intra-physics transfer — quantum field theory / non-equilibrium many-body theory to semiconductor quantum transport.
 
 ## Research question
@@ -64,12 +64,21 @@ r_B=0.115857243042.
 
 The difference is an electrostatic image-kernel result. It is not yet a transport or quantum-capacitance prediction.
 
+A separate single-subband ballistic calibration has also been checked by direct numerical quadrature:
+- finite-bias direct Lindhard integral versus the exact Doppler-shifted equilibrium integral: absolute difference \(3.33\times10^{-12}\);
+- equilibrium direct integral versus the closed-form 1D Lindhard expression: absolute difference \(9.47\times10^{-13}\);
+- static compressibility error decreases from \(5.31\times10^{-6}\) at \(q=10^{-2}\) to \(5.30\times10^{-10}\) at \(q=10^{-4}\), in the dimensionless test units.
+
+The native input, script, output, and environment record are archived under data, code, and provenance. This validates the ballistic Lindhard calibration, not the full Keldysh Green-function implementation.
+
 ## Files
 
 - formal_model.md — Keldysh action, lead self-energies, polarization bubble, RPA screening, and response observables.
 - mapping_matrix.md — typed source-to-target mapping and transfer conditions.
 - prior_art_review.md — closest existing methods and provisional novelty boundary.
 - validation_plan.md — pre-registered mathematical and numerical acceptance criteria.
+- code/case003/validate_ballistic_lindhard.py and data/ — independent single-subband calibration artifacts.
+- provenance/CASE-003_lindhard_validation.md — exact run provenance.
 
 ## Next task
 
