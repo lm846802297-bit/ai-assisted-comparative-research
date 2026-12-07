@@ -42,8 +42,8 @@ where
 
 \[
 r(\kappa_{\rm nm})=
-\frac{\epsilon_{r,s}\kappa_{\rm nm}-y(\kappa_{\rm nm})}
-{\epsilon_{r,s}\kappa_{\rm nm}+y(\kappa_{\rm nm})}.
+\frac{\epsilon_{r,s}\kappa_{\rm nm}-y_{\rm DtN}(\kappa_{\rm nm})}
+{\epsilon_{r,s}\kappa_{\rm nm}+y_{\rm DtN}(\kappa_{\rm nm})}.
 \]
 
 For a channel that is one-dimensional along \(x\) and has a finite transverse cross-section \(\Omega_s\) in \((y,z)\), the longitudinal Fourier wave number \(q_{\rm SI}\) is accompanied by an integrated transverse wave number \(k_{y,\rm SI}\). Define
