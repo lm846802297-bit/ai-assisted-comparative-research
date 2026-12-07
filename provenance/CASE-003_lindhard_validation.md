@@ -11,7 +11,7 @@
 | Executed source: code/case003/validate_ballistic_lindhard.py | 2e6b4426405dcc0845aaa14b208aa370fdf4921864ab68180f90b1d2f9384784 |
 | Native output: data/CASE-003_lindhard_output.json | 5f12304ed05c41b218316a930a1e55411da137303348b41ac6a7b4d28daacc53 |
 
-The analytic formulas tested are recorded in cases/CASE-003_keldysh-gate-response/formal_model.md. The exact model-file Git blob SHA at the time of the run is 02a9cf4b72aa55068ea0cc20a54bb96224261d35; the exact model-file Git blob SHA used to define the tested formulas is recorded here; the executed source and input hashes identify the numerical check.
+The analytic formulas tested are recorded in cases/CASE-003_keldysh-gate-response/formal_model.md. The single-subband Lindhard/Doppler formulas tested in this run were taken from the formal-model snapshot with Git blob SHA 02a9cf4b72aa55068ea0cc20a54bb96224261d35. The later refinement of the transverse electrostatic kernel does not change these one-dimensional calibration formulas.
 
 ## Model and inputs
 
