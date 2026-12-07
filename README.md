@@ -19,6 +19,16 @@ Under what conditions can AI-assisted comparison of theories from different disc
 
 The initial empirical scope is mathematics and physics. The method may later be extended to other disciplines, but the first paper will not claim universal coverage.
 
+## Repository responsibilities and reuse
+
+This repository maintains the research methodology, benchmark design and evaluations, and project-specific case studies. In particular, the variational-principle and path-space studies and their specialized comparison fields remain here.
+
+The separate [Research AI Hub](https://github.com/lm846802297-bit/research-ai-hub) maintains reusable Research OS skills and general-purpose templates, including [theory cards](https://github.com/lm846802297-bit/research-ai-hub/blob/main/templates/theory-card.md), [comparison matrices](https://github.com/lm846802297-bit/research-ai-hub/blob/main/templates/comparison-matrix.md), [transfer certificates](https://github.com/lm846802297-bit/research-ai-hub/blob/main/templates/transfer-certificate.md), and [computation and validation provenance records](https://github.com/lm846802297-bit/research-ai-hub/blob/main/templates/computation-provenance.md). This project's existing methodology and case records remain part of its research history; case-specific additions need not be moved into a generic template.
+
+The [Research AI Hub case-study index](https://github.com/lm846802297-bit/research-ai-hub/blob/main/case-studies/README.md) is the entry point for its Robin pilots. Reuse their records by linking to the owning repository rather than maintaining a second, independently edited case record. The underlying manuscripts, data, and results remain authoritative in their respective research repositories.
+
+For a fixed experiment or citation, record the source repository, full commit ID, exact file path, and relevant source and input hashes. Record template, prompt, and model versions when they form part of the evidence. A moving-branch link alone is not a fixed citation. Reproducibility snapshots, if needed, must identify their source and be labeled as snapshots. See the [case index](cases/README.md) for the Robin source snapshot recorded when these links were added.
+
 ## Six core deliverables
 
 1. `01_concepts/concept_table.md` — operational vocabulary and definitions.
