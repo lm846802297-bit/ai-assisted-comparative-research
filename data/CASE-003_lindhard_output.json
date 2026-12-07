@@ -1,0 +1,33 @@
+{
+  "kF_left": 1.2649110640673518,
+  "kF_right": 0.6324555320336759,
+  "k_drift": 0.31622776601683794,
+  "kF_shifted": 0.9486832980505138,
+  "drift_velocity": 0.31622776601683794,
+  "pi_finite_bias_direct": [0.15663631679007756, -8.878539811698659e-05],
+  "pi_doppler_shifted_equilibrium": [0.15663631678715306, -8.878539652487488e-05],
+  "doppler_identity_abs_error": 3.329787491392108e-12,
+  "equilibrium_pi_direct": [0.36628365752977277, -2.3649458159432088e-05],
+  "equilibrium_pi_closed_form": [0.36628365752890457, -2.3649457782288775e-05],
+  "equilibrium_closed_form_abs_error": 9.465720281156992e-13,
+  "static_compressibility_checks": [
+    {
+      "q": 0.01,
+      "pi_static": -0.6366250776119298,
+      "compressibility_limit": -0.6366197723675814,
+      "abs_error": 5.3052443483858625e-06
+    },
+    {
+      "q": 0.001,
+      "pi_static": -0.6366198254192791,
+      "compressibility_limit": -0.6366197723675814,
+      "abs_error": 5.305169770153384e-08
+    },
+    {
+      "q": 0.0001,
+      "pi_static": -0.6366197728977437,
+      "compressibility_limit": -0.6366197723675814,
+      "abs_error": 5.301623584585968e-10
+    }
+  ]
+}
