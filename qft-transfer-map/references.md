@@ -123,3 +123,18 @@ Supports quantum kinetic extensions of plasma theory using density matrices and 
 2. Review articles are used to map established areas; a research paper must still cite the primary derivation relevant to its specific claim.
 3. Candidate projects require a separate full-text prior-art review before any priority or novelty claim.
 4. The map deliberately distinguishes quantum QFT, Euclidean/statistical field theory, and classical stochastic response-field theory.
+
+
+## Semiconductor Keldysh/NEGF and GAA prior art
+
+**R26.** Ghosh, K., & Obradovic, B. (2026). “Large-Scale Acceleration of Structure-Aware Coulomb Kernels and Lindhard Screening for Gate-All-Around Transistors.” arXiv:2612.02726, v2, submitted 1 December 2026, revised 3 December 2026.  
+https://arxiv.org/abs/2612.02726  
+Supports the structure-aware GAA Coulomb kernel, subband-pair projection, equilibrium Lindhard/RPA screening, and low-rank modal acceleration. Its main-text polarization includes frequency dependence under equilibrium occupations; the demonstrated transport application uses static perturbations.
+
+**R27.** Kim, K. Y., Park, H.-H., Jin, S., Kwon, U., Choi, W., & Kim, D. S. (2025). “Quantum transport through a constriction in nanosheet gate-all-around transistors.” *Communications Engineering*, 4, 92.  
+https://doi.org/10.1038/s44172-025-00435-0  
+Supports the established use of large-scale quantum transport and mode-space methods in nanosheet GAA devices.
+
+**R28.** Shen, Q., Zhang, S., Zhang, Z.-F., Chen, W., Zhou, Z., Du, S., Xie, H., & Yin, W.-Y. (2026). “Parasitics-Aware Quantum Transport Simulation of Stacked Si Nanosheet LGAA-nFETs for Sub-2 nm Node RF Applications.” *Micromachines*, 17(2), 240.  
+https://doi.org/10.3390/mi17020240  
+Supports the established combination of NEGF quantum transport, parasitic capacitance modelling, and RF performance evaluation in stacked nanosheet LGAA devices.
