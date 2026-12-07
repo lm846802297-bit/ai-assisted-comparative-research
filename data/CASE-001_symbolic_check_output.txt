@@ -1,0 +1,6 @@
+PASS: general Euler-Lagrange identities verified
+PASS: b(x)=-x^3 gives distinct energy and OM equations
+Energy EL:  -3*x(t)**5 + Derivative(x(t), (t, 2))
+OM EL:      3*sigma**2*x(t) - 3*x(t)**5 + Derivative(x(t), (t, 2))
+PASS: affine drift adds only a path-independent constant on fixed [0,T]
+OM correction for b(x)=a*x+c:  T*a/2
