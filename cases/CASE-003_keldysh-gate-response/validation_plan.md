@@ -6,11 +6,16 @@
 
 1. **Boundary-kernel test:** recover the planar Robin Green function from the DtN response and verify its boundary condition.
 2. **Equilibrium limit:** set \(V_b=0\) and recover the equilibrium Lindhard polarization from the Keldysh bubble.
-3. **Non-interacting limit:** set \(V(q)\to0\) and recover independent-subband response with no collective screening.
-4. **Static compressibility:** in equilibrium, verify that the long-wavelength static limit of the response gives \(C_Q=e^2\partial n/\partial\mu\), with the declared sign convention.
-5. **Charge conservation:** verify the continuity equation and the corresponding Ward identity for the chosen approximation and density vertex.
-6. **Causality:** check the analytic structure of \(\Pi^R\) and \(W^R\), including the retarded pole prescription.
-7. **Bias reversal:** verify the transformation under \(V_b\to -V_b\), \(q\to-q\), and exchange of the left/right reservoirs.
+3. **Single-subband finite-bias calibration:** for a zero-temperature parabolic subband with both reservoir chemical potentials above the band edge, verify the exact shifted-sea identity
+   \[
+   \Pi^R(q,\omega;V_b)=\Pi^R_{\rm eq}(q,\omega-v_dq;k_F),
+   \]
+   with \(k_F=(k_{F,L}+k_{F,R})/2\) and \(v_d=\hbar(k_{F,L}-k_{F,R})/(2m_x)\).
+4. **Non-interacting limit:** set \(V(q)\to0\) and recover independent-subband response with no collective screening.
+5. **Static compressibility:** in equilibrium, verify that the long-wavelength static limit of the response gives \(C_Q=e^2\partial n/\partial\mu\), with the declared sign convention.
+6. **Charge conservation:** verify the continuity equation and the corresponding Ward identity for the chosen approximation and density vertex.
+7. **Causality:** check the analytic structure of \(\Pi^R\) and \(W^R\), including the retarded pole prescription.
+8. **Bias reversal:** verify the transformation under \(V_b\to -V_b\), \(q\to-q\), and exchange of the left/right reservoirs.
 
 ## 2. Numerical acceptance tests
 
