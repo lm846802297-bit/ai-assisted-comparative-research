@@ -15,12 +15,12 @@ H_{\rm ch}
 =
 \sum_{n,k,\sigma}
 \left[
-E_n+\frac{\hbar^2k^2}{2m_x}-\mu
+E_n+\frac{\hbar^2k^2}{2m_x}
 \right]
 c^\dagger_{nk\sigma}c_{nk\sigma}.
 \]
 
-The subband spectrum may later be supplied by a self-consistent Schrödinger–Poisson calculation. The first analytical stage keeps the subband energies and envelopes as specified inputs.
+The subband spectrum may later be supplied by a self-consistent Schrödinger–Poisson calculation. The first analytical stage keeps the subband energies and envelopes as specified inputs. The chemical potential is carried by the reservoir distributions below, rather than subtracted again in the channel Hamiltonian.
 
 ## 2. Gate-screened Coulomb matrix
 
@@ -130,7 +130,7 @@ For ideal reservoirs,
 \Gamma_\alpha=i(\Sigma_\alpha^R-\Sigma_\alpha^A),
 \]
 
-with
+where (E) is an energy variable and (omega) below is an angular frequency, so the shifted energy is (E+\hbar\omega). The reservoir occupation is
 
 \[
 f_\alpha(E)=
@@ -178,13 +178,13 @@ At \(V_b=0\), the reservoir distributions coincide and
 G^<(E)=f(E)\left[G^A(E)-G^R(E)\right].
 \]
 
-The Keldysh bubble must then reduce to the equilibrium Lindhard response. In a subband eigenbasis with density vertices, this takes the form
+The Keldysh bubble must then reduce to the equilibrium Lindhard response, where (f_0(E)=[e^{(E-\mu_0)/(k_BT)}+1]^{-1}). In a subband eigenbasis with density vertices, this takes the form
 
 \[
 \Pi^R_{pp'}(q,\omega;0)
 =
 g_s\sum_{n,m}\int\frac{dk}{2\pi}
-\frac{f(E_{n,k})-f(E_{m,k+q})}
+\frac{f_0(E_{n,k})-f_0(E_{m,k+q})}
 {\hbar\omega+E_{n,k}-E_{m,k+q}+i0^+}
 (\Lambda_p)_{nm}(\Lambda_{p'})_{mn}.
 \]
