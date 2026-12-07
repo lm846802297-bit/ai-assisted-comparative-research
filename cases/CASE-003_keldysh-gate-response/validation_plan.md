@@ -23,8 +23,8 @@ A dimensionless single-subband test was executed with direct numerical quadratur
 
 | Check | Result |
 |---|---:|
-| Finite-bias direct integral vs Doppler-shifted equilibrium integral | \(3.33\times10^{-12}\) absolute difference |
-| Equilibrium direct integral vs closed-form Lindhard expression | \(9.47\times10^{-13}\) absolute difference |
+| Finite-bias direct integral vs Doppler-shifted equilibrium integral | \(1.67\times10^{-16}\) absolute difference |
+| Equilibrium direct integral vs closed-form Lindhard expression | \(1.11\times10^{-16}\) absolute difference |
 | Static compressibility error at \(q=10^{-2}\) | \(5.31\times10^{-6}\) |
 | Static compressibility error at \(q=10^{-3}\) | \(5.31\times10^{-8}\) |
 | Static compressibility error at \(q=10^{-4}\) | \(5.30\times10^{-10}\) |
