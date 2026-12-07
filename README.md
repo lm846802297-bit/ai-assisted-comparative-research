@@ -57,11 +57,16 @@ The initial empirical scope is mathematics and physics. The method may later be 
 
 ## Current status
 
-The conceptual framework and six core deliverables are drafted. CASE-001 has now been completed as a source-grounded calibration case covering Hamilton's principle, variational Bayesian inference, the FEP inference objective, Onsager–Machlup path MAP, and path-space variational inference. It includes an independently checked symbolic hard-negative example and a refinement of the comparison schema.
+The conceptual framework and six core deliverables are drafted. Two source-grounded case studies have been developed:
 
-The case reconstructs known results and makes no new physical theorem or empirical-superiority claim. The next stage is to select a transfer problem from an existing mathematical-physics research project and evaluate the method against appropriate baselines.
+- **CASE-001 — Variational principles and Bayesian inference:** compares Hamilton's principle, variational Bayesian inference, the free-energy principle, Onsager–Machlup path MAP, and path-space variational inference. It includes exact identities, a nonlinear-drift hard-negative example, and an independently checked symbolic derivation.
+- **CASE-002 — Path-space entropy and Euclidean path integrals:** derives the Girsanov path-KL identity, path-space Gibbs variational identity, and Feynman–Kac mapping; distinguishes Onsager–Machlup small-tube functionals from Girsanov likelihood ratios; and establishes the relative OM contrast / path-KL identity in the constant-drift Brownian case. A one-million-path Monte Carlo check validates the constant-drift result.
 
-See `cases/CASE-001_variational_principles_and_bayesian_inference.md`.
+The second case establishes a rough-path OM/KL theorem for bounded C^3 drift fields and additive isotropic Brownian diffusion. It derives the exact smooth-center OM small-ball ratio, proves continuity of the Girsanov density in step-2 rough-path topology, obtains the explicit drifted OM action, and identifies the relative OM contrast with path-space KL. The earlier uniform-topology exactness criterion is retained as the explanation for why second-level area information is needed for non-gradient drifts.
+
+These cases reconstruct established results and test the comparison protocol. They do not establish general AI performance superiority or claim a new general physical theorem. The next stage is to select a genuine transfer problem from an existing mathematical-physics research project and evaluate the method against appropriate baselines.
+
+See `cases/CASE-001_variational_principles_and_bayesian_inference.md` and `cases/CASE-002_path-space-entropy/`.
 
 ## Contribution and review policy
 
