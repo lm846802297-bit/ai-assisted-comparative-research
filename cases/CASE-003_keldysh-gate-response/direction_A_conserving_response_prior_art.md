@@ -170,3 +170,33 @@ Before any large-scale calculation:
 3. If it is known, use it as a baseline and investigate only a new quantitative physical consequence.
 4. If an exact missing term or inconsistent approximation is identified, derive that term and test it in the minimal two-subband model.
 5. Only after the minimal model passes the Ward, gauge, contact-current, equilibrium, and numerical convergence checks should the full GAA geometry be introduced.
+
+
+
+## 8. Additional direct prior art: GAA AC NEGF and open-system Keldysh-RPA
+
+### 8.1 AC NEGF directly in GAA devices
+
+Phil-Hun Ahn, “Investigation of DC and AC Characteristics in Gate-All-Around Field-Effect Transistor Using the Non-equilibrium Green’s Function Approach,” PhD thesis, Gwangju Institute of Science and Technology (2025).
+
+Repository record: https://scholar.gist.ac.kr/handle/local/31911
+
+The thesis develops a fully coupled Poisson–NEGF scheme and AC NEGF for GAA FETs, validates current conservation, extracts Y-parameters and cutoff frequencies, studies plasma instabilities caused by ungated regions, and includes electron-phonon scattering.
+
+**Established:** AC NEGF, current-conservation checks, plasma-instability analysis, and electron-phonon scattering in GAA FETs. The thesis abstract describes Coulomb effects through self-consistent Poisson coupling; its full derivations need inspection to determine whether many-body electron-electron vertex corrections are included.
+
+### 8.2 AC quantum transport in GAA nanosheet FETs
+
+L. Tian et al., “Study of Scattering Effect on AC Reliability of Gate-all-Around Nanosheet FETs From Quantum Transport Perspective,” *IEEE Transactions on Device and Materials Reliability* (2025), DOI: https://doi.org/10.1109/TDMR.2025.3641287.
+
+The work uses AC NEGF for GAA nanosheet FETs, compares ballistic and carrier-phonon-scattering cases, computes terminal Y parameters and frequency-domain density/current response, and treats Coulomb interaction at Hartree level.
+
+**Established:** AC NEGF response of GAA nanosheet devices with phonon scattering and self-consistent Hartree Coulomb effects.
+
+### 8.3 Open-system non-equilibrium RPA
+
+V. Moldoveanu and B. Tanatar, “Coulomb effects in open quantum dots within the random-phase approximation,” *Phys. Rev. B* **77**, 195302 (2008), DOI: https://doi.org/10.1103/PhysRevB.77.195302.
+
+This work adapts RPA to the non-equilibrium Keldysh Green-function formalism for open mesoscopic systems, computing the contour-ordered polarization from noninteracting Green functions and applying it to many-level quantum-dot structures.
+
+**Established:** open-system Keldysh-RPA screening and polarization in multilevel mesoscopic structures.
