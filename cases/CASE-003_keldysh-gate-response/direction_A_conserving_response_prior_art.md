@@ -200,3 +200,59 @@ V. Moldoveanu and B. Tanatar, “Coulomb effects in open quantum dots within the
 This work adapts RPA to the non-equilibrium Keldysh Green-function formalism for open mesoscopic systems, computing the contour-ordered polarization from noninteracting Green functions and applying it to many-level quantum-dot structures.
 
 **Established:** open-system Keldysh-RPA screening and polarization in multilevel mesoscopic structures.
+
+
+
+## 9. Decisive additional overlap: conserving many-body transport under AC and DC drive
+
+### 9.1 Embedded Kadanoff–Baym transport with AC and DC fields
+
+A. Stan, “Kadanoff-Baym approach to time-dependent quantum transport in AC and DC fields,” *Journal of Physics: Conference Series* **220**, 012017 (2010), DOI: https://doi.org/10.1088/1742-6596/220/1/012017.
+
+This work explicitly propagates embedded Kadanoff–Baym equations for an open, correlated tight-binding chain connected to noninteracting leads under both AC and DC biases. It implements conserving Hartree–Fock, second-Born, and GW self-energies, includes long-range electron-electron interactions, and verifies
+\[
+\frac{dN_C(t)}{dt}=I_L(t)+I_R(t).
+\]
+It reports time-dependent density, current, dipole response, and higher harmonics under AC drive.
+
+**Consequence:** the general combination of open-system embedding, AC/DC driving, long-range electron-electron interactions, and conserving 2B/GW approximations is already established. The corresponding formalism is not a new direction for CASE-003.
+
+### 9.2 GAA device transport with self-consistent GW
+
+L. Deuschle et al., “Electron-electron interactions in device simulation via nonequilibrium Green's functions and the GW approximation,” *Phys. Rev. B* **111**, 195421 (2025), DOI: https://doi.org/10.1103/PhysRevB.111.195421.
+
+This work implements self-consistent GW-NEGF for atomistic devices and applies it to a silicon nanowire MOSFET with gate-all-around geometry. It reports electron-electron scattering effects on carrier distributions, spectral current, and transfer characteristics.
+
+**Consequence:** beyond-Hartree GW electron-electron correlations in a GAA transistor are established for DC transport. A generic GW-GAA device calculation is not new.
+
+### 9.3 GAA small-signal NEGF with scattering
+
+P.-H. Ahn and S.-M. Hong, “Efficient small-signal analysis using the nonequilibrium Green function method including electron–phonon scattering,” *Current Applied Physics* **86**, 24–29 (2026), DOI: https://doi.org/10.1016/j.cap.2026.02.012.
+
+This work couples small-signal AC NEGF with Poisson and electron-phonon scattering in a fully coupled matrix formulation.
+
+**Consequence:** AC response, self-consistent electrostatics, and inelastic scattering in GAA-like transistor simulation are established. The reported interaction treatment is Hartree electrostatics plus electron-phonon scattering, rather than a beyond-Hartree electron-electron vertex calculation.
+
+## 10. Revised originality assessment
+
+The literature now establishes all of the following separately:
+
+- open-system AC/DC Kadanoff–Baym dynamics with conserving 2B/GW and long-range electron-electron interactions (Stan 2010);
+- self-consistent AC-NEGF with gate-driven plasmon response (Kienle et al. 2010);
+- self-consistent GW-NEGF for GAA nanowire transistors (Deuschle et al. 2025);
+- small-signal AC-NEGF, Poisson coupling, and electron-phonon scattering in GAA device simulation (Ahn & Hong 2026);
+- non-equilibrium BSE/vertex-corrected response algorithms (Inayoshi et al. 2026).
+
+Therefore, the broad proposed direction “conserving beyond-Hartree AC response in an open GAA device” is a combination of known capabilities. It may support a device-physics application, but it is not by itself a new formalism.
+
+The only remaining candidate intersection is narrower:
+
+**A quantitatively predictive, finite-bias, multi-subband AC gate response in a GAA channel where (i) the transverse subband-pair Coulomb matrix is generated from the actual nonlocal gate electrostatics, and (ii) beyond-Hartree electron-electron correlations are included through a conserving response vertex consistent with the self-energy.**
+
+A paper would require a new, nontrivial physical result, for example a resolved correlation-induced change in an intersubband collective-mode frequency, linewidth, oscillator strength, or stability boundary that is absent from Hartree AC-NEGF and cannot be inferred from the existing GW-DC results. The result must survive self-consistent Schrödinger–Poisson profiles, frequency and subband convergence, and an independent continuity/gauge check.
+
+## 11. Revised stop/go decision
+
+Do not present the BSE construction, \(\Phi\)-derivability, Ward identity, open-system embedding, or AC response as new theory.
+
+Proceed with a two-subband calculation only as a feasibility test for the specific beyond-Hartree GAA AC observable above. Before committing to a full device calculation, verify from the full Ahn & Hong (2026) article and the full Deuschle et al. (2025) paper whether their numerical frameworks already contain the same response vertex or an equivalent linearized self-consistent GW response. If they do, the remaining work is a comparative device application, not a new conserving formalism.
