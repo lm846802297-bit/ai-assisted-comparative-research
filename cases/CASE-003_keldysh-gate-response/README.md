@@ -1,85 +1,51 @@
 # CASE-003 — Finite-Bias Keldysh Response with Multilayer Gate Electrostatics
 
-**Version:** 0.1  
-**Status:** Model-design case; electrostatic boundary kernel derived and checked; single-subband ballistic Lindhard/Doppler calibration independently verified; full finite-bias Keldysh polarization not yet computed.  
-**Domain:** Intra-physics transfer — quantum field theory / non-equilibrium many-body theory to semiconductor quantum transport.
+**Version:** 0.2  
+**Status:** Three-subband zero-temperature ballistic Keldysh bubble, gate-projected interaction, and real-axis RPA features executed and numerically cross-checked for an illustrative separable rectangular channel. A second benchmark covers a subband populated by only one reservoir. Self-consistent Schrödinger–Poisson states and finite-temperature/inelastic transport remain open.  
+**Domain:** Intra-physics transfer — non-equilibrium quantum field theory to semiconductor quantum transport.
 
 ## Research question
 
 How does a finite-bias non-equilibrium electronic distribution modify the dynamic, subband-resolved density response and collective charge modes of a quantum-confined semiconductor channel when its multilayer dielectric gate is represented by a nonlocal electrostatic boundary response?
 
 The target is a mode-resolved retarded polarization
-
 \[
 \Pi^R_{pp'}(q,\omega;V_b),
 \]
-
 its RPA-screened interaction, and the corresponding collective charge-mode spectrum.
 
-## Why this is a QFT transfer case
+## Existing results reused
 
-The electronic subsystem is described on a Schwinger–Keldysh closed time contour. The contour Green functions encode both spectral propagation and non-equilibrium occupations. The density response is obtained from a Keldysh polarization bubble; Coulomb screening is then treated at RPA level.
+- Equal-EOT planar gate-stack calculation and finite-wave-number DtN response.
+- Analytic image/reflection coefficient and gate-screened Coulomb Green function from the merged HKMG repository PR #2:
+  https://github.com/lm846802297-bit/hkmg-gaa-nanosheet-theory/pull/2
+- CASE-001/002 theory-comparison and validation protocol.
 
-The electrostatic gate stack enters through a Dirichlet-to-Neumann (DtN) boundary operator and the associated semiconductor Green function. This is a mathematical boundary-kernel transfer, not a quantum-field interpretation of the dielectric stack.
+The EOT and planar DtN calculations are reused, not repeated.
 
-## Existing result reused
+## Current completed results
 
-The private HKMG project already contains the equal-EOT planar gate-stack calculation and its finite-wave-number DtN response. The analytic image/reflection coefficient derived from that response is archived in the HKMG repository in the merged gate-screened-kernel PR:
+1. Exact multi-subband relative-drift representation of the zero-temperature ballistic polarization bubble.
+2. Independent adaptive, Gauss–Legendre, and analytic complex-log integration checks.
+3. Generalized longitudinal Ward identity and bias-reversal checks.
+4. 9×9 subband-pair Coulomb interaction matrix projected from the existing planar DtN Green function.
+5. Baseline and threshold-crossing RPA real-axis charge-mode features.
+6. Pair-mean-drift comparison for the transverse dipole response.
 
-https://github.com/lm846802297-bit/hkmg-gaa-nanosheet-theory/pull/2
+The detailed derivation, numerical results, and run provenance are in the multi-subband extension, results, and provenance records in this case directory.
 
-The present case reuses that result. It does not repeat the EOT calculation.
+Executable source and native machine-readable inputs/outputs are archived under code/case003/ and data/.
 
 ## Fixed first-stage scope
 
 - Planar multilayer dielectric stack as the calibrated geometry.
 - Quasi-one-dimensional transport channel with transverse subbands.
-- Ballistic open-system Green functions with left/right reservoir self-energies.
-- Finite-bias Keldysh polarization and RPA screening.
-- Dynamic quantum capacitance and collective-mode poles.
+- Zero-temperature ballistic two-reservoir occupations.
+- Energy-integrated Keldysh bubble and RPA screening.
 - No phonon self-energy, defect-scattering self-energy, inelastic scattering, noise, reliability, or aging calculation in this pilot.
 
 A later finite-width GAA extension must use the full transverse Poisson Green function rather than reusing the planar image kernel.
 
-## Relation to existing work
-
-The Keldysh/NEGF method, structure-aware Coulomb kernels, equilibrium Lindhard screening, and RPA are established. A recent GAA preprint has already developed a structure-aware pair-space Coulomb kernel and equilibrium Lindhard screening, and explicitly notes the extension to frequency-dependent polarization.
-
-The candidate distinction for this case is the finite-bias, non-equilibrium polarization constructed from lead-resolved \(G^<\) and \(G^>\), coupled to the gate-stack-specific subband interaction matrix. Novelty remains provisional pending a full-text prior-art review.
-
-## Current completed result
-
-For a planar Si half-space with \(\epsilon_{r,s}=11.7\), the gate-stack DtN response produces
-
-\[
-r(q)=\frac{\epsilon_{r,s}q-y(q)}{\epsilon_{r,s}q+y(q)}.
-\]
-
-For the existing equal-EOT benchmark, at \(q=0.5\,{\rm nm}^{-1}\),
-
-\[
-r_A=0.0402509489637,\qquad
-r_B=0.115857243042.
-\]
-
-The difference is an electrostatic image-kernel result. It is not yet a transport or quantum-capacitance prediction.
-
-A separate single-subband ballistic calibration has also been checked by direct numerical quadrature:
-- finite-bias direct Lindhard integral versus the exact Doppler-shifted equilibrium integral: absolute difference \(1.67\times10^{-16}\);
-- equilibrium direct integral versus the closed-form 1D Lindhard expression: absolute difference \(1.11\times10^{-16}\);
-- static compressibility error decreases from \(5.31\times10^{-6}\) at \(q=10^{-2}\) to \(5.30\times10^{-10}\) at \(q=10^{-4}\), in the dimensionless test units.
-
-The native input, script, output, and environment record are archived under data, code, and provenance. This validates the ballistic Lindhard calibration, not the full Keldysh Green-function implementation.
-
-## Files
-
-- formal_model.md — Keldysh action, lead self-energies, polarization bubble, RPA screening, and response observables.
-- mapping_matrix.md — typed source-to-target mapping and transfer conditions.
-- prior_art_review.md — closest existing methods and provisional novelty boundary.
-- validation_plan.md — pre-registered mathematical and numerical acceptance criteria.
-- code/case003/validate_ballistic_lindhard.py and data/ — independent single-subband calibration artifacts.
-- provenance/CASE-003_lindhard_validation.md — exact run provenance.
-
 ## Next task
 
-Derive and independently check the finite-bias Keldysh polarization for a ballistic multi-subband channel. The first benchmark must recover the equilibrium Lindhard response at zero bias before any non-equilibrium numerical result is accepted.
+Replace the illustrative separable infinite-well transverse states with self-consistent Schrödinger–Poisson subband envelopes, retaining the validated bubble and RPA implementation as the reference calculation.
