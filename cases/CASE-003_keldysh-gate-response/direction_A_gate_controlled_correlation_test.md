@@ -117,3 +117,21 @@ The originality question is specifically whether the gate-geometry-dependent bey
 ## 7. Current decision
 
 **Conditional go for Stage A1 only.** Do not start finite-bias scans, a full GAA device calculation, or a manuscript. The first deliverable is a converged equilibrium two-subband calculation showing how the exact gate-screened interaction modifies the known second-Born in/out cancellation. Its outcome decides whether finite-bias extension is justified.
+
+
+
+## 8. Existing-data inventory and current blocker
+
+The linked HKMG repository was inspected at its merged PR #2 tree. It contains:
+- cases/equal_eot.json and results/equal_eot.csv;
+- the planar-stack DtN solver and gate-reflection source/output;
+- the analytic planar Robin Green-function derivation;
+- a Keldysh pilot design note.
+
+It does **not** contain a finite-width GAA cross-sectional Poisson solution, Schrödinger–Poisson eigenstates, transverse envelope functions, or a subband-pair Coulomb matrix for a realistic nanosheet cross-section. Its current electrostatic model is explicitly a planar calibration model.
+
+The CASE-003 three-subband pilot uses separable illustrative infinite-well envelopes and a planar gate kernel. It is suitable for checking algebra and numerical machinery, but it is not the realistic GAA transverse model required for a device-level correlation claim.
+
+The user's other accessible research repositories were also checked for GAA/Schrödinger–Poisson/subband-envelope artifacts; no matching validated transverse-state dataset was identified in the inspected repository trees.
+
+**Current status:** Stage A1 may proceed only as a clearly labelled planar quantum-well benchmark. A realistic GAA result is blocked until the finite-width transverse Poisson and Schrödinger–Poisson data are generated and independently validated. Do not silently substitute the planar DtN kernel for the finite-width GAA Green function.
