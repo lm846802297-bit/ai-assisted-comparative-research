@@ -332,3 +332,82 @@ The proposed “two-subband contact-inclusive conserving BSE” is therefore **n
 The next stage should therefore be a narrowly scoped feasibility calculation, not a full new formalism: compare Hartree AC response with the response obtained by linearizing a self-consistent second-Born or GW Kadanoff–Baym solution for the same two-subband GAA model. The response vertex must be the functional derivative of the same self-energy approximation. The gate terminal must be represented by the driven Poisson boundary-value problem, not by the grounded one-port DtN interaction kernel alone.
 
 A publication decision requires a measurable effect (for example, a correlation-induced shift or linewidth change of an intersubband resonance in \(Y_{gg}(\omega,V_{DS})\)) that is absent from the Hartree result and not contained in the existing AC/DC correlated-wire or GW-GAA literature.
+
+
+
+## 17. Direct prior art on beyond-Hartree intersubband polarization and linewidth
+
+### 17.1 Full second-order electron-electron scattering in intersubband polarization
+
+J. Li and C.-Z. Ning, “Collective excitations in InAs quantum well intersubband transitions,” *Physica E* **22**, 628–631 (2004), DOI: https://doi.org/10.1016/j.physe.2003.12.086.
+
+The paper uses a two-conduction-subband intersubband semiconductor-Bloch model and includes the full second-order electron-electron scattering terms in the polarization equation. It studies the interplay of the Fermi-edge singularity/repellon and intersubband plasmon, and finds substantial density-dependent changes in the intersubband absorption line shape.
+
+NASA technical report NAS-03-017 (2003) gives the detailed formulation: the second-order Coulomb scattering kernel has diagonal out-scattering and non-diagonal in-scattering terms, whose cancellation materially changes the polarization line shape.
+
+**Established:** beyond-Hartree second-order electron-electron corrections to a two-subband intersubband polarization and its collective spectral features.
+
+### 17.2 Second-Born electron-electron linewidth corrections
+
+J. Li and C.-Z. Ning, “Effects of electron-electron and electron-phonon scatterings on the linewidths of intersubband transitions in a quantum well,” *Phys. Rev. B* **70**, 125309 (2004), DOI: https://doi.org/10.1103/PhysRevB.70.125309.
+
+The work calculates intersubband transition line shapes and linewidths within the second-Born approximation. It shows a strong cancellation between diagonal and non-diagonal scattering terms; omitting the non-diagonal term can overestimate the linewidth by several times in GaAs quantum wells.
+
+**Established:** second-Born carrier-carrier correlation effects and vertex-like in-scattering contributions can strongly modify intersubband linewidths.
+
+### 17.3 Dynamic RPA screening in non-equilibrium steady-state quantum wells
+
+K. Kempa, P. Bakshi, J. Engelbrecht, and Y. Zhou, “Intersubband electron transitions due to electron-electron interactions in quantum-well structures,” *Phys. Rev. B* **61**, 11083 (2000), DOI: https://doi.org/10.1103/PhysRevB.61.11083.
+
+The paper develops a full RPA formalism for electron-electron scattering in quantum wells in a non-equilibrium steady state, including full dynamic screening, and compares scattering rates against experiments.
+
+**Established:** non-equilibrium steady-state quantum-well intersubband scattering with dynamic RPA screening.
+
+### 17.4 Non-equilibrium subband population and intersubband plasmon relaxation
+
+M. V. Kisin, M. A. Stroscio, G. Belenky, and S. Luryi, “Electron-plasmon relaxation in quantum wells with inverted subband occupation,” *Appl. Phys. Lett.* **73**, 2075 (1998), DOI: https://doi.org/10.1063/1.122382.
+
+The work studies an inverted two-subband population and shows that intersubband-plasmon emission relaxes the non-equilibrium population, while shifting and narrowing the optical gain spectrum.
+
+**Established:** non-equilibrium subband population coupled to intersubband-plasmon emission and spectral changes.
+
+### 17.5 Non-equilibrium intersubband plasmon instability
+
+R. Z. Vitlina and A. V. Chaplik, “New Branch of Intersubband Plasmons in a Nonequilibrium Two-Layer System,” *JETP Letters* **81**, 621–624 (2005), DOI: https://doi.org/10.1134/1.2034591.
+
+The work finds an additional intersubband-plasmon branch in a nonequilibrium double-quantum-well system, with possible amplification and instability in an asymmetric structure.
+
+**Established:** non-equilibrium subband populations can modify intersubband collective-mode branches and produce amplification/instability.
+
+## 18. Correction to the Kadanoff–Baym artificial-damping lead
+
+A. Stan, “On the unphysical solutions of the Kadanoff-Baym equations in linear response: Correlation-induced homogeneous density-distribution and attractors,” *Phys. Rev. B* **93**, 041103(R) (2016), DOI: https://doi.org/10.1103/PhysRevB.93.041103, claimed universal artificial damping in linear response, including Hartree/Hartree-Fock and correlated approximations.
+
+That claim was directly challenged by N. Schlünzen, J.-P. Joost, and M. Bonitz, “Comment on ‘On the unphysical solutions of the Kadanoff-Baym equations in linear response: Correlation-induced homogeneous density-distribution and attractors’,” *Phys. Rev. B* **96**, 117101 (2017), DOI: https://doi.org/10.1103/PhysRevB.96.117101.
+
+The Comment repeated the calculations with converged time steps and two independent integration schemes. It found undamped linear-response oscillations consistent with exact results and attributed the claimed universal damping/homogeneous attractor to insufficient time-step convergence. The earlier artificial damping observed in strongly driven small finite systems is a separate numerical issue and does not establish universal linear-response failure.
+
+**Consequence:** do not use the 2016 claim as an assumed physical limitation or a proposed new research gap. If time-domain KBE is used, time-step convergence must be explicitly established.
+
+## 19. Revised novelty assessment after the intersubband literature audit
+
+The following proposed effects are already established in quantum wells:
+- beyond-Hartree intersubband polarization and second-order electron-electron scattering;
+- correlation-induced changes in intersubband line shape and linewidth;
+- diagonal/non-diagonal scattering cancellation;
+- non-equilibrium steady-state dynamic RPA screening;
+- population-inversion effects on intersubband-plasmon relaxation;
+- non-equilibrium intersubband-plasmon branches and instabilities.
+
+Consequently, a paper whose central claim is merely that electron-electron correlations change a GAA intersubband resonance, linewidth, oscillator strength, or stability is not yet justified.
+
+The remaining possible distinction is the **quantitative effect of realistic GAA gate electrostatics and atomistic/self-consistent transverse confinement on a finite-bias, contact-driven, beyond-Hartree response observable**, compared against the existing quantum-well many-body theories, open-system AC/DC Kadanoff–Baym methods, and GAA GW/AC-NEGF device calculations.
+
+That is a narrow device-physics candidate, not a new general conserving formalism. It requires full-text comparison and a reproducible calculation showing a result that is not a straightforward geometry-specific application of the established methods.
+
+## 20. Current decision
+
+- Do not claim a new Ward identity, conserving BSE, second-Born intersubband linewidth correction, dynamic RPA screening, or non-equilibrium intersubband plasmon instability.
+- Do not launch broad temperature/bias scans.
+- First identify one device-relevant observable whose value depends on the actual GAA gate Green function and beyond-Hartree correlation kernel, then check whether the prior quantum-well and GAA device papers already contain the same observable.
+- If the only result is a numerical shift of a known intersubband plasmon under a different geometry, classify it as a device application and assess whether the quantitative result itself merits publication before further development.
