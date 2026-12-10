@@ -1,0 +1,18 @@
+{
+  "hbar": 1.0,
+  "mass": 1.0,
+  "spin_degeneracy": 2.0,
+  "mu_left": 0.8,
+  "mu_right": 0.2,
+  "band_edge": 0.0,
+  "q": 0.2,
+  "omega": 0.5,
+  "eta": 0.0001,
+  "equilibrium_check": {
+    "kF": 1.0,
+    "q": 0.3,
+    "omega": 0.5,
+    "eta": 0.00001
+  },
+  "static_small_q": [0.01, 0.001, 0.0001]
+}

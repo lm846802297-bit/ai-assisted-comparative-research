@@ -1,0 +1,35 @@
+{
+  "description": "Stage A1 electrostatic projection benchmark only; not a calibrated device or a second-Born calculation.",
+  "material": {
+    "name": "GaAs",
+    "epsilon_r_semiconductor": 12.9,
+    "m_effective_over_me_by_subband": [0.069, 0.078]
+  },
+  "quantum_well": {
+    "confinement": "infinite_square_well",
+    "width_nm": 10.0,
+    "top_edge_depth_below_semiconductor_interface_nm": 1.0,
+    "subbands": [1, 2]
+  },
+  "electronic_state_for_next_stage": {
+    "sheet_density_cm-2": 1000000000000.0,
+    "temperature_K": 300.0,
+    "note": "Reference operating point from the Li-Ning 10 nm GaAs quantum-well linewidth benchmark; these electronic-state values are not used in the present electrostatic projection."
+  },
+  "gate_stacks": {
+    "A": [[0.4, 3.9], [3.0, 20.0]],
+    "B": [[0.6, 3.9], [1.9743589743589742, 20.0]]
+  },
+  "fourier_wave_numbers_nm-1": [0.05, 0.1, 0.2, 0.5, 1.0],
+  "independent_density_channels": ["11", "22", "12"],
+  "quadrature": {
+    "production_order": 960,
+    "convergence_orders": [480, 720, 960],
+    "gauss_legendre": true
+  },
+  "units": {
+    "interaction_matrix": "eV nm^2",
+    "wave_number": "nm^-1",
+    "coordinate": "nm"
+  }
+}

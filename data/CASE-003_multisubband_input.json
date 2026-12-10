@@ -1,0 +1,48 @@
+{
+  "description": "Illustrative separable ballistic channel for independent CASE-003 reproduction; not a calibrated device parameter set.",
+  "constants": {
+    "hbar_eVs": 6.582119569e-16,
+    "electron_mass_kg": 9.1093837139e-31,
+    "elementary_charge_C": 1.602176634e-19,
+    "epsilon0_F_per_m": 8.8541878128e-12,
+    "eV_J": 1.602176634e-19
+  },
+  "channel": {
+    "m_x_over_me": 0.19,
+    "m_z_over_me": 0.916,
+    "z_min_nm": -5.0,
+    "z_max_nm": -1.0,
+    "y_width_nm": 6.0,
+    "n_subbands": 3,
+    "spin_degeneracy": 2
+  },
+  "reservoirs": {
+    "mu_left_eV": 0.50,
+    "mu_right_eV": 0.40,
+    "temperature_K": 0.0
+  },
+  "response": {
+    "q_nm_inv": 0.20,
+    "omega_eV": 0.12,
+    "eta_eV": 0.0005
+  },
+  "gate": {
+    "epsilon_r_semiconductor": 11.7,
+    "epsilon_ref": 3.9,
+    "stacks": {
+      "A": [[0.4, 3.9], [3.0, 20.0]],
+      "B": [[0.6, 3.9], [1.9743589743589742, 20.0]]
+    }
+  },
+  "numerics": {
+    "k_gauss_order": 256,
+    "z_gauss_order": 96,
+    "y_gauss_order": 96,
+    "ky_gauss_order": 360,
+    "ky_max_nm_inv": 40.0,
+    "ky_convergence_max_nm_inv": [20.0, 30.0, 40.0],
+    "eta_scan_eV": [0.0005, 0.00025, 0.000125],
+    "rpa_energy_range_eV": [0.125, 0.19],
+    "rpa_scan_points": 261
+  }
+}
