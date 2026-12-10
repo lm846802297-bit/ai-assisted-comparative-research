@@ -49,3 +49,16 @@ A later finite-width GAA extension must use the full transverse Poisson Green fu
 ## Next task
 
 Replace the illustrative separable infinite-well transverse states with self-consistent Schrödinger–Poisson subband envelopes, retaining the validated bubble and RPA implementation as the reference calculation.
+
+
+
+## Direction A — Stage A1 status
+
+A two-subband GaAs quantum-well electrostatic projection benchmark has been executed for the existing equal-EOT gate stacks A/B. The projected 3×3 interaction matrix in density channels 11, 22, and 12 is archived with source, input, native output, and provenance:
+
+- `code/case003/stage_a1_projected_coulomb.py`
+- `data/stage_A1_gate_projection_input.json`
+- `data/stage_A1_gate_projection_output.json`
+- `provenance/CASE-003_stage_A1_gate_projection.md`
+
+The full-matrix A/B contrast is below 0.4% on the sampled q grid. This is an electrostatic projection only; no second-Born scattering or linewidth has yet been computed. The next allowed step is the equilibrium two-subband second-Born benchmark, using the complete diagonal and non-diagonal terms from the established literature and first reproducing its ungated GaAs reference result.
