@@ -12,8 +12,9 @@ from numpy.polynomial.legendre import leggauss
 from scipy.constants import elementary_charge, epsilon_0, pi, electron_volt
 
 HERE=Path(__file__).resolve().parent
-INPUT=HERE/'stage_a1_input.json'
-OUTPUT=HERE/'stage_a1_output.json'
+ROOT=HERE.parents[1]
+INPUT=ROOT/'data'/'stage_A1_gate_projection_input.json'
+OUTPUT=ROOT/'data'/'stage_A1_gate_projection_output.json'
 P=json.loads(INPUT.read_text())
 EPS=float(P['material']['epsilon_r_semiconductor'])
 L=float(P['quantum_well']['width_nm'])
