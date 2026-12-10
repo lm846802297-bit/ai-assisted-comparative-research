@@ -135,3 +135,26 @@ The CASE-003 three-subband pilot uses separable illustrative infinite-well envel
 The user's other accessible research repositories were also checked for GAA/Schrödinger–Poisson/subband-envelope artifacts; no matching validated transverse-state dataset was identified in the inspected repository trees.
 
 **Current status:** Stage A1 may proceed only as a clearly labelled planar quantum-well benchmark. A realistic GAA result is blocked until the finite-width transverse Poisson and Schrödinger–Poisson data are generated and independently validated. Do not silently substitute the planar DtN kernel for the finite-width GAA Green function.
+
+
+
+## 9. Dimensionality and kernel normalization for Stage A1
+
+The Li–Ning benchmark is a two-dimensional quantum well: the subband envelopes depend on the confined coordinate \(z\), while the in-plane momentum is \(\mathbf k=(k_x,k_y)\). The first gate-controlled correlation test should preserve this dimensionality. The earlier CASE-003 three-subband pilot is quasi-one-dimensional with an additional confined lateral envelope; its numerical code and interaction-matrix units must not be reused unchanged for the 2D quantum-well benchmark.
+
+For normalized transverse envelopes \(\varphi_n(z)\), define
+\[
+\rho_{nm}(z)=\varphi_n^*(z)\varphi_m(z).
+\]
+For a planar semiconductor half-space with a gate stack represented by \(r(q)\), the 2D Fourier-space subband-pair interaction is
+\[
+V_{nm,n'm'}(q)=
+\frac{e^2}{2\epsilon_0\epsilon_{r,s}q}
+\int dz\,dz'\,
+\rho_{nm}(z)
+\left[e^{-q|z-z'|}+r(q)e^{q(z+z')}\right]
+\rho_{n'm'}(z').
+\]
+With \(q\) in nm\(^{-1}\), this projected interaction has units of eV nm\(^2\). The corresponding 1D quasi-channel matrix used in the earlier pilot has different units after integrating over the second transverse momentum and is a different model.
+
+Stage A1 should therefore use a two-subband 2D quantum-well benchmark with this \(V(q)\), then compare the diagonal and non-diagonal second-Born scattering terms. Only after this benchmark is validated should an open-channel/GAA dimensional reduction be introduced.
