@@ -3,72 +3,77 @@
 ## Run identity
 
 - Run date: 2026-12-10 UTC.
-- Local execution environment: ChatGPT Linux container; no GitHub Actions.
-- Research branch: `case-study/keldysh-gate-response`.
-- CASE-003 baseline commit before this extension: `4d7bbc320e165c449f53a0bca5ed6eb33d2fe2fb`.
-- Upstream gate-kernel source: `lm846802297-bit/hkmg-gaa-nanosheet-theory`, merged PR #2, merge commit `871506e3f08f17fd1264cec5fe740e564b37defc`.
-- Upstream `src/gate_reflection.py` blob: `ab339772e20a24b816f44f924fac0cceef31607b`.
-- Upstream `cases/equal_eot.json` blob: `e951a6be119b55d859b40af6c9d61bf33dee0097`.
-- Upstream `docs/gate_screened_coulomb_kernel.md` blob: `e8f03e757e38e1f6c4a4cd75a09cd05220b7d2dd`.
+- Local execution environment: ChatGPT Linux container; GitHub Actions not used.
+- Research repository: lm846802297-bit/ai-assisted-comparative-research.
+- Branch: case-study/keldysh-gate-response.
+- Repository head before this executable extension: 1ca7d52dbdc6f553917ea9f357c729dc6e3c76c7.
+- Upstream gate-kernel source: lm846802297-bit/hkmg-gaa-nanosheet-theory, merged PR #2, merge commit 871506e3f08f17fd1264cec5fe740e564b37defc.
+- Upstream source blob for gate reflection: ab339772e20a24b816f44f924fac0cceef31607b.
+- Upstream equal-EOT input blob: e951a6be119b55d859b40af6c9d61bf33dee0097.
+- Upstream gate-kernel derivation blob: e8f03e757e38e1f6c4a4cd75a09cd05220b7d2dd.
 
 ## Environment and hardware
 
-- OS/kernel: Linux 6.18.64, x86_64, glibc 2.41.
+- OS/kernel: Linux 6.18.64, x86_64.
 - CPU: AMD EPYC 9V74; 5 allocated logical CPUs.
 - Python: 3.13.5.
 - NumPy: 2.3.5.
 - SciPy: 1.17.0.
-- GPU: none used; `nvidia-smi` unavailable.
-- Precision: IEEE-754 double precision for all reported numerical integrations and matrix operations.
+- GPU: none used.
+- Precision: IEEE-754 double precision.
 
-## Exact input
+## Source and input hashes
 
-Input file: `multisubband_input.json`
-
-SHA-256:
-`aee6faceba3a62145cd39ce0444b61d9a29c9ebbcf58bed35c83e692a98a6bd2`
-
-Model parameters: \(m_x=0.19m_e\), \(m_z=0.916m_e\), vertical well width 4 nm, lateral well width 6 nm, three vertical modes, \(\mu_L=0.50\) eV, \(\mu_R=0.40\) eV, \(q=0.20\) nm\(^{-1}\), \(\Omega=0.12\) eV, and initial \(\eta=5\times10^{-4}\) eV. Gate stacks A/B and \(\epsilon_{r,s}=11.7\) are in the input JSON.
-
-## Source hashes
-
-| Source | SHA-256 |
+| Artifact | SHA-256 |
 |---|---|
-| `validate_multisubband_keldysh.py` | `6802fbda5d8eb009c2ed16241ad515223311c8769fd569b534636e883e2b7cef` |
-| `project_gate_interaction.py` | `7f1e24b9bf6cee95e296ea12b335573ab31167599cf89f29a4a737cbb02c4966` |
-| `compute_rpa_modes.py` | `d8c745773488f6878e1742d9fe939b206557a344eca7638bb10b76f2c2a62b43` |
-| `compute_dipole_response.py` | `0d43110cd0bee68eba01ae97f02863a99b7f21adc1fd2d42b4aa174275a866b9` |
+| run_case003.py | 2761340022002c1c6a95f60af5590c9b3aad5e5ed7a70a9a80c4fd82ec7307e0 |
+| Baseline input.json | bf96218cb87b9799be950b8ca3faf61401b3d602187511dd133bdbd0e87a8246 |
+| Threshold-crossing input_threshold.json | 002356076ea26bc58377349aa7d327682ac79c686fabfdeb87414c091ae14b79 |
 
 ## Native output hashes
 
-| Output | SHA-256 |
+| Artifact | SHA-256 |
 |---|---|
-| `multisubband_output.json` | `1da3d7723017becf19082de33b2c1d535468b81a0cb2f8e5cf2e845c6fc603d3` |
-| `projected_interaction_output.json` | `3b35b3d0a26300f877086b95ed8577930e512106a9c1eaf830ce7775a9fa3c6f` |
-| `rpa_modes_output.json` | `660da164902afb8c3be3c8c22d139e798827c4acb2c7743b0beed689471a7b7e` |
-| `dipole_response_output.json` | `e5fa2d2c82f5aaf239743fe616de86d9fbfca7b615b5a87899a692396ea7834f` |
+| Baseline output.json | 020d3f2efc7ecde812ac43924ed4946f7ff44f6df1bb7b7ff0aa543300110e3b |
+| Threshold-crossing output_threshold.json | 0f68135b178f3445fdeaedfc3ffa223270ea9427cf009f52cd35d7582569e9c9 |
+
+The JSON outputs retain the full complex 9×9 polarization matrices (real/imaginary pairs), the projected interaction matrices, and the RPA/dipole diagnostics. Compressed NPZ copies were also generated locally as convenience artifacts.
+
+## Model and numerical method
+
+- Three vertical infinite-well modes in a 4 nm well, with a common lateral ground-state envelope in a 6 nm well.
+- Parabolic longitudinal dispersion with \(m_x=0.19m_e\); vertical mass \(m_z=0.916m_e\).
+- Two ideal ballistic reservoirs, zero temperature, spin degeneracy 2.
+- The retarded polarization is evaluated from the energy-integrated Keldysh bubble. For a parabolic band and piecewise-constant zero-temperature occupations, the momentum integral is reduced exactly to complex logarithms over the occupation intervals.
+- Independent numerical checks use adaptive quadrature and composite Gauss–Legendre integration, with the real-denominator-zero point included as an integration breakpoint.
+- The gate-projected interaction is obtained by integrating the planar DtN Green function over the transverse Fourier wave number and projecting onto the subband-pair densities.
+- RPA features are located from the minimum singular value of \(I-V\Pi^R\) on the real-frequency axis. The feature energies are extrapolated linearly in \(\eta^2\) from three broadenings.
 
 ## Commands
 
-```bash
-python validate_multisubband_keldysh.py
-python project_gate_interaction.py
-python compute_rpa_modes.py
-python compute_dipole_response.py
-```
+From the case working directory:
 
-## Numerical acceptance record
+    python3 run_case003.py input.json
+    python3 run_case003.py threshold/input.json
 
-- Exact relative-drift variable transformation: max absolute error \(1.43\times10^{-13}\).
-- Adaptive vs composite Gauss integration: \(1.21\times10^{-13}\).
-- Zero-bias Lindhard limit: \(1.15\times10^{-13}\).
-- Intraband Doppler identity: max relative error \(1.14\times10^{-14}\).
-- Bias reversal symmetry: \(3.97\times10^{-15}\).
-- Ward identity after the finite-\(\eta\) correction: \(7.48\times10^{-16}\).
-- Gate interaction low/high quadrature difference: \(8.26\times10^{-5}\) (A) and \(8.19\times10^{-5}\) (B).
-- Gate interaction Hermiticity and positive-semidefinite checks passed to numerical precision.
-- RPA mode frequencies extrapolated from four \(\eta\) values; the imaginary dielectric eigenvalue scales linearly with \(\eta\), and the spectral peak agrees with the real-eigenvalue crossing to about 6 μeV at \(\eta=0.5\) meV.
+## Validation record
+
+Baseline maximum errors:
+- Relative-drift transformation: 2.18e-13.
+- Adaptive vs Gauss: 2.21e-12.
+- Analytic log vs Gauss: 2.12e-12.
+- Intraband Doppler identity: 2.15e-13.
+- Generalized Ward identity: 8.88e-16.
+- Bias reversal: 1.83e-15.
+- Gate-kernel cutoff convergence, relative Frobenius norm: below 7.0e-12 between 20 and 40 nm^-1.
+
+Threshold-crossing maximum errors:
+- Relative-drift transformation: 1.25e-14.
+- Adaptive vs Gauss: 4.36e-12.
+- Analytic log vs Gauss: 4.36e-12.
+- Generalized Ward identity: 2.22e-16.
+- Bias reversal: 3.79e-15.
 
 ## Scope
 
-All calculations are for an illustrative rectangular confinement and ideal ballistic, zero-temperature channel. The output is a reproducible mathematical pilot, not a calibrated GAA device prediction. The next run must use self-consistent subband envelopes and explicitly handle subbands whose thresholds lie inside the source-drain bias window.
+The run validates the stated zero-temperature, parabolic, ballistic model and its RPA response. It is not a self-consistent device simulation and does not include finite-temperature broadening, phonons, disorder, vertex corrections, or inelastic self-energies.
