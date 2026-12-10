@@ -1,102 +1,172 @@
 # CASE-003 — Direction A: Conserving Non-Equilibrium Subband Response
 
-**Status:** Prior-art audit and research-question refinement. No originality claim is made at this stage.
+**Status:** Expanded prior-art audit and research-question refinement. No originality claim is made.
 
 ## 1. Proposed research question
 
-For an open, finite-bias, multi-subband semiconductor channel, how should the retarded density-response matrix be constructed so that the interaction self-energy, response vertex, lead embedding self-energies, and nonlocal gate-screened interaction satisfy the same gauge/charge-conservation identity?
+For an open, finite-bias, multi-subband semiconductor channel with nonlocal gate-screened Coulomb interaction, how should the retarded density/current response be constructed so that (i) the interaction self-energy and response vertex are functional-derivative consistent, (ii) the lead embedding and its response to applied gauge fields are included, and (iii) the contact-inclusive continuity equation and gauge invariance hold simultaneously?
 
-The intended model is a mode-space central region coupled to left/right reservoirs. The gate stack enters through the already-derived DtN electrostatic kernel. The central object is the subband-pair response vertex and the associated density/current response, not another bare-bubble Lindhard calculation.
+The central object is the subband-pair response vertex and its coupling to the contact embedding, not another bare-bubble Lindhard calculation.
 
-## 2. Relevant prior art and what it already establishes
+## 2. Prior art: established components
 
 ### 2.1 Non-equilibrium Ward identity
 
 B. Velický, A. Kalvová, and V. Špička, “Ward identity for nonequilibrium Fermi systems,” *Phys. Rev. B* **77**, 041201(R) (2008), DOI: https://doi.org/10.1103/PhysRevB.77.041201.
 
-This work derives a non-equilibrium Ward identity connecting the scalar transport vertex correction to the one-particle self-energy from global U(1) symmetry. Its derivation is nonperturbative and system-independent, and it is used to test approximation consistency.
+A nonperturbative identity connects the scalar transport vertex correction with the one-particle self-energy using global U(1) symmetry.
 
-**Consequence:** deriving a generic non-equilibrium Ward identity or relating a scalar vertex to a self-energy is established.
+**Established:** the generic non-equilibrium Ward identity and its use as a consistency test.
 
-### 2.2 Ward-consistent Keldysh screening in a semiconductor
+### 2.2 Ward-consistent Keldysh screening in a multiband semiconductor
 
 P. Gartner, L. Bányai, and H. Haug, “Coulomb screening in the two-time Keldysh-Green-function formalism,” *Phys. Rev. B* **62**, 7116 (2000), DOI: https://doi.org/10.1103/PhysRevB.62.7116.
 
-The paper explicitly treats a two-band semiconductor. It shows that a self-consistent Coulomb-screening scheme requires a polarization loop obeying the charge-conservation Ward identity. For a GW self-energy without a vertex part, it constructs a ladder vertex in the polarization loop to recover the required identity. The paper formulates the vertex through a Bethe–Salpeter equation with kernel related to \(\delta\Sigma/\delta G\).
+The paper treats a two-band semiconductor. It derives the Keldysh polarization loop with a ladder vertex and shows how the vertex restores the Ward identity for a self-consistent GW-like self-energy. The paper explicitly discusses the relation of the polarization vertex to the functional derivative of the self-energy.
 
-**Consequence:** Keldysh screening plus a ladder vertex to restore charge conservation in a multiband semiconductor is already established.
+**Established:** Keldysh Coulomb screening, band indices, and ladder vertex corrections needed for charge conservation.
 
 ### 2.3 Conserving open-system quantum transport
 
-P. Myöhänen, A. Stan, G. Stefanucci, and R. van Leeuwen, “Kadanoff-Baym approach to quantum transport through interacting nanoscale systems: From the transient to the steady-state regime,” arXiv:0906.2136 (2009).
+P. Myöhänen, A. Stan, G. Stefanucci, and R. van Leeuwen, “Kadanoff-Baym approach to quantum transport through interacting nanoscale systems: From the transient to the steady-state regime,” *Phys. Rev. B* **80**, 115107 (2009), arXiv:0906.2136, DOI: https://doi.org/10.1103/PhysRevB.80.115107.
 
-The work treats an interacting central region coupled to left/right leads, includes the embedding self-energy, and uses self-consistent Hartree–Fock, second-Born, and GW approximations. It explicitly states that full self-consistency is required for charge conservation and demonstrates many-body screening in a contacted quantum wire.
+The paper treats an interacting central region coupled to left/right leads, retains the embedding self-energy, and uses fully self-consistent Hartree–Fock, second-Born, and GW approximations. It proves
+\[
+\frac{dN_C}{dt}=I_L+I_R
+\]
+for a conserving approximation, with currents defined into the central region. It also derives the gauge transformation of the central Green function and the invariance of the \(\Phi\) functional.
 
-**Consequence:** combining open leads, Kadanoff–Baym equations, conserving self-energies, and quantum-wire screening is established.
+**Established:** open leads, embedding, conserving many-body self-energies, charge continuity, and many-body screening in a contacted quantum wire.
 
-### 2.4 Finite-bias multilevel Keldysh vertices
+### 2.4 Gauge-invariant and current-continuous AC NEGF
+
+J. Q. Zhang, Z. Y. Yin, X. Zheng, C. Y. Yam, and G. H. Chen, “A gauge-invariant and current-continuous microscopic ac quantum transport theory,” arXiv:1301.0183 (2013).
+
+https://arxiv.org/abs/1301.0183
+
+The paper derives dynamic admittance from time-dependent NEGF and explicitly includes the induced device potential, lead-voltage response, and displacement current. It gives a microscopic gauge-invariance and current-continuity construction.
+
+**Established:** gauge-invariant, contact-aware AC response in open NEGF devices.
+
+### 2.5 Self-consistent Coulomb and electron-phonon AC transport
+
+Y. Yu, H. Zhan, Y. Wei, and J. Wang, “Current-conserving and gauge-invariant quantum ac transport theory in the presence of phonon,” *Phys. Rev. B* **90**, 075407 (2014), DOI: https://doi.org/10.1103/PhysRevB.90.075407.
+
+The theory includes lead self-energies, electron-phonon interaction, self-consistent Coulomb/Hartree potential, and displacement current. Gauge invariance and current continuity are demonstrated.
+
+**Established:** open-device AC response with self-consistent Coulomb and inelastic phonon effects.
+
+### 2.6 Finite-bias multilevel Keldysh vertices
 
 A. Oguri, Y. Teratani, K. Tsutsumi, and R. Sakano, “Current noise and Keldysh vertex function of an Anderson impurity in the Fermi-liquid regime,” *Phys. Rev. B* **105**, 115409 (2022), DOI: https://doi.org/10.1103/PhysRevB.105.115409.
 
-This work treats finite-bias transport through multilevel quantum dots using Keldysh vertex functions, derives low-energy Ward identities, and enforces current conservation between impurity levels and conduction bands.
+This work develops finite-bias Keldysh vertex functions for multilevel quantum dots and derives low-energy Ward identities that ensure current conservation.
 
-**Consequence:** finite-bias multilevel Keldysh vertex calculations and current-conservation Ward identities are established.
+**Established:** finite-bias multilevel Keldysh vertices and their conservation constraints.
 
-### 2.5 Recent vertex-corrected non-equilibrium correlations
+### 2.7 Vertex-corrected non-equilibrium two-particle response
 
 K. Inayoshi, H. Shinaoka, and Y. Murakami, “Generalized Keldysh formalism for nonequilibrium correlation functions and its application to fluctuation dynamics,” arXiv:2607.11055 (2026), https://arxiv.org/abs/2607.11055.
 
-The work introduces a contour-dependent virtual probe field and a linear integral equation for vertex-corrected non-equilibrium two-particle correlations, avoiding explicit construction of a four-time vertex kernel. It demonstrates that vertex corrections can substantially change fluctuation dynamics in non-equilibrium DMFT and discusses extension to multi-orbital systems.
+The work derives a linear integral equation for vertex-corrected non-equilibrium correlations using a contour-dependent virtual probe field. The kernel is \(K=\delta\Sigma/\delta G\), and a matrix-free Krylov solver avoids explicit construction of the four-time kernel. Its demonstration uses non-equilibrium DMFT rather than an open lead-contacted device.
 
-**Consequence:** a new general computational framework for vertex-corrected non-equilibrium two-particle response has appeared recently. Any proposed method must be compared against it.
+**Established:** a recent efficient general method for non-equilibrium vertex-corrected two-particle response.
 
-## 3. Critical correction to the existing CASE-003 validation language
+### 2.8 Gauge-invariant nonlinear AC transport
 
-The previously archived identity
+L. Zhang et al., “Quantum nonlinear ac transport theory at low frequency,” arXiv:2311.02620 (2023), https://arxiv.org/abs/2311.02620.
+
+The work develops a low-frequency Wigner-expansion NEGF theory with time-dependent self-consistent Coulomb response and reports gauge invariance and current conservation at finite bias.
+
+**Established:** low-frequency nonlinear AC NEGF response with self-consistent Coulomb effects.
+
+## 3. What the combined prior art means
+
+The following ingredients are already established separately and, in several cases, in overlapping combinations:
+
+- multiband Keldysh screening with a ladder vertex;
+- \(\Phi\)-derivable conserving self-energies and their self-consistent solution;
+- open central regions with exact lead embedding self-energies;
+- contact-inclusive continuity equations;
+- gauge-invariant AC response and displacement current;
+- finite-bias multilevel Keldysh vertices;
+- matrix-free solution of non-equilibrium vertex-corrected two-particle response.
+
+Consequently, neither a generic contact-inclusive Ward identity, nor a generic \(\Phi\)-derivable BSE, nor merely combining a gate-screened Coulomb kernel with Keldysh NEGF is a defensible novelty claim.
+
+## 4. Correct interpretation of the existing CASE-003 Ward test
+
+The archived identity
 \[
 (\Omega+E_n-E_m+i\eta)\chi^R_{nm}-qJ^R_{nm}=n_n-n_m
 \]
-for the ideal ballistic parabolic-band bubble follows by multiplying the integrand by its denominator and integrating the occupation difference. It is a valid equation-of-motion/kinematic identity for that bare bubble under the stated conventions.
+for the ideal ballistic parabolic-band bubble follows by multiplying the integrand by its denominator and integrating the occupation difference. It is a valid equation-of-motion identity for that bare bubble under the stated conventions.
 
-It does **not** by itself demonstrate that an interacting Keldysh approximation is conserving, nor does it test a self-energy-consistent response vertex. The earlier numerical residual therefore certifies the algebraic bare-bubble identity only.
+Its numerical verification does not certify an interacting conserving approximation. It does not test a self-energy-consistent response vertex, a lead-embedding response vertex, or a contact-inclusive gauge transformation.
 
-For an interacting conserving response, the self-energy and response kernel must be generated consistently. In a \(\Phi\)-derivable scheme,
+For an interacting approximation, use a common functional:
 \[
 \Sigma_{\rm int}=\frac{\delta\Phi[G]}{\delta G},
 \qquad
 K=\frac{\delta\Sigma_{\rm int}}{\delta G},
 \]
-and the response vertex obeys the corresponding Bethe–Salpeter equation schematically
+and solve the Dyson and response equations self-consistently. For an open central region, the embedding self-energy and its variation under the applied probe/gauge field must also be treated consistently.
+
+## 5. Candidate unresolved intersection
+
+A focused candidate is:
+
+**A contact-inclusive, subband-pair Bethe–Salpeter response for an open semiconductor channel with a nonlocal, gate-derived Coulomb interaction, using a fully specified conserving electron-electron self-energy functional.**
+
+The minimum model would have:
+- two transverse subbands and a finite longitudinal central region;
+- left/right noninteracting leads with energy-dependent embedding self-energies;
+- a nonlocal density-density interaction matrix projected from a specified gate DtN kernel;
+- self-consistent second-Born or GW self-energy;
+- the matching \(K=\delta\Sigma/\delta G\) response kernel;
+- a probe coupling to both central density/current and the lead/contact gauge fields.
+
+The target calculation is the difference between the bare-bubble response and the conserving vertex-corrected response, including its effect on dynamic screening and collective-mode features.
+
+The novelty question is still open. The papers above establish most of the abstract machinery. A contribution would have to be demonstrated in a precise matrix formulation and a quantitative physical result specific to the gate-screened open multi-subband channel.
+
+## 6. Minimal mathematical formulation
+
+Let \(a=(n,i,\sigma)\) combine subband, longitudinal central-region orbital, and spin. The central Green function satisfies
 \[
-\Lambda^\mu=\gamma^\mu+K\,(G\Lambda^\mu G).
+G^{-1}=G_0^{-1}-\Sigma_{\rm emb,L}-\Sigma_{\rm emb,R}-\Sigma_{\rm int}-U_{\rm ext}.
 \]
-The same approximation must be used in the Dyson equation and in the vertex kernel, with the Dyson equation solved self-consistently.
-
-For an open central region, the embedding self-energy \(\Sigma_{\rm emb,L}+\Sigma_{\rm emb,R}\) also enters the inverse Green function and the gauge-covariant response identity. The physical continuity statement for the central region is contact-inclusive:
+For a probe \(U\), its variation obeys
 \[
-\frac{dN_C}{dt}=I_L+I_R
+\delta G
+=G\left[\delta U+\delta\Sigma_{\rm emb}
++\delta\Sigma_{\rm int}\right]G,
+\qquad
+\delta\Sigma_{\rm int}=K\cdot\delta G.
 \]
-when \(I_L,I_R\) are defined as currents flowing into the central region. A central-region density response alone must not be tested as if the contacted region were a closed system.
+Thus
+\[
+\delta G
+=G\left[\delta U+\delta\Sigma_{\rm emb}
++K\cdot\delta G\right]G.
+\]
+Here \(\delta\Sigma_{\rm emb}\) denotes the variation induced by the lead potentials and gauge phases; it is retained rather than silently set to zero. This is the contact-inclusive linear-response equation to be specialized to the two-subband model.
 
-## 4. Candidate technical programme
+Under a common time-dependent gauge phase on the central region and both leads, the projected Green function transforms as
+\[
+G_C(t,t')\mapsto e^{i\lambda_C(t)}G_C(t,t')e^{-i\lambda_C(t')},
+\]
+and the embedding self-energy must transform with the same endpoint phases. The corresponding integrated continuity test is
+\[
+\frac{dN_C}{dt}=I_L+I_R.
+\]
 
-1. Define the full mode-space central-region Green function with matrix-valued lead embedding self-energies.
-2. Choose one explicit conserving approximation, initially self-consistent second Born or a clearly specified GW functional.
-3. Derive the corresponding kernel \(K=\delta\Sigma_{\rm int}/\delta G\), including all terms required by the selected functional.
-4. Solve the matrix Bethe–Salpeter equation for the density/current vertex in the subband-pair basis.
-5. Derive the contact-inclusive Ward identity, retaining the lead embedding contribution and the inter-subband commutator structure.
-6. Compare the conserving response with the bare bubble and ordinary RPA for the same inputs.
-7. Test equilibrium, zero-interaction, bias reversal, subband-threshold crossing, and integrated lead-current continuity.
-8. Quantify the effect on dynamic screening and collective-mode spectra.
+## 7. Stop/go criterion
 
-## 5. What could constitute a distinct contribution
+Before any large-scale calculation:
 
-A generic Ward identity, \(\Phi\)-derivable approximation, ladder vertex, Keldysh screening, or multiband response is not a new contribution.
-
-A possible contribution would have to be a specific, fully derived and independently validated **contact-inclusive matrix response construction** for the chosen multi-subband open-channel model, together with a quantitative physical result that cannot be obtained from the existing bare-bubble/RPA calculation.
-
-The originality question remains open. Before claiming novelty, the full texts and supplementary materials of the references above must be compared at the level of the actual equations, kernels, boundary terms, and computed observables.
-
-## 6. Stop/go criterion
-
-Proceed to a new calculation only after the literature comparison establishes a precise missing object or unresolved inconsistency. The first calculation should be a minimal two-subband open-channel benchmark with an independently checkable continuity identity; broad finite-temperature and device-scale scans are downstream tasks.
+1. Compare the exact equations and approximations in Gartner (2000), Myöhänen et al. (2009), Zhang et al. (2013), Yu et al. (2014), Oguri et al. (2022), and Inayoshi et al. (2026).
+2. Verify whether the two-subband contact-inclusive response equation above is already explicitly derived in an equivalent form.
+3. If it is known, use it as a baseline and investigate only a new quantitative physical consequence.
+4. If an exact missing term or inconsistent approximation is identified, derive that term and test it in the minimal two-subband model.
+5. Only after the minimal model passes the Ward, gauge, contact-current, equilibrium, and numerical convergence checks should the full GAA geometry be introduced.
