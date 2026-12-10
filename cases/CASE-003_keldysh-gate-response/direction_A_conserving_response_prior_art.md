@@ -291,3 +291,44 @@ A result is worth a paper only if it identifies a robust correlation-induced fea
 The full text of the GIST thesis record is linked by its repository, but the dCollection full-text endpoint did not expose a readable document in this audit. The full APS text of Deuschle et al. (2025) is also behind authorization; its abstract establishes GW-NEGF GAA DC transport but does not expose the detailed response equations. The Ahn & Hong (2026) article was accessible through its abstract/metadata, not a full-text derivation in this pass.
 
 Accordingly, the exact overlap of their implementations at the level of response vertices and frequency-dependent self-energy derivatives remains to be checked from the full manuscripts. The candidate is provisional, not a certified literature gap.
+
+
+
+## 15. Full-text confirmation: the 2010 AC/DC Kadanoff–Baym paper already uses general two-body matrix elements
+
+The full open-access text of Myöhänen, Stan, Stefanucci, and van Leeuwen (2010), DOI 10.1088/1742-6596/220/1/012017, was inspected.
+
+Its central-region Hamiltonian is written in a general one-particle basis \(i,j\), with a four-index Coulomb tensor \(v_{ijkl}\):
+\[
+H_C(t)=\sum_{ij,\sigma}h_{ij}(t)d^\dagger_{i\sigma}d_{j\sigma}
++\frac12\sum_{ijkl,\sigma\sigma'}
+v_{ijkl}d^\dagger_{i\sigma}d^\dagger_{j\sigma'}
+d_{k\sigma'}d_{l\sigma}.
+\]
+The same paper explicitly includes time-dependent central Hamiltonian elements (including gate/pumping fields), time-dependent lead biases, lead embedding self-energies, and conserving HF, second-Born, and GW approximations. It computes time-dependent density, current, and dipole response under AC and DC driving, including long-range interactions.
+
+**Consequence:** changing from a site/orbital basis to a transverse-subband basis and writing the Coulomb interaction as a subband-pair matrix is a basis transformation of an already established many-body transport construction. That change alone does not define a new conserving theory.
+
+## 16. Refined go/no-go assessment
+
+The direct overlap is now clearer:
+
+| Capability | Established work |
+|---|---|
+| Open-system AC/DC Kadanoff–Baym with general \(v_{ijkl}\) and conserving 2B/GW | Myöhänen et al. (2010) |
+| Gate-driven AC-NEGF, self-consistent Poisson, plasmon response | Kienle et al. (2010), implemented at Hartree level |
+| Self-consistent GW-NEGF, atomistic Coulomb matrix, open boundaries, GAA Si nanowire DC transport | Deuschle (2025 thesis) and Deuschle et al. (2025 PRB) |
+| Small-signal AC-NEGF, Poisson coupling, electron-phonon scattering in nanowire MOSFET | Ahn & Hong (2026) |
+| General non-equilibrium BSE / vertex-corrected response solver | Inayoshi et al. (2026) |
+
+The proposed “two-subband contact-inclusive conserving BSE” is therefore **not** an independent formalism. It is the standard linear-response derivative of a conserving Kadanoff–Baym/NEGF calculation.
+
+### Decision
+
+- **No-go:** a theory paper whose main contribution is the generic BSE, \(\Phi\)-derivable self-energy, Ward identity, or contact-inclusive continuity equation.
+- **No-go:** another illustrative multi-subband Lindhard/RPA calculation.
+- **Conditional go:** a device-physics study of a specific beyond-Hartree many-body correction to the AC gate admittance or intersubband collective response of a realistic GAA channel, if the effect is quantitatively new and survives comparison with Hartree AC-NEGF and existing GW-NEGF results.
+
+The next stage should therefore be a narrowly scoped feasibility calculation, not a full new formalism: compare Hartree AC response with the response obtained by linearizing a self-consistent second-Born or GW Kadanoff–Baym solution for the same two-subband GAA model. The response vertex must be the functional derivative of the same self-energy approximation. The gate terminal must be represented by the driven Poisson boundary-value problem, not by the grounded one-port DtN interaction kernel alone.
+
+A publication decision requires a measurable effect (for example, a correlation-induced shift or linewidth change of an intersubband resonance in \(Y_{gg}(\omega,V_{DS})\)) that is absent from the Hartree result and not contained in the existing AC/DC correlated-wire or GW-GAA literature.
