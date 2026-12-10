@@ -158,3 +158,67 @@ V_{nm,n'm'}(q)=
 With \(q\) in nm\(^{-1}\), this projected interaction has units of eV nm\(^2\). The corresponding 1D quasi-channel matrix used in the earlier pilot has different units after integrating over the second transverse momentum and is a different model.
 
 Stage A1 should therefore use a two-subband 2D quantum-well benchmark with this \(V(q)\), then compare the diagonal and non-diagonal second-Born scattering terms. Only after this benchmark is validated should an open-channel/GAA dimensional reduction be introduced.
+
+
+
+## 10. Stage A1 executed: two-subband GaAs gate-projected interaction
+
+The first electrostatic projection benchmark is now executed and archived. It uses the Li–Ning reference operating point (10 nm GaAs well, 300 K, \(n_s=10^{12}\,\mathrm{cm}^{-2}\), \(m_1=0.069m_0\), \(m_2=0.078m_0\)) for the next scattering stage, but uses an explicitly stated infinite-square-well envelope as the present projection basis. It is not a reproduction of the full Li–Ning bandstructure or envelope calculation.
+
+Artifacts:
+- Source: code/case003/stage_a1_projected_coulomb.py
+- Input: data/stage_A1_gate_projection_input.json
+- Native output: data/stage_A1_gate_projection_output.json
+- Provenance: provenance/CASE-003_stage_A1_gate_projection.md
+
+The source computes the three independent real density channels \(11,22,12\); \(21\) is their Hermitian conjugate. It projects the exact planar DtN gate Green function onto the two-subband basis.
+
+For the equal-EOT stacks, \(EOT_A=EOT_B=0.985\) nm. The relative Frobenius contrast of the full projected interaction matrix is:
+- 0.2254% at \(q=0.1\) nm\(^{-1}\);
+- 0.3892% at \(q=0.2\) nm\(^{-1}\);
+- 0.1893% at \(q=0.5\) nm\(^{-1}\), close to \(2k_F=0.5013\) nm\(^{-1}\) at the reference density.
+
+The \(V_{11,12}\) cross-channel element changes by -8.18% at \(q=0.2\) nm\(^{-1}\), while its absolute magnitude remains small compared with the diagonal density-channel elements. At \(q=0.5\) nm\(^{-1}\), the cross-channel element is close to zero, so its large relative percentage is not used as a standalone effect.
+
+Numerical checks passed:
+- wavefunction orthonormality error \(8.30\times10^{-14}\);
+- maximum Hermiticity residual \(2.67\times10^{-15}\);
+- all projected matrices positive definite on the sampled q grid;
+- 720-to-960 quadrature changes below \(5.0\times10^{-6}\) in relative Frobenius norm.
+
+**Stage A1 conclusion:** the equal-EOT gate-stack contrast is modest at the full-matrix level (below 0.4% on the sampled q grid). The non-diagonal channel shows a larger relative sensitivity at selected q, which motivates retaining the full matrix in the scattering kernel. This calculation has not yet evaluated second-Born scattering, the in/out cancellation, or any linewidth. The proposed correlation effect remains untested.
+
+## 11. Second-Born implementation source identified
+
+The detailed equations needed for the next stage are available in I. Waldmüller, *Intersubband Dynamics in Semiconductor Quantum Wells* (TU Berlin dissertation, 2005), Chapters III–IV and Appendix F. The thesis derives the second-order carrier-carrier correlation contribution, its Markov approximation, the diagonal and non-diagonal terms, and the explicit two-subband scattering-rate expressions. It also derives the planar quantum-well Coulomb matrix element.
+
+For the present gate model, the thesis Coulomb matrix element
+\[
+V_{abcd}(q)=\frac{e^2}{2\epsilon_0 A q}
+\int dz\,dz'\,
+\varphi_a^*(z)\varphi_c(z)
+e^{-q|z-z'|}
+\varphi_b^*(z')\varphi_d(z')
+\]
+is replaced by
+\[
+V^{\rm gate}_{abcd}(q)=\frac{e^2}{2\epsilon_0\epsilon_{r,s}Aq}
+\int dz\,dz'\,
+\varphi_a^*(z)\varphi_c(z)
+\left[e^{-q|z-z'|}+r(q)e^{q(z+z')}\right]
+\varphi_b^*(z')\varphi_d(z').
+\]
+The finite-area matrix element is the projected \(V(q)\) in the Stage A1 output divided by the in-plane normalization area \(A\).
+
+This is a direct replacement of the Coulomb kernel inside an established second-Born semiconductor-Bloch framework. It is not a new scattering formalism. The next test must reproduce the published diagonal/non-diagonal cancellation before comparing gate stacks A/B.
+
+## 12. Updated go/no-go
+
+Proceed only to the equilibrium second-Born benchmark, with:
+1. the complete diagonal and non-diagonal carrier-carrier correlation terms from the established two-subband theory;
+2. the same projected gate kernel for A/B;
+3. explicit separation of unscreened, statically screened, or dynamically screened interaction choices;
+4. convergence in the two-dimensional momentum integrations and energy-conserving delta-function treatment;
+5. reproduction of the known bulk/ungated GaAs linewidth cancellation as a code-validation baseline.
+
+Do not start finite-bias Keldysh, AC terminal admittance, or finite-width GAA calculations until the equilibrium second-Born baseline reproduces the known result. If the A/B difference remains below the numerical and model uncertainty after the complete cancellation is included, close this candidate rather than broadening the project.
