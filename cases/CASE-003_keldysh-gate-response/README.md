@@ -62,3 +62,7 @@ A two-subband GaAs quantum-well electrostatic projection benchmark has been exec
 - `provenance/CASE-003_stage_A1_gate_projection.md`
 
 The full-matrix A/B contrast is below 0.4% on the sampled q grid. This is an electrostatic projection only; no second-Born scattering or linewidth has yet been computed. The next allowed step is the equilibrium two-subband second-Born benchmark, using the complete diagonal and non-diagonal terms from the established literature and first reproducing its ungated GaAs reference result.
+
+
+
+The exact equilibrium second-Born equation mapping is recorded in `cases/CASE-003_keldysh-gate-response/stage_A2_second_born_kernel_mapping.md`. The next calculation must reproduce the published ungated diagonal/non-diagonal cancellation before testing gate stacks A/B.
